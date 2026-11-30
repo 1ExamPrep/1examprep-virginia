@@ -125,7 +125,7 @@ Online Practice Exams | timed practice questions online, with explanations | $59
 Online Exam Prep Course | an online course with practice exams you can take on a phone or laptop | $89 to $395 | 51
 Pre-Printed Tabs | pre-printed permanent tabs for the reference books, allowed in the exam room | $19.95 to $99.99 | 17
 Study Guide and Online Course | the study guide plus the online course | $119.99 | 1
-Study Guide and Flash Cards | the study guide with practice exams plus flash cards | $99.95 | 2
+Study Guide and Flash Cards | the study guide with practice exams plus flash cards | $109.95 | 2
 Study Guide | the printed study guide with practice exams | $59.95 to $59.99 | 5
 Code Book | the printed code book | $19.99 to $309.99 | 6
 Book Package | the reference books the exam is written to, new and unmarked | $129 to $2,244 | 51
@@ -133,7 +133,7 @@ Study Guide + NEC with Tabs | the study guide, the National Electrical Code and 
 Study Guide + Calculations + NEC | the study guide, the calculations guide and the National Electrical Code | $279.95 | 4
 Super Combo | study guide, calculations guide, flash cards, the NEC and tabs | $349.95 | 4
 Jump Start Package | a starter set of books and online practice | $350 to $360 | 7
-Complete Package | the books, tabs and course together | $344.99 to $350 | 5
+Complete Package | the books, tabs and course together | $350 to $354.99 | 5
 Ultimate Combo | the full study set plus the online test kit | $399.95 | 4
 Highlighted and Tabbed Books | the reference books already highlighted and permanently tabbed, ready for the exam room | $225 to $3,094 | 57
 Study Package with NEC Course | the study package plus an instructor-led NEC course | $499.95 | 4

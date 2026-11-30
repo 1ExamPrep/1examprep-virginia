@@ -3,7 +3,7 @@ title: Virginia Journeyman Electrician Study Guide and Flash Cards
 url: https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-flash-cards-2026/
 updated: 2026-11-30
 site: Pass Your Virginia Contractor Exam
-description: Study Guide and Flash Cards for the Virginia Journeyman Electrician exam: the study guide with practice exams plus flash cards. $99.95. One-click checkout.
+description: Study Guide and Flash Cards for the Virginia Journeyman Electrician exam: the study guide with practice exams plus flash cards. $109.95. One-click checkout.
 ---
 
 [All licenses](https://passyourvirginiacontractorexam.com/) /[Tradesman licenses](https://passyourvirginiacontractorexam.com/#trades) /[Journeyman Electrician](https://passyourvirginiacontractorexam.com/journeyman-electrician/) /Study Guide and Flash Cards
@@ -12,9 +12,9 @@ Journeyman Electrician · Study Guide and Flash Cards
 
 # 2026 Virginia Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams
 
-The 2026 Virginia Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams is the study guide with practice exams plus flash cards for the Journeyman Electrician exam (Virginia), at $99.95, 20% off the $125 list price. Books ship from our fulfillment center, 1 Exam Prep.
+The 2026 Virginia Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams is the study guide with practice exams plus flash cards for the Journeyman Electrician exam (Virginia), at $109.95, 12% off the $125 list price. Books ship from our fulfillment center, 1 Exam Prep.
 
-$99.95 (was $125) Save 20% [Buy now, go to checkout](https://1examprep.com/cart/45947357429817:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com)
+$109.95 (was $125) Save 12% [Buy now, go to checkout](https://1examprep.com/cart/45947357429817:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center, 1 Exam Prep
@@ -22,7 +22,7 @@ $99.95 (was $125) Save 20% [Buy now, go to checkout](https://1examprep.com/cart/
 
 ## Key takeaways
 
-- Study Guide and Flash Cards: $99.95, down from $125.
+- Study Guide and Flash Cards: $109.95, down from $125.
 - For the Journeyman Electrician exam; the study guide with practice exams plus flash cards.
 - Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
@@ -34,9 +34,9 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 - Study Guide and Flash Cards: the study guide with practice exams plus flash cards
 - Written for the Journeyman Electrician exam
 - Books ship from our fulfillment center, 1 Exam Prep
-- Options from $99.95 to $309.95, chosen above before checkout
+- Options from $109.95 to $319.95, chosen above before checkout
 
-The Study Guide and Flash Cards costs $99.95 to $309.95 with the options above and is written for the Journeyman Electrician exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Study Guide and Flash Cards costs $109.95 to $319.95 with the options above and is written for the Journeyman Electrician exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
 **Options at checkout:** Flash Card Combo; Flash Card Combo + Online Course [$50]; Flash Card Combo + Online Course + NEC Book [$210]. Pick one above and the price updates.
 
@@ -57,7 +57,7 @@ The 2026 Virginia Journeyman Electrician Exam Prep and Study Guide + Flash Card 
 - **2026 Virginia Journeyman Electrician Exam Prep and Study Guide:** A structured study resource for Virginia journeyman electrician exam preparation and journeyman-level electrical review.
 - **12 Practice Exams:** Multiple practice exam sets designed to help students build repetition, improve pacing, and identify weak subject areas.
 - **2 Full Final Exams:** Longer final exam-style reviews that help students practice under a more complete test-prep structure.
-- **Journeyman Electrician Flash Cards:** Flash cards for active recall, quick review, and daily study of electrical terms, calculations, NEC concepts, Virginia tradesman rules, safety topics, and trade knowledge.
+- **Journeyman Electrician Flash Cards & Cram Sheet:** Flash cards for active recall, quick review, and daily study of electrical terms, calculations, NEC concepts, Virginia tradesman rules, safety topics, and trade knowledge.
 - **Combo Study Format:** Study guide review, practice questions, full final exams, and flash card repetition in one preparation package.
 - **Trusted by 50k Electricians:** A practical study option for electrical professionals who want organized, trade-focused preparation.
 
@@ -226,7 +226,7 @@ The Journeyman Electrician exam is a tradesman exam: one person is licensed, and
 
 ### How much is the 2026 Virginia Journeyman Electrician Exam Prep and Study Guide + Flash Card Comb?
 
-$99.95 to $309.95 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$109.95 to $319.95 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 

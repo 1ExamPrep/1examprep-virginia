@@ -34,11 +34,11 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 - Code Book: the printed code book
 - Written for the Other Exam Prep exam
 - Books ship from our fulfillment center, 1 Exam Prep
-- Options from $149.99 to $309.99, chosen above before checkout
+- Options from $149.99 to $319.99, chosen above before checkout
 
-The Code Book costs $149.99 to $309.99 with the options above and is written for the Other Exam Prep exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Code Book costs $149.99 to $319.99 with the options above and is written for the Other Exam Prep exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
-**Options at checkout:** Virginia NASCLA Book + Tabs Bundle; Virginia NASCLA Book + Highlighted & Tabbed [+$115]; Virginia NASCLA Book + Highlighted & Tabbed + Flash Cards [+$160]. Pick one above and the price updates.
+**Options at checkout:** Virginia NASCLA Book + Tabs Bundle; Virginia NASCLA Book + Highlighted & Tabbed [+$115]; Virginia NASCLA Book + Highlighted & Tabbed + Flash Cards / Cram Sheet Combo [+$170]. Pick one above and the price updates.
 
 ## About this Other Exam Prep package
 
@@ -454,7 +454,7 @@ The Other Exam Prep items are references and short courses that sit beside the e
 
 ### How much is the Virginia NASCLA Contractor's Guide to Business, Law and Project Management, 11th?
 
-$149.99 to $309.99 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$149.99 to $319.99 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 

@@ -59,7 +59,7 @@ Study Guide and Flash Cards
 
 The study guide with practice exams plus flash cards.
 
-$99.95 (was $125) Save 20%  to $309.95
+$109.95 (was $125) Save 12%  to $319.95
 [Buy now](https://1examprep.com/cart/45959005831225:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/master-electrician/study-guide-flash-cards-2026/)
 
 Study Guide
@@ -237,7 +237,7 @@ Prices are the starting price for each option; some offer add-ons at checkout.
 Option | Price
 [Online Exam Prep Course](https://passyourvirginiacontractorexam.com/master-electrician/online-course/) | $250
 [Pre-Printed Tabs](https://passyourvirginiacontractorexam.com/master-electrician/tabs/) | $39.99
-[Study Guide and Flash Cards](https://passyourvirginiacontractorexam.com/master-electrician/study-guide-flash-cards-2026/) 2026 | $99.95
+[Study Guide and Flash Cards](https://passyourvirginiacontractorexam.com/master-electrician/study-guide-flash-cards-2026/) 2026 | $109.95
 [Study Guide](https://passyourvirginiacontractorexam.com/master-electrician/study-guide-2023/) 2023 | $59.95
 [Study Guide](https://passyourvirginiacontractorexam.com/master-electrician/study-guide-2026/) 2026 | $59.95
 [Book Package](https://passyourvirginiacontractorexam.com/master-electrician/book-package/) | $399
@@ -277,7 +277,7 @@ The Pre-Printed Tabs at $39.99 is the lightest way into the Master Electrician e
 
 ### How much does Master Electrician exam prep cost?
 
-Master Electrician exam prep runs from $39.99 to $499.95 across 24 options: Online Exam Prep Course $250; Pre-Printed Tabs $39.99; Study Guide and Flash Cards $99.95; Study Guide $59.95; Study Guide $59.95; Book Package $399; and 18 more.
+Master Electrician exam prep runs from $39.99 to $499.95 across 24 options: Online Exam Prep Course $250; Pre-Printed Tabs $39.99; Study Guide and Flash Cards $109.95; Study Guide $59.95; Study Guide $59.95; Book Package $399; and 18 more.
 
 ### Is the Master Electrician exam open book?
 

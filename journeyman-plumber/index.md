@@ -39,8 +39,8 @@ Study Guide and Online Course
 
 The study guide plus the online course.
 
-$119.99 (was $150) Save 20%
-[Buy now](https://1examprep.com/cart/45745394122809:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/journeyman-plumber/study-guide-online-course-2026/)
+$119.99 (was $150) Save 20%  to $179.99
+[Buy now](https://1examprep.com/cart/51291366162489:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/journeyman-plumber/study-guide-online-course-2026/)
 
 ## Journeyman Plumber options: study guides, books and tabs
 
@@ -59,8 +59,8 @@ Study Guide
 
 The printed study guide with practice exams.
 
-$59.99 (was $79) Save 24%
-[Buy now](https://1examprep.com/cart/45745394876473:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/journeyman-plumber/study-guide-2026/)
+$59.99 (was $79) Save 24%  to $119.99
+[Buy now](https://1examprep.com/cart/51290426245177:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/journeyman-plumber/study-guide-2026/)
 
 Book Package
 [Virginia Journeyman Plumber Book Package](https://passyourvirginiacontractorexam.com/journeyman-plumber/book-package/)
@@ -87,7 +87,7 @@ Complete Package
 
 The books, tabs and course together.
 
-$344.99 (was $400) Save 14%
+$354.99 (was $450) Save 21%
 [Buy now](https://1examprep.com/cart/45745392615481:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/journeyman-plumber/complete-package-2026/)
 
 Ultimate Exam Prep Package
@@ -144,7 +144,7 @@ Option | What you get | Price
 [Study Guide and Online Course](https://passyourvirginiacontractorexam.com/journeyman-plumber/study-guide-online-course-2026/) | the study guide plus the online course | $119.99
 [Study Guide](https://passyourvirginiacontractorexam.com/journeyman-plumber/study-guide-2026/) | the printed study guide with practice exams | $59.99
 [Book Package](https://passyourvirginiacontractorexam.com/journeyman-plumber/book-package/) | the reference books the exam is written to, new and unmarked | $149
-[Complete Package](https://passyourvirginiacontractorexam.com/journeyman-plumber/complete-package-2026/) | the books, tabs and course together | $344.99
+[Complete Package](https://passyourvirginiacontractorexam.com/journeyman-plumber/complete-package-2026/) | the books, tabs and course together | $354.99
 [Highlighted and Tabbed Books](https://passyourvirginiacontractorexam.com/journeyman-plumber/highlighted-tabbed/) | the reference books already highlighted and permanently tabbed, ready for the exam room | $225
 [Live Virtual Training](https://passyourvirginiacontractorexam.com/journeyman-plumber/live-training/) | live virtual classes with an instructor plus self-study material | $495
 [Books and Courses Rental](https://passyourvirginiacontractorexam.com/journeyman-plumber/rental-package/) | the reference books on rental plus the online course, returned after your exam | $325
@@ -169,7 +169,7 @@ The Pre-Printed Tabs at $29.99 is the lightest way into the Journeyman Plumber e
 
 ### How much does Journeyman Plumber exam prep cost?
 
-Journeyman Plumber exam prep runs from $29.99 to $895 across 12 options: Online Exam Prep Course $295; Pre-Printed Tabs $29.99; Study Guide and Online Course $119.99; Study Guide $59.99; Book Package $149; Complete Package $344.99; and 6 more.
+Journeyman Plumber exam prep runs from $29.99 to $895 across 12 options: Online Exam Prep Course $295; Pre-Printed Tabs $29.99; Study Guide and Online Course $119.99; Study Guide $59.99; Book Package $149; Complete Package $354.99; and 6 more.
 
 ### Is the Journeyman Plumber exam open book?
 

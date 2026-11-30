@@ -34,11 +34,11 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 - Study Guide: the printed study guide with practice exams
 - Written for the Journeyman Electrician exam
 - Books ship from our fulfillment center, 1 Exam Prep
-- Options from $59.95 to $144.95, chosen above before checkout
+- Options from $59.95 to $154.95, chosen above before checkout
 
-The Study Guide costs $59.95 to $144.95 with the options above and is written for the Journeyman Electrician exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Study Guide costs $59.95 to $154.95 with the options above and is written for the Journeyman Electrician exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
-**Options at checkout:** Study Guide; Study Guide + Flash Cards [+$40]; Study Guide + Online Course [+$50]; Study Guide + Online Course + Flash Cards [+$85]. Pick one above and the price updates.
+**Options at checkout:** Study Guide; Study Guide + Flash Cards + Cram Sheet [+$50]; Study Guide + Online Course [+$50]; Study Guide + Online Course + Flash Cards + Cram Sheet [+$95]. Pick one above and the price updates.
 
 ## About this Journeyman Electrician package
 
@@ -202,7 +202,7 @@ The Journeyman Electrician exam is a tradesman exam: one person is licensed, and
 
 ## Other Journeyman Electrician options
 
-[**Online Exam Prep Course** Virginia Journeyman Electrician - Online Exam Prep Course $250](https://passyourvirginiacontractorexam.com/journeyman-electrician/online-course/) · [**Online Exam Prep Course** Virginia NASCLA Journeyman Electrician - Online Exam Prep $295](https://passyourvirginiacontractorexam.com/journeyman-electrician/online-course-2/) · [**Pre-Printed Tabs** Virginia Journeyman Electrician Exam; Pre-Printed Tabs $39.99](https://passyourvirginiacontractorexam.com/journeyman-electrician/tabs/) · [**Study Guide and Flash Cards** 2026 Virginia Journeyman Electrician Exam Prep and Study Gui… $99.95](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-flash-cards-2026/) · [**Study Guide** Virginia 2023 Journeyman Electrician Exam Prep and Study Gui… $59.95](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-2023/) · [**Book Package** Virginia Journeyman Electrician Book Package $399](https://passyourvirginiacontractorexam.com/journeyman-electrician/book-package/) · [**Book Package** Virginia NASCLA Journeyman Electrician Exam Book Package $795](https://passyourvirginiacontractorexam.com/journeyman-electrician/book-package-2/) · [**Study Guide + NEC with Tabs** 2023 Virginia Journeyman Electrician Study Guide & National … $249.95](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-nec-tabs-2023/) [Compare every Journeyman Electrician package →](https://passyourvirginiacontractorexam.com/journeyman-electrician/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
+[**Online Exam Prep Course** Virginia Journeyman Electrician - Online Exam Prep Course $250](https://passyourvirginiacontractorexam.com/journeyman-electrician/online-course/) · [**Online Exam Prep Course** Virginia NASCLA Journeyman Electrician - Online Exam Prep $295](https://passyourvirginiacontractorexam.com/journeyman-electrician/online-course-2/) · [**Pre-Printed Tabs** Virginia Journeyman Electrician Exam; Pre-Printed Tabs $39.99](https://passyourvirginiacontractorexam.com/journeyman-electrician/tabs/) · [**Study Guide and Flash Cards** 2026 Virginia Journeyman Electrician Exam Prep and Study Gui… $109.95](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-flash-cards-2026/) · [**Study Guide** Virginia 2023 Journeyman Electrician Exam Prep and Study Gui… $59.95](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-2023/) · [**Book Package** Virginia Journeyman Electrician Book Package $399](https://passyourvirginiacontractorexam.com/journeyman-electrician/book-package/) · [**Book Package** Virginia NASCLA Journeyman Electrician Exam Book Package $795](https://passyourvirginiacontractorexam.com/journeyman-electrician/book-package-2/) · [**Study Guide + NEC with Tabs** 2023 Virginia Journeyman Electrician Study Guide & National … $249.95](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-nec-tabs-2023/) [Compare every Journeyman Electrician package →](https://passyourvirginiacontractorexam.com/journeyman-electrician/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
 
 ### More tradesman licenses
 [NASCLA Electrical Contractor](https://passyourvirginiacontractorexam.com/electrical-contractor-nascla/) · [Master Electrician](https://passyourvirginiacontractorexam.com/master-electrician/) · [Residential Plumber Tradesman](https://passyourvirginiacontractorexam.com/residential-plumber/) · [Journeyman Plumber](https://passyourvirginiacontractorexam.com/journeyman-plumber/) · [Master Plumber](https://passyourvirginiacontractorexam.com/master-plumber/) · [Virginia exam FAQ](https://passyourvirginiacontractorexam.com/faq/) · [Study tips](https://passyourvirginiacontractorexam.com/blog/)
@@ -211,7 +211,7 @@ The Journeyman Electrician exam is a tradesman exam: one person is licensed, and
 
 ### How much is the Virginia 2026 Journeyman Electrician Exam Prep and Study Guide: 12 Practice Exam?
 
-$59.95 to $144.95 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$59.95 to $154.95 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 

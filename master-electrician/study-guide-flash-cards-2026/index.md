@@ -3,7 +3,7 @@ title: Virginia Master Electrician Study Guide and Flash Cards
 url: https://passyourvirginiacontractorexam.com/master-electrician/study-guide-flash-cards-2026/
 updated: 2026-11-30
 site: Pass Your Virginia Contractor Exam
-description: Study Guide and Flash Cards for the Virginia Master Electrician exam: the study guide with practice exams plus flash cards. $99.95. One-click checkout.
+description: Study Guide and Flash Cards for the Virginia Master Electrician exam: the study guide with practice exams plus flash cards. $109.95. One-click checkout.
 ---
 
 [All licenses](https://passyourvirginiacontractorexam.com/) /[Tradesman licenses](https://passyourvirginiacontractorexam.com/#trades) /[Master Electrician](https://passyourvirginiacontractorexam.com/master-electrician/) /Study Guide and Flash Cards
@@ -12,9 +12,9 @@ Master Electrician · Study Guide and Flash Cards
 
 # 2026 Virginia Master Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams
 
-The 2026 Virginia Master Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams is the study guide with practice exams plus flash cards for the Master Electrician exam (Virginia), at $99.95, 20% off the $125 list price. Books ship from our fulfillment center, 1 Exam Prep.
+The 2026 Virginia Master Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams is the study guide with practice exams plus flash cards for the Master Electrician exam (Virginia), at $109.95, 12% off the $125 list price. Books ship from our fulfillment center, 1 Exam Prep.
 
-$99.95 (was $125) Save 20% [Buy now, go to checkout](https://1examprep.com/cart/45959005831225:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com)
+$109.95 (was $125) Save 12% [Buy now, go to checkout](https://1examprep.com/cart/45959005831225:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center, 1 Exam Prep
@@ -22,7 +22,7 @@ $99.95 (was $125) Save 20% [Buy now, go to checkout](https://1examprep.com/cart/
 
 ## Key takeaways
 
-- Study Guide and Flash Cards: $99.95, down from $125.
+- Study Guide and Flash Cards: $109.95, down from $125.
 - For the Master Electrician exam; the study guide with practice exams plus flash cards.
 - Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
@@ -34,9 +34,9 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 - Study Guide and Flash Cards: the study guide with practice exams plus flash cards
 - Written for the Master Electrician exam
 - Books ship from our fulfillment center, 1 Exam Prep
-- Options from $99.95 to $309.95, chosen above before checkout
+- Options from $109.95 to $319.95, chosen above before checkout
 
-The Study Guide and Flash Cards costs $99.95 to $309.95 with the options above and is written for the Master Electrician exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Study Guide and Flash Cards costs $109.95 to $319.95 with the options above and is written for the Master Electrician exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
 **Options at checkout:** Flash Card Combo; Flash Card Combo + Online Course [$50]; Flash Card Combo + Online Course + NEC Book [$210]. Pick one above and the price updates.
 
@@ -56,12 +56,13 @@ The Virginia Master Electrician examination is administered by PSI after the Boa
 
 ### What You Get
 
-- **2026 Virginia Master Electrician Exam Prep and Study Guide:** A structured review resource designed to support Virginia Master Electrician exam preparation.
-- **Flash Card Combo:** A convenient review tool for electrical theory, formulas, definitions, NEC topics, Virginia licensing topics, calculations, and exam-style recall.
-- **12 Practice Exams:** Multiple practice exams designed to help you build familiarity with Virginia Master Electrician exam-style questions.
-- **2 Full Final Exams:** Final exam-style practice to help you evaluate readiness after completing a broader review.
-- **Practice-Based Study Structure:** A preparation format that helps you identify weak areas, review missed topics, and improve through repetition.
-- **2026 NEC-Based Review:** Study support built around the 2026 National Electrical Code foundation stated in this product title.
+- **2026 Virginia Master Electrician Exam Prep and Practice Exams:** A focused study guide and practice exam resource for Virginia master electrician exam preparation.
+- **12 Practice Exams:** Multiple exam-style practice sets designed to help students build repetition, improve pacing, and identify weak areas.
+- **2 Full Final Exams:** Longer final exam-style reviews that help students practice under a more complete test-prep structure.
+- **2026 Master Electrician Exam Flash Cards & Cram Sheet:** Flash cards based on the 2026 National Electrical Code for active recall and quick review.
+- **Combo Study Format:** Study guide review, practice exams, final exams, and flash cards in one preparation package.
+- **Trusted by 50k Electricians:** A practical exam-prep option for electrical professionals who want organized, trade-focused preparation.
+-
 
 ### Exam Details
 
@@ -237,7 +238,7 @@ The Master Electrician exam is a tradesman exam: one person is licensed, and a c
 
 ### How much is the 2026 Virginia Master Electrician Exam Prep and Study Guide + Flash Card Combo: 1?
 
-$99.95 to $309.95 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$109.95 to $319.95 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 

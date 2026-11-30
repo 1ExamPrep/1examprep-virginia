@@ -47,7 +47,7 @@ Highlighted and Tabbed Books
 
 The reference books already highlighted and permanently tabbed, ready for the exam room.
 
-$3,094 (was $3,295) Save 6%  to $3,559
+$3,094 (was $3,295) Save 6%  to $3,569
 [Buy now](https://1examprep.com/cart/46240734543929:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/nascla-commercial-general-building/highlighted-tabbed/)
 
 Books and Courses Rental

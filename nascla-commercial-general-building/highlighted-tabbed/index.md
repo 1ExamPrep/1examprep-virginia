@@ -34,11 +34,11 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 - Highlighted and Tabbed Books: the reference books already highlighted and permanently tabbed, ready for the exam room
 - Written for the NASCLA Commercial General Building Contractor exam
 - Books ship from our fulfillment center, 1 Exam Prep
-- Options from $3,094 to $3,559, chosen above before checkout
+- Options from $3,094 to $3,569, chosen above before checkout
 
-The Highlighted and Tabbed Books costs $3,094 to $3,559 with the options above and is written for the NASCLA Commercial General Building Contractor exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Highlighted and Tabbed Books costs $3,094 to $3,569 with the options above and is written for the NASCLA Commercial General Building Contractor exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
-**Options at checkout:** Highlighted & Tabbed Book Package; Highlighted & Tabbed Book Package + Online Course [+$395]; Highlighted & Tabbed Books + Online Course + Flash Cards [+$465]. Pick one above and the price updates.
+**Options at checkout:** Highlighted & Tabbed Book Package; Highlighted & Tabbed Book Package + Online Course [+$395]; Highlighted & Tabbed Books + Online Course + Flash Cards / Cram Sheet Combo [+$475]. Pick one above and the price updates.
 
 ## About this NASCLA Commercial General Building Contractor package
 
@@ -280,7 +280,7 @@ The NASCLA Commercial General Building Contractor exam is the technical portion 
 
 ### How much is the Virginia NASCLA Commercial General Building Contractor Exam Complete Book Set - ?
 
-$3,094 to $3,559 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$3,094 to $3,569 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 

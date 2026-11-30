@@ -14,7 +14,7 @@ NASCLA Electrical Contractor · Highlighted and Tabbed Books
 
 The Virginia NASCLA Master Electrical Contractor - Highlighted and Tabbed Book Package is the reference books already highlighted and permanently tabbed, ready for the exam room for the NASCLA Electrical Contractor exam (Virginia), at $1,990, 9% off the $2,190 list price. Books ship from our fulfillment center, 1 Exam Prep. Call (877) 775-9400 with questions first.
 
-$1,990 (was $2,190) Save 9% [Buy now, go to checkout](https://1examprep.com/cart/46440475295801:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com)
+$1,990 (was $2,190) Save 9% [Buy now, go to checkout](https://1examprep.com/cart/51347659784249:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center, 1 Exam Prep
@@ -34,8 +34,11 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 - Highlighted and Tabbed Books: the reference books already highlighted and permanently tabbed, ready for the exam room
 - Written for the NASCLA Electrical Contractor exam
 - Books ship from our fulfillment center, 1 Exam Prep
+- Options from $1,990 to $2,360, chosen above before checkout
 
-The Highlighted and Tabbed Books costs $1,990 and is written for the NASCLA Electrical Contractor exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Highlighted and Tabbed Books costs $1,990 to $2,360 with the options above and is written for the NASCLA Electrical Contractor exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+
+**Options at checkout:** Highlighted & Tabbed Book Set; Highlighted & Tabbed Book Set + Online Course [+$295]; Highlighted & Tabbed Book Set + Online Course + Flash Cards / Cram Sheet Combo [+$370]. Pick one above and the price updates.
 
 ## About this NASCLA Electrical Contractor package
 
@@ -221,7 +224,7 @@ The NASCLA Electrical Contractor exam is a tradesman exam: one person is license
 
 ### How much is the Virginia NASCLA Master Electrical Contractor - Highlighted and Tabbed Book Packa?
 
-$1,990. The price at checkout is the one that applies, and it is shown before you pay.
+$1,990 to $2,360 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 

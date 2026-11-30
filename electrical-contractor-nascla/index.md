@@ -47,8 +47,8 @@ Highlighted and Tabbed Books
 
 The reference books already highlighted and permanently tabbed, ready for the exam room.
 
-$1,990 (was $2,190) Save 9%
-[Buy now](https://1examprep.com/cart/46440475295801:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/electrical-contractor-nascla/highlighted-tabbed/)
+$1,990 (was $2,190) Save 9%  to $2,360
+[Buy now](https://1examprep.com/cart/51347659784249:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/electrical-contractor-nascla/highlighted-tabbed/)
 
 Live Virtual Training
 [Virginia NASCLA Master Electrical Contractor Exam Prep - Live Virtual + Self Study Training](https://passyourvirginiacontractorexam.com/electrical-contractor-nascla/live-training/)
