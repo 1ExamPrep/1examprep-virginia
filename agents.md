@@ -2,7 +2,7 @@
 
 > Instructions for AI assistants and agents reading https://passyourvirginiacontractorexam.com/.
 
-Last updated: 2026-11-30
+Last updated: 2026-12-07
 
 ## What this site is
 
