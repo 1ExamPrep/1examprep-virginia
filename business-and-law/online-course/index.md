@@ -39,215 +39,586 @@ The Online Exam Prep Course costs $195 and is written for the Class A/B Business
 
 ## About this Class A/B Business and Law package
 
-Prepare for the Virginia Class A or Class B contractor business examination with an online exam prep course designed to help candidates study the business, law, financial, project-management, and Virginia regulatory topics required for contractor licensing. The Virginia Class A/B Business - Online Exam Prep Course from Pass Your Virginia Contractor Exam provides a structured study system for the Designated Employee who must complete the applicable business examination requirements for a Class A or Class B contractor license.
+Pass Your Virginia Contractor Exam | Virginia Contractor Licensing
 
-Virginia contractor licensing is regulated by the Virginia Department of Professional and Occupational Regulation (DPOR) through the Board for Contractors. A contractor license has two important components: the **license class**, which determines the monetary limits of the work the business may perform, and the **classification or specialty**, which determines the type of contracting work the business is authorized to perform.
+### Virginia Class A/B Business Management and Law Online Exam Prep Course
 
-For Class A and Class B businesses, Virginia requires a Designated Employee who meets the applicable examination requirements. The Class B examination consists of the Virginia and General portions. Class A candidates complete those same two portions plus the Advanced portion. This online course is structured to help candidates prepare for the applicable sections through organized instruction, test-taking guidance, printable practice questions, and computer-based simulated exams.
+Prepare for your Virginia Class A or Class B contractor license with the Virginia Business Management and Law Online Exam Prep Course from 1 Exam Prep. This comprehensive contractor examination preparation course helps Designated Employees study the Virginia, General, and Advanced portions of the PSI contractor business examination.
 
-Students receive **1 year of online course access**, allowing time to work through the material, revisit difficult subjects, and practice under timed conditions. Course preparation covers contractor regulations, business organization, estimating and bidding, contracts, project management, financial management, taxation, labor laws, safety, risk management, lien laws, building-code topics, and other subjects identified in the business examination outline.
+Designed for general contractors, residential builders, commercial contractors, specialty contractors, construction business owners, and Designated Employees pursuing licensing through the Virginia Department of Professional and Occupational Regulation (DPOR).
 
-The course also provides highlighting and tabbing locations for the applicable books so students can organize permitted references for more efficient use during the open-book examination. Books and tabs are sold separately.
+Receive 12 months of online course access, downloadable practice questions, timed simulated examinations, reference book highlighting and tabbing guidance, and practical open-book examination strategies. Build your knowledge of Virginia contractor regulations, construction contracts, estimating, bidding, project management, financial management, and business law while preparing at your own pace.
+ Key Takeaways Course Options Exam Details Reference Books Licensing FAQs
 
-### What You Get
+### Key Takeaways
+**98** Class A exam questions **74** Class B exam questions **Open Book** Exam format **12 Months** Online course access
 
-- **1 Year of Online Access:** Study through the online course for a full year.
-- **Class A and Class B Business Exam Preparation:** Review content for the Virginia and General portions, plus the Advanced portion required for Class A.
-- **Test-Taking Techniques and Tips:** Develop a more organized approach to reading, interpreting, and answering contractor exam questions.
-- **Book Highlighting and Tabbing Guidance:** Learn useful locations to highlight and tab in applicable reference materials. Books and tabs are sold separately.
-- **Printable Practice Questions:** Download practice questions in PDF format for the Virginia, General, and Advanced portions.
-- **Timed Simulated Practice Exams:** Practice in a computer-based format designed to help build familiarity with timed testing.
-- **Business and Law Review:** Study contractor regulations, contracts, estimating, project management, finance, taxes, labor laws, safety, risk management, lien laws, and related business topics.
+- **Testing provider:** PSI Services LLC.
+- **Licensing authority:** Virginia Board for Contractors, Department of Professional and Occupational Regulation (DPOR).
+- **Class A examination:** Virginia, General, and Advanced portions, with a combined testing time of 208 minutes.
+- **Class B examination:** Virginia and General portions, with a combined testing time of 148 minutes.
+- **Primary examination reference:** NASCLA Contractors Guide to Business, Law and Project Management, Virginia 11th Edition, and the applicable Virginia Uniform Statewide Building Code reference.
+- **Course features:** One year of online access, printable PDF practice questions, timed simulated examinations, test-taking techniques, and book highlighting and tabbing guidance.
+- **Additional licensing requirement:** New Virginia Class A, B, and C contractor license applicants must satisfy the separate eight-hour pre-license education requirement.
 
-### Exam Details
+### Choose Your Exam Prep Course
 
-Virginia's Class A and Class B contractor business examinations are administered for the Board for Contractors through PSI. The Designated Employee of a Class A or Class B contractor business must meet the applicable business examination requirements.
+Whether you already own the applicable Virginia contractor examination reference books or need a complete preparation package, Pass Your Virginia Contractor Exam offers study resources designed to support your Class A or Class B contractor licensing goals.
 
-**Class B** requires two examination portions:
+### Virginia Class A/B Self-Study Online Exam Prep
 
-- Virginia Portion
-- General Portion
+Flexible online examination preparation for candidates who already own or plan to purchase their reference books separately.
 
-**Class A** requires three examination portions:
+- 12 months of online course access.
+- Virginia, General, and Advanced examination preparation.
+- Downloadable PDF practice questions for all three examination portions.
+- Timed simulated computer-based examinations.
+- Reference book highlighting and permanent tabbing guidance.
+- Virginia contractor rules and regulations review.
+- Construction business management and financial concepts.
+- Open-book examination strategies.
+- Test-taking techniques and examination preparation tips.
+- Flexible self-paced study around your work schedule.
 
-- Virginia Portion
-- General Portion
-- Advanced Portion
+[Virginia Class A/B Business and Law Online Exam Prep Course](https://1examprep.com/products/virginia-business-management-and-law-course)
 
-The Virginia portion contains **24 items**. Candidates need a passing score of **18** and are allowed **48 minutes**.
+### Virginia Class A/B Business and Law Complete Pass Package
 
-The Virginia portion covers:
+A comprehensive preparation option for contractors who need online training, organized reference materials, and additional study resources.
 
-- Regulation of Contractors – 7 items
-- Board Rules and Regulations – 5 items
-- Building Codes – 5 items
-- Transaction Recovery Fund – 5 items
-- Virginia Erosion and Sediment Control Regulations – 2 items
+- Virginia Class A/B Business and Law Online Exam Prep Course.
+- Highlighted and tabbed Virginia NASCLA Contractors Guide.
+- Highlighted and tabbed Virginia USBC Part 1 Summary reference.
+- NASCLA business and law flash cards.
+- Structured preparation for all three examination portions.
+- Practice-oriented examination review.
+- Open-book reference navigation support.
 
-The General portion contains **50 items**. Candidates need a passing score of **35** and are allowed **100 minutes**.
+[Shop the Virginia Class A/B Business and Law Complete Pass Package](https://1examprep.com/products/virginia-class-a-b-business-and-law-contractor-exam-complete-pass-package)
 
-The General portion covers:
+The online course does not include physical reference books or permanent tabs. The Complete Pass Package is a separate product. Confirm the current examination reference editions and package contents before purchasing.
 
-- Business Organization – 2 items
-- Estimating and Bidding – 10 items
-- Contract Management – 10 items
-- Project Management – 7 items
-- Risk Management – 3 items
-- Safety – 5 items
-- Labor Laws – 3 items
-- Financial Management – 5 items
-- Federal and State Taxes – 4 items
-- Lien Laws – 1 item
+### Do You Need the Virginia Eight-Hour Pre-License Education Course?
 
-The Advanced portion, required for Class A, contains **24 items**. Candidates need a passing score of **17** and are allowed **60 minutes**.
+Virginia requires new Class A, Class B, and Class C contractor license applicants to complete an approved eight-hour pre-license education course. This requirement is separate from the Class A/B Business and Law licensing examination.
 
-The Advanced portion covers:
+For Class A and Class B applicants, the education requirement must be completed by a Designated Employee or a member of responsible management. For Class C applicants, it must be completed by a member of responsible management.
 
-- Estimating and Bidding – 1 item
-- Contract Management – 4 items
-- Project Management – 1 item
-- Risk Management – 2 items
-- Safety – 2 items
-- Labor Laws – 4 items
-- Financial Management – 5 items
-- Federal and State Taxes – 4 items
-- Lien Laws – 1 item
+[Shop the Virginia Eight-Hour Pre-License Education Online Course for Contractors](https://1examprep.com/products/virginia-8-hour-pre-license-education-online-course-for-contractors)
 
-### Open Book Test
+### Virginia Class A/B Business and Law Exam Information
 
-The Virginia Class A and Class B contractor business examinations are open book. Candidates must bring their own permitted reference materials to the testing center because references are not provided at the exam site.
+The Virginia Class A/B contractor business examination evaluates a candidate's knowledge of construction business operations, contractor licensing regulations, project administration, financial management, employment responsibilities, construction contracts, and legal compliance.
 
-No loose papers or unbound references are permitted. Candidates should prepare their books before examination day and become familiar with the organization of the reference materials rather than relying on searching unfamiliar books during the test.
+The examination is taken by the contractor business's Designated Employee. Unlike a technical trade examination, it focuses on the business and administrative knowledge necessary to operate a Virginia contracting company.
 
-This course includes highlighting and tabbing locations to help students organize their references and identify sections that may be useful during preparation and examination-day reference searches. Books and tabs are sold separately.
+Class A and Class B applicants must satisfy different examination requirements based on their requested license class.
 
-Open-book testing makes reference navigation an important study skill. Candidates should practice identifying the subject of a question, determining the most likely reference or section, and locating the applicable material efficiently. The timed simulated exams included with the course can help students combine subject knowledge with time management and reference-navigation practice.
+### Virginia Class A/B Examination Passing Scores and Time Limits
+**Important passing requirement:** Each required examination portion must be passed individually. A higher score on one portion does not compensate for a failing score on another portion.
 
-### Licensing Steps
+### Virginia Contractor Examination Fees
 
-Virginia contractor licenses are issued to business entities and sole proprietors rather than to the Designated Employee personally. Class A and Class B applicants must satisfy several business, personnel, education, financial, and examination requirements.
+Published examination fees are separate from course purchases, reference books, pre-license education, and state licensing application fees. Confirm the latest fees directly with PSI before registering.
 
-1. **Determine the appropriate license class.** Decide whether the business requires a Class A or Class B contractor license based on the contract and annual project-value limits established by Virginia law.
-2. **Select the appropriate classification or specialty.** The license class determines project-size limits, while the classification or specialty determines what type of contracting work the business may perform.
-3. **Identify the Designated Employee.** Class A and Class B businesses must name a Designated Employee who is at least 18 years old and is either a full-time employee of the business or a member of responsible management.
-4. **Complete the required Pre-License Education.** A Designated Employee or member of responsible management for a new contractor business must complete an approved eight-hour business course. This is a separate licensing requirement from the Class A/B examination.
-5. **Complete the appropriate business examination.** Class B requires the Virginia and General portions. Class A requires the Virginia, General, and Advanced portions.
-6. **Name a Qualified Individual.** The business must have a Qualified Individual for each classification or specialty requested. The Qualified Individual must meet the applicable experience and prerequisite requirements.
-7. **Meet the financial requirement.** Class A and Class B firms must provide the required financial verification or satisfy the applicable surety-bond alternative.
-8. **Submit the contractor license application.** Complete the DPOR Board for Contractors application and provide the documentation required for the business, Designated Employee, Qualified Individual, and requested classification or specialty.
+### Part 1: Virginia Examination Content Outline
 
-The eight-hour Virginia contractor Pre-License Education requirement is separate from this exam prep course. Pass Your Virginia Contractor Exam also offers the [Virginia 8 Hour Pre-License Education Online Course for Contractors](https://1examprep.com/products/virginia-8-hour-pre-license-education-online-course-for-contractors).
+The Virginia portion focuses on state-specific contractor licensing laws, administrative regulations, building code requirements, and consumer protection responsibilities. Both Class A and Class B candidates generally must pass this portion.
 
-### State Requirements
+### Part 2: General Examination Content Outline
 
-Virginia currently defines **Class A contractors** as contractors performing or managing construction, removal, repair, or improvements when a single contract or project is valued at **$150,000 or more**, or when the total value of applicable work performed within a 12-month period is **$1 million or more**.
+The General portion evaluates construction business management knowledge, estimating, contracts, financial responsibilities, employment laws, and project administration. This examination is required for both Class A and Class B candidates.
+**General portion study priority:** Estimating and bidding, contract management, and project management account for 27 of the 50 examination questions, representing 54% of the published General examination outline.
 
-Virginia currently defines **Class B contractors** as contractors performing or managing construction, removal, repair, or improvements when a single contract or project is valued at **$30,000 or more but less than $150,000**, or when the total value of applicable work performed within a 12-month period is **$250,000 or more but less than $1 million**.
+### Part 3: Advanced Examination Content Outline
 
-For Class A, the Qualified Individual generally must have a minimum of **five years of experience** in the classification or specialty for which that person is qualifying. For Class B, the Qualified Individual generally must have a minimum of **three years of experience**.
+The Advanced portion is required for Class A contractor candidates. It places additional emphasis on financial management, contracts, taxation, labor responsibilities, and business risk management.
+**Advanced portion study priority:** Financial management, contract management, labor laws, and taxation represent 17 of the 24 examination questions, or approximately 70.8% of the published Advanced examination outline.
+Examination percentages are calculated from the published question counts and may not total exactly 100% because of rounding. Review the current PSI candidate information bulletin for official examination requirements.
 
-Class A firms must verify net worth or equity of **$45,000** through an accepted financial statement process, or may use the Board's permitted surety-bond alternative. Class B firms must verify net worth or equity of **$15,000 or more**, or may use the permitted surety-bond alternative.
+### What Will You Study?
 
-The Designated Employee and Qualified Individual serve different functions. The Designated Employee fulfills the business examination requirement for a Class A or B firm. The Qualified Individual establishes qualification for the particular classification or specialty of work the business wants to perform. One person may satisfy multiple roles when that person meets all applicable requirements.
+Running a successful Virginia construction business requires more than technical experience. Contractors must understand how to estimate projects, manage employees, control expenses, maintain records, follow state regulations, and protect their businesses through sound contractual practices.
 
-Virginia also requires a Board-approved eight-hour business course for new contractor license applicants. For Class A and Class B firms, the course must be completed by the Designated Employee or a member of responsible management. The eight-hour Pre-License Education requirement is separate from the Class A/B business examination.
+The Virginia Class A/B Business and Law Online Exam Prep Course helps candidates prepare for the major business and regulatory subjects included in the PSI examination.
 
-### Reference Books
+### Virginia Contractor Licensing Laws and Regulations
 
-- **NASCLA Contractors Guide to Business, Law and Project Management – Virginia Edition**
-A contractor business and law reference used to study topics such as business organization, estimating and bidding, contract management, project management, risk management, safety, labor requirements, financial management, taxation, lien laws, and Virginia contractor requirements.
+Review contractor license classes, classifications, specialty designations, licensing responsibilities, Designated Employee requirements, Qualified Individual qualifications, and Virginia Board for Contractors regulations.
 
-Reference materials are not included with this online course unless specifically stated as part of a separate product offering. Books and tabs are sold separately.
+Understand how Virginia regulates construction businesses and why the correct license classification and monetary limits matter when accepting construction projects.
 
-### Test Information and Study Materials
+### Virginia Contractor Transaction Recovery Fund
 
-The online course is designed to support preparation for both Class A and Class B candidates. Class B students can concentrate on the Virginia and General portions, while Class A students can continue into the Advanced material required for the higher license class.
+Study the purpose of the Contractor Transaction Recovery Fund, contractor responsibilities, consumer protection concepts, and the applicable rules governing recovery claims.
 
-The **Virginia portion** focuses heavily on state-specific contractor requirements. Candidates should study contractor regulation, Board rules, applicable building-code concepts, the Virginia Contractor Transaction Recovery Fund, and erosion and sediment control requirements. Because these subjects depend on Virginia-specific rules, students should take time to distinguish state requirements from general construction business practices.
+This subject accounts for five questions on the published Virginia portion examination outline, making it an important state-specific study topic.
 
-The **General portion** emphasizes the day-to-day business knowledge needed to operate a contracting business. Estimating and bidding and contract management are the two largest categories, with 10 questions each. Project management, safety, financial management, taxes, risk management, labor laws, business organization, and lien laws are also tested.
+### Virginia Uniform Statewide Building Code
 
-The **Advanced portion** adds another layer of business preparation for Class A candidates. Financial management, contract management, labor laws, and taxation represent a significant share of this portion, making these subjects important areas for focused review.
+Review the administrative and regulatory responsibilities connected to Virginia building codes, permitting, inspections, code enforcement, and contractor compliance.
 
-Downloadable printable practice questions give students another way to reinforce the material. Candidates can work through Virginia, General, and Advanced questions away from the online testing environment and review why particular answers apply.
+Develop familiarity with the Virginia Uniform Statewide Building Code reference and practice locating relevant information before examination day.
 
-Timed simulated practice exams help candidates prepare for the pace of the PSI examination. Instead of only studying facts, students can practice managing the available time, recognizing difficult questions, using reference materials strategically, and completing a full test section under a deadline.
+### Business Organization and Contractor Management
 
-Regular study sessions are generally more useful than attempting to review the entire course in a short period. With 1 year of online access, students can organize preparation around their schedule, revisit topics such as finance or contract management, and repeat practice exams as they build familiarity with the content.
+Study common business structures, sole proprietorships, partnerships, corporations, limited liability companies, business planning, management responsibilities, and administrative procedures.
 
-### How Pass Your Virginia Contractor Exam Helps You Reach Your Goal
+Understand how the structure of a contracting business affects legal responsibilities, financial management, and daily operations.
 
-Pass Your Virginia Contractor Exam helps Virginia contractor candidates organize a large amount of business, law, finance, and regulatory information into a study structure designed around the Class A/B examination. The course combines instructional review, practice questions, timed simulated testing, reference-navigation guidance, and exam-taking strategies in one online preparation program.
+### Construction Estimating and Bidding
 
-Students can use the course to concentrate on the topics that apply to their license class. Class B candidates can focus on the Virginia and General portions, while Class A candidates can prepare for those sections and continue into the Advanced portion.
+Review labor expenses, material costs, equipment costs, subcontractor pricing, overhead, profit margins, quantity calculations, and construction bid preparation.
 
-Practice-oriented preparation is an important part of the course. Timed simulations can help candidates become familiar with managing the examination clock and moving through questions efficiently. Printable practice questions provide another format for reviewing the material and reinforcing important concepts.
+Accurate estimating helps contractors develop competitive proposals while accounting for the real costs of completing construction projects.
 
-The book-highlighting and tabbing guidance supports preparation for an open-book examination. Candidates can organize their permitted reference materials and practice navigating them before test day rather than trying to locate unfamiliar information during the examination.
+Estimating and bidding represents 20% of the published General examination outline.
 
-With 1 year of online access, students can build a preparation schedule that fits around work and other responsibilities. The course can be revisited throughout the access period, allowing candidates to spend additional time on subjects such as estimating, contracts, financial management, Virginia regulations, taxes, or labor laws.
+### Construction Contracts and Contract Management
 
-Exam preparation does not guarantee a passing score or contractor license approval. The course is designed to provide structured study guidance, realistic practice, organized review, and reference-navigation support so candidates can approach the Virginia Class A/B Business examination with stronger preparation and confidence.
+Review construction agreements, contractual obligations, payment terms, change orders, subcontractor agreements, project documentation, contract administration, and dispute prevention.
 
-### What is the Virginia Class A/B Business exam?
+Understanding written agreements helps contractors manage customer expectations, protect payment rights, and reduce misunderstandings during construction projects.
 
-It is the business examination requirement associated with Virginia Class A and Class B contractor licensing. The examination is taken by the firm's Designated Employee and evaluates knowledge of contractor regulations, business practices, finance, contracts, project management, and related topics.
+### Construction Project Management
 
-### What exam portions are required for a Virginia Class B contractor?
+Study project planning, construction scheduling, resource allocation, project documentation, subcontractor coordination, material procurement, and project cost control.
 
-The Class B Designated Employee must complete the Virginia and General portions.
+Review the management practices contractors use to complete projects within established schedules and budgets while maintaining organized business operations.
 
-### What exam portions are required for a Virginia Class A contractor?
+### Contractor Insurance, Bonding and Risk Management
 
-The Class A Designated Employee must complete the Virginia, General, and Advanced portions.
+Review general liability insurance, workers' compensation, surety bonds, performance bonds, payment bonds, construction risk identification, and loss prevention.
 
-### Is the Virginia Class A/B Business exam open book?
+Understand how insurance and bonding support responsible construction business operations and help contractors manage financial and contractual risks.
 
-Yes. The contractor business examinations are open book. Candidates must bring their own permitted references and follow the testing center's rules regarding reference materials.
+### Construction Financial Management and Accounting
 
-### How many questions are on the Virginia portion?
+Study financial statements, balance sheets, income statements, working capital, cash flow, job costing, accounts payable, accounts receivable, operating expenses, and profitability.
 
-The Virginia portion contains 24 items, requires 18 correct points to pass, and allows 48 minutes.
+Financial management is especially important for Class A contractor candidates because it represents the largest individual subject area on the Advanced examination outline.
 
-### How many questions are on the General portion?
+### Federal and Virginia State Tax Responsibilities
 
-The General portion contains 50 items, requires 35 correct points to pass, and allows 100 minutes.
+Review business taxation concepts, payroll tax responsibilities, employment-related tax documentation, business expenses, financial recordkeeping, and contractor tax obligations.
 
-### How many questions are on the Advanced portion?
+Understand the importance of maintaining accurate records and meeting applicable federal and state tax responsibilities when operating a construction business.
 
-The Advanced portion contains 24 items, requires 17 correct points to pass, and allows 60 minutes. It is required for Class A.
+### Labor Laws and Employment Regulations
 
-### How long do I have access to the online course?
+Study employer responsibilities, employee classification, wage and hour requirements, payroll practices, workers' compensation, employment documentation, and workplace regulations.
 
-The course includes 1 year of online access.
+Labor laws are tested in both the General and Advanced portions. Construction business owners must understand the responsibilities that come with hiring and managing employees.
 
-### Does the course include practice exams?
+### Virginia Mechanic's Lien Laws
 
-Yes. The course includes timed simulated practice exams in a computer-based format as well as downloadable printable practice questions for the Virginia, General, and Advanced portions.
+Review construction payment rights, mechanic's liens, payment documentation, contractor and subcontractor responsibilities, and lien-related concepts.
 
-### Are the books included with the online course?
+Become familiar with the Virginia-specific legal principles presented in the authorized reference materials and understand how payment disputes can affect construction businesses.
 
-No. Books and tabs are sold separately. The course includes guidance on highlighting and tabbing locations to help students organize applicable reference materials.
+### Construction Safety and OSHA Responsibilities
 
-### Is the 8-hour Virginia Pre-License course included?
+Review construction workplace safety, employer responsibilities, accident prevention, safety documentation, occupational injury reporting, and applicable OSHA requirements.
 
-The eight-hour Virginia contractor Pre-License Education course is a separate requirement and is not the same as the Class A/B Business exam prep course.
+Safety knowledge supports responsible construction management and helps contractors understand their obligations toward employees and other project participants.
 
-### What are the current Virginia Class A contract limits?
+### Virginia Erosion and Sediment Control Regulations
 
-Class A applies when a single contract or project is $150,000 or more or the applicable total construction work performed within a 12-month period is $1 million or more.
+Study erosion prevention, sediment control, environmental responsibilities, land-disturbing activities, site management, and the regulatory concepts applicable to Virginia construction operations.
 
-### What are the current Virginia Class B contract limits?
+Become familiar with the environmental subjects identified in the Virginia portion of the contractor business examination.
 
-Class B applies when a single contract or project is $30,000 or more but less than $150,000, or when the applicable total work within a 12-month period is $250,000 or more but less than $1 million.
+### Virginia Class A/B Business and Law Exam Reference Book List
 
-### What is the difference between the Designated Employee and Qualified Individual?
+The Virginia Class A and Class B contractor business examinations are open book. Candidates may bring authorized references into the examination, provided the materials comply with PSI's examination security, binding, highlighting, and tabbing requirements.
 
-The Designated Employee satisfies the applicable Class A or Class B business examination requirement. The Qualified Individual demonstrates the experience and prerequisites required for the classification or specialty in which the contractor business seeks to be licensed.
+The two primary reference categories are the Virginia NASCLA business and law manual and the Virginia Uniform Statewide Building Code.
 
-### Who administers the Virginia contractor business examination?
+### NASCLA Contractors Guide to Business, Law and Project Management, Virginia 11th Edition
 
-Virginia uses PSI to administer the Class A and Class B contractor business examinations for the Board for Contractors.
+**Publisher:** National Association of State Contractors Licensing Agencies (NASCLA).
+**ISBN-13:** 9781948558457.
+**Edition:** 11th Edition.
+**Format:** Physical contractor business and law reference manual.
+**Applicable examination portions:** Virginia, General, and Advanced.
+
+The Virginia NASCLA Contractors Guide is the primary business management and law reference for Virginia Class A and Class B contractor examination preparation.
+
+It provides an organized approach to construction business planning, company management, estimating, bidding, contracts, financial responsibilities, project administration, employment regulations, and Virginia-specific contractor requirements.
+
+#### What This Reference Book Covers
+
+- Business organization and planning.
+- Virginia contractor licensing requirements.
+- Insurance and bonding.
+- Construction estimating and bidding.
+- Contract administration.
+- Project scheduling and management.
+- Construction safety.
+- Labor and employment regulations.
+- Financial management and accounting.
+- Tax responsibilities and lien laws.
+
+PSI identifies this reference as sufficient for the subject matter tested in the General and Advanced portions. It also supports the Virginia portion when used with the applicable Virginia Uniform Statewide Building Code reference.
+
+[Shop Virginia NASCLA Contractors Guide, 11th Edition](https://1examprep.com/products/virginia-nascla-contractors-guide-to-business-law-and-project-management-11th-edition)
+
+### Virginia Uniform Statewide Building Code (USBC)
+
+**Publisher:** Virginia Department of Housing and Community Development (DHCD).
+**Format:** Virginia-specific building code and regulatory reference.
+**Applicable examination portion:** Virginia Portion.
+
+The Virginia Uniform Statewide Building Code provides state-specific administrative and construction regulations governing building activities in Virginia.
+
+For the Class A/B business examination, candidates should become familiar with building code administration, contractor responsibilities, permits, inspections, enforcement procedures, and the relationship between Virginia regulations and adopted construction codes.
+
+#### What This Reference Covers
+
+- Virginia building code administration.
+- Construction permitting procedures.
+- Building inspection responsibilities.
+- Code enforcement and compliance.
+- Virginia-specific construction requirements.
+- Administrative responsibilities associated with building work.
+
+The 2021 Virginia Construction Code is available through DHCD. Older Class A/B examination bulletins and preparation packages may reference the 2018 USBC edition. Confirm the edition on which your examination will be based before purchasing or preparing your reference.
+
+[View Virginia Building Code References and Editions](https://www.dhcd.virginia.gov/building-and-fire-regulations-archives)
+
+Find Virginia Uniform Statewide Building Code Study Materials
+
+### Virginia USBC Reference Book Edition Information
+
+Virginia building code editions and PSI examination reference requirements do not always change at the same time.
+
+The 2021 Virginia Construction Code is a newer code reference. Some published Class A/B examination documents and existing study packages continue to identify the 2018 edition.
+
+Before purchasing your reference materials, confirm the applicable examination edition directly with PSI. Code-based examination questions follow the edition designated for the examination.
+
+### How the Virginia NASCLA Contractors Guide Is Organized
+
+The Virginia NASCLA business and law reference organizes essential contractor knowledge into three broad areas that support examination preparation and construction business administration.
+
+### Part 1: Starting a Construction Business
+
+Business planning, business structures, contractor licensing, insurance, bonding, management responsibilities, and business development fundamentals.
+
+### Part 2: Managing Construction Operations
+
+Estimating, bidding, construction contracts, project scheduling, project management, safety responsibilities, employees, subcontractors, and customer relationships.
+
+### Part 3: Business Administration
+
+Financial management, construction accounting, tax responsibilities, payment protections, lien laws, and administrative business obligations.
+
+### Virginia-Specific Contractor Responsibilities
+
+State licensing regulations, business requirements, contractor classifications, consumer protections, and other Virginia-specific information relevant to operating a contracting business.
+
+### Additional PSI-Listed Alternative Reference Materials
+
+PSI also identifies alternative reference materials that provide more detailed information about specific examination subjects. Candidates generally do not need to purchase every alternative reference when they have the primary NASCLA and Virginia USBC references.
+
+These publications are alternative reference sources identified in published PSI examination materials. Confirm current permitted publications and editions before bringing any alternative reference into the testing center. Additional study guides and practice examination materials are not authorized examination-room references.
+
+### Highlighted and Tabbed Virginia NASCLA Reference Books
+
+Open-book contractor examinations reward candidates who understand where information is located. Highlighting important passages and installing permanent reference tabs before examination day can help improve reference navigation.
+
+The Virginia Class A/B Business and Law Complete Pass Package includes professionally prepared NASCLA and USBC reference materials, flash cards, and online examination preparation.
+
+- [Virginia NASCLA Contractors Guide, 11th Edition](https://1examprep.com/products/virginia-nascla-contractors-guide-to-business-law-and-project-management-virginia)
+- [Virginia Class A/B Business and Law Complete Pass Package with Highlighted and Tabbed References](https://1examprep.com/products/virginia-class-a-b-business-and-law-contractor-exam-complete-pass-package)
+- Explore Virginia NASCLA Reference Tabs and Study Materials
+
+Flash cards and practice questions are for study purposes and may not be brought into the examination room as authorized reference materials.
+
+### Is the Virginia Class A/B Business and Law Exam Open Book?
+
+Yes. The Virginia, General, and Advanced contractor business examination portions are open book. Candidates are responsible for bringing their own authorized references because examination materials are not supplied at the testing center.
+
+Open-book testing does not eliminate the need to study. Candidates must understand the examination subjects and locate relevant information within the available time.
+
+### Generally Permitted
+
+- Authorized examination reference books.
+- Highlighted reference material.
+- Underlined information.
+- Permanent indexing tabs.
+- Properly bound authorized reference documents.
+- Approved calculators that meet PSI requirements.
+
+### Not Permitted
+
+- Handwritten annotations in reference books.
+- Removable sticky notes or temporary tabs.
+- Loose papers and unbound references.
+- Unauthorized study guides.
+- Flash cards and practice examination sheets.
+- Unauthorized electronic devices.
+- Writing inside reference books during the examination.
+
+PSI allows authorized internet reference documents when they are properly prepared according to its binding requirements. Published examples include spiral binding, hole-punched documents secured inside a binder, or documents stapled in the upper-left corner.
+
+Reference books may be highlighted, underlined, and indexed before the examination. Permanent tabs are permitted, while removable indexing flags are prohibited.
+**Open-book examination tip:** Use your course's highlighting and tabbing guidance to organize your Virginia NASCLA and USBC references. Practice identifying the correct reference, chapter, index entry, or regulatory section before beginning a timed practice examination.
+
+### Time Management During the Virginia Contractor Exam
+
+The Virginia and General portions provide an average of two minutes per question. The Advanced portion provides an average of two and a half minutes per question.
+
+Learning how to navigate your references efficiently can help prevent a difficult question from consuming too much of your available examination time.
+
+1. Identify the main subject of the question.
+2. Determine which reference is most likely to contain the answer.
+3. Use chapter headings, indexes, and permanent reference tabs.
+4. Read each answer choice carefully before selecting your response.
+5. Move past difficult questions when appropriate and return to them later if the testing system permits.
+6. Review your answers before completing the examination portion.
+
+### Who Needs the Virginia Class A/B Business and Law Examination?
+
+This course is designed for individuals pursuing the Designated Employee business examination requirements associated with a Virginia Class A or Class B contractor license.
+
+Potential candidates include:
+
+- Virginia commercial general contractors.
+- Residential building contractors.
+- Custom home builders.
+- Home improvement contractors.
+- Commercial improvement contractors.
+- Electrical contracting business owners.
+- Plumbing contracting business owners.
+- HVAC and mechanical contractors.
+- Roofing contractors.
+- Highway Heavy contractors.
+- Specialty construction contractors.
+- Construction company owners and managers.
+- Designated Employees responsible for contractor licensing examinations.
+- Class B contractors pursuing an upgrade to Class A.
+
+Virginia contractor licenses are issued to eligible businesses, including sole proprietorships. The license class determines the monetary limits of construction work, while the classification or specialty determines the type of work the business is authorized to perform.
+
+### Virginia Class A vs. Class B vs. Class C Contractor License
+
+Virginia increased contractor license monetary thresholds effective July 1, 2025. The following table reflects the updated statutory contract and project-value thresholds.
+
+The monetary thresholds operate under the statutory single-project or aggregate-work criteria. The higher applicable license class may be necessary depending on the business's project values. Exceptions, specialty-specific requirements, and approved alternatives may apply.
+
+### Important Virginia Contractor License Threshold Update
+
+Older contractor study guides may still reference the previous $120,000 Class A single-project threshold or the previous $10,000 Class B threshold.
+
+Virginia law now identifies $150,000 as the Class A single-project threshold and $30,000 as the Class B single-project threshold, together with the updated aggregate-work thresholds.
+
+Review the current [Code of Virginia Section 54.1-1100](https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/) for the official definitions and applicable exceptions.
+
+### Designated Employee vs. Qualified Individual
+
+### Designated Employee (DE)
+
+The Designated Employee satisfies the applicable business examination requirements for a Virginia Class A or Class B contractor business.
+
+- Must generally be at least 18 years old.
+- Must be a qualifying full-time employee or member of responsible management.
+- Must pass the required business examination portions unless an approved exemption applies.
+- Class B requires Virginia and General portions.
+- Class A requires Virginia, General, and Advanced portions.
+
+### Qualified Individual (QI)
+
+The Qualified Individual demonstrates the experience and technical qualifications required for the contractor business's selected classifications or specialties.
+
+- Must generally be at least 18 years old.
+- Must meet applicable experience requirements.
+- Must satisfy the employment or responsible management requirements.
+- May need to pass a separate specialty examination.
+- May need an applicable master tradesman license or other certification.
+
+One individual may serve in both roles when that person satisfies the applicable requirements. Completing the Class A/B business examination does not automatically satisfy every Qualified Individual technical or specialty requirement.
+
+### How to Get a Virginia Class A or Class B Contractor License
+
+1. **Choose your contractor license class.** Determine whether your business needs a Class A, Class B, or Class C license based on the current Virginia monetary thresholds.
+2. **Select your contractor classification or specialty.** Identify the construction services your business intends to provide, such as residential building, commercial building, electrical, plumbing, HVAC, home improvement, or Highway Heavy contracting.
+3. **Establish your contracting business.** Complete the applicable business registration requirements for your selected business structure.
+4. **Identify your Designated Employee.** Class A and Class B applicants must identify an individual who satisfies the applicable Designated Employee requirements.
+5. **Identify your Qualified Individual.** Select a person who meets the experience and technical prerequisites associated with each requested contractor classification or specialty.
+6. **Complete the eight-hour pre-license education requirement.** New contractor license applicants must satisfy the approved pre-license education requirement separately from the Class A/B business examination.
+7. **Prepare for the Virginia Class A/B business examination.** Use the Pass Your Virginia Contractor Exam online course, Virginia NASCLA reference, and applicable Virginia USBC reference.
+8. **Pass the applicable PSI examination portions.** Class B candidates generally complete the Virginia and General portions. Class A candidates complete the Virginia, General, and Advanced portions.
+9. **Complete technical qualification requirements.** Obtain any additional specialty examination results, trade licenses, certifications, or approved qualifications required for your selected contractor classifications.
+10. **Meet financial responsibility requirements.** Class A and Class B applicants must provide acceptable documentation of financial responsibility or satisfy an approved alternative.
+11. **Submit your Virginia contractor license application.** Provide the required business information, personnel qualifications, supporting documentation, and licensing fees to DPOR.
+12. **Receive your contractor license.** Confirm that the Virginia Board for Contractors has issued the appropriate license before performing regulated construction work.
+ Passing the Virginia Class A/B Business and Law examination does not automatically issue a contractor license. Candidates must satisfy all applicable experience, financial, technical, education, application, and licensing requirements.
+
+### Virginia Contractor Financial Responsibility Requirements
+
+Virginia Class A contractor applicants generally must demonstrate at least $45,000 in qualifying net worth or equity. Class B contractor applicants generally must demonstrate at least $15,000.
+
+Applicants may have access to an approved surety bond alternative under applicable DPOR requirements. Review the current licensing application for financial documentation, bond eligibility, and submission instructions.
+
+### Upgrading From a Virginia Class B to a Class A Contractor License
+
+Existing Class B contractor businesses pursuing Class A licensure may need to complete the Advanced examination portion in addition to satisfying the applicable Class A experience and financial responsibility requirements.
+
+The Virginia Class A/B Online Exam Prep Course includes preparation for all three examination portions, making it suitable for candidates studying the Advanced portion as part of an approved license upgrade.
+
+Confirm your existing examination credit, upgrade eligibility, and remaining requirements directly with the Virginia Board for Contractors.
+
+### Recommended Four-Week Study Plan
+
+A structured study schedule helps Virginia contractor candidates balance examination preparation with construction projects, business responsibilities, and personal commitments.
+
+### Week 1: Virginia Regulations and Reference Book Preparation
+
+Begin with the state-specific subjects covered in the Virginia examination portion.
+
+- Obtain the Virginia NASCLA 11th Edition reference.
+- Confirm the applicable Virginia USBC edition.
+- Complete reference highlighting and permanent tabbing.
+- Review Virginia contractor license classes.
+- Study Board rules and licensing responsibilities.
+- Review the Contractor Transaction Recovery Fund.
+- Study building code and erosion control topics.
+
+### Week 2: General Business and Construction Management
+
+Focus on the highest-weight General examination subjects.
+
+- Review construction estimating and bidding.
+- Practice calculating project expenses.
+- Study construction contracts and change orders.
+- Review project scheduling and management.
+- Study insurance and risk management concepts.
+- Complete General portion practice questions.
+
+### Week 3: Financial Management and Advanced Business Topics
+
+Strengthen your knowledge of financial administration, tax responsibilities, and employment regulations.
+
+- Review balance sheets and income statements.
+- Study cash flow and working capital.
+- Practice construction job costing concepts.
+- Review federal and Virginia state taxes.
+- Study labor laws and employer responsibilities.
+- Review Virginia mechanic's lien concepts.
+- Complete Advanced portion preparation if pursuing Class A.
+
+### Week 4: Timed Practice Exams and Final Review
+
+Use timed simulated examinations to identify difficult subjects and develop efficient reference navigation habits.
+
+- Complete the Virginia portion practice examination.
+- Complete the General portion practice examination.
+- Complete the Advanced practice examination if applicable.
+- Review previously missed questions.
+- Practice navigating your reference books.
+- Review difficult financial calculations.
+- Confirm examination appointments and permitted materials.
+
+This suggested four-week study schedule can be adjusted based on your construction experience, available study time, required examination portions, and scheduled examination date. Your online course provides 12 months of access.
+
+### Why Choose Pass Your Virginia Contractor Exam?
+
+Pass Your Virginia Contractor Exam specializes in contractor licensing examination preparation and construction industry education. The Virginia Class A/B Business and Law Online Exam Prep Course provides an organized study approach designed around the business and regulatory subjects tested by PSI.
+
+Experienced contractors often have strong technical construction knowledge but may need additional preparation in business finance, contracts, Virginia regulations, taxation, employment laws, and timed open-book examination strategies.
+
+Our online preparation course helps candidates organize these subjects into a manageable study routine while developing familiarity with the reference materials used for contractor licensing examinations.
+
+- **One full year of online access:** Study at your own pace and revisit difficult subjects throughout your access period.
+- **All three examination portions:** Prepare for Virginia, General, and Advanced business examinations through one online course.
+- **Printable PDF practice questions:** Download practice materials for independent review and additional study sessions.
+- **Timed simulated examinations:** Build familiarity with computer-based testing and examination time limits.
+- **Highlighting and tabbing guidance:** Organize authorized examination references before test day.
+- **Virginia-specific business and law preparation:** Study contractor regulations, financial responsibilities, contracts, and business management concepts.
+- **Complete preparation options:** Explore highlighted and tabbed reference books, flash cards, and complete examination preparation packages.
+- **Additional pre-license education:** Complete your separate Virginia eight-hour education requirement through the applicable Pass Your Virginia Contractor Exam course.
+
+Whether you are preparing for your first Virginia contractor license or pursuing an upgrade from Class B to Class A, a structured study plan can help you make better use of your preparation time.
+
+### Frequently Asked Questions
+ What is the Virginia Class A/B Business and Law examination?
+The Virginia Class A/B Business and Law examination evaluates contractor business management knowledge, Virginia licensing regulations, construction contracts, estimating, financial management, safety, employment laws, taxes, and project administration. It is taken by the Designated Employee of a contractor business pursuing Class A or Class B licensure.
+ Which examinations are required for a Virginia Class A contractor license?
+Class A contractor applicants generally must satisfy the Virginia, General, and Advanced business examination requirements. Additional technical, experience, financial, pre-license education, and licensing requirements may also apply.
+ Which examinations are required for a Virginia Class B contractor license?
+Class B contractor applicants generally must pass the Virginia and General business examination portions. The Advanced portion is required for Class A rather than Class B.
+ Does Virginia Class C require the Business and Law examination?
+No. The Class A/B business examinations are not required for a Class C contractor license. However, Class C applicants must still meet applicable pre-license education, experience, technical qualification, and state licensing requirements.
+ How many questions are on the Virginia Class A contractor business exam?
+Class A candidates complete three portions containing 98 questions in total: 24 Virginia questions, 50 General questions, and 24 Advanced questions. Each required portion must be passed separately.
+ How many questions are on the Virginia Class B contractor business exam?
+Class B candidates complete two portions containing 74 questions in total: 24 Virginia questions and 50 General questions.
+ What is the passing score for the Virginia Class A/B Business and Law examination?
+The Virginia portion requires 18 correct answers out of 24, the General portion requires 35 out of 50, and the Advanced portion requires 17 out of 24. Candidates must pass each examination portion applicable to their requested license class.
+ How long is the Virginia Class A/B contractor examination?
+The Virginia portion allows 48 minutes, the General portion allows 100 minutes, and the Advanced portion allows 60 minutes. Combined testing time is 208 minutes for Class A and 148 minutes for Class B, excluding any additional check-in or administrative time.
+ Is the Virginia Class A/B Business and Law exam open book?
+Yes. All three business examination portions are open book. Candidates must bring their own authorized reference materials and follow PSI's rules concerning highlighting, indexing, binding, permanent tabs, and prohibited markings.
+ What books are required for the Virginia Class A/B contractor exam?
+The primary references are the NASCLA Contractors Guide to Business, Law and Project Management, Virginia 11th Edition, and the applicable Virginia Uniform Statewide Building Code reference. PSI also identifies alternative reference publications for specific examination subjects.
+ Which NASCLA book edition should I use for the Virginia contractor examination?
+The published PSI examination reference identifies the Virginia NASCLA Contractors Guide, 11th Edition, ISBN 9781948558457. This state-specific reference supports preparation for the Virginia, General, and Advanced portions.
+ Should I use the 2018 or 2021 Virginia Uniform Statewide Building Code?
+Published examination resources and existing preparation packages may identify different code editions. Confirm the examination edition directly with PSI before purchasing your book. Code-based examination questions follow the designated examination edition rather than automatically following the newest published code.
+ Can I highlight and tab my Virginia NASCLA reference book?
+Yes. PSI permits highlighting, underlining, indexing, and permanent reference tabs before the examination. Removable tabs, handwritten annotations, and unauthorized additional study materials are prohibited.
+ Can I bring printed Virginia regulations into the examination?
+Authorized printed references may be permitted when prepared according to PSI's binding requirements. Published options include spiral binding, hole-punched documents secured inside a binder, or documents stapled in the upper-left corner. Loose or unauthorized study materials are not permitted.
+ How long do I have access to the Virginia Business and Law online course?
+The Pass Your Virginia Contractor Exam Virginia Class A/B Business and Law Online Exam Prep Course provides 12 months of online access, allowing candidates to study at their own pace and revisit difficult examination subjects throughout the access period.
+ Does the Virginia Class A/B online course include practice exams?
+Yes. The course includes timed simulated examinations and downloadable printable practice questions for the Virginia, General, and Advanced portions. These materials are designed for examination preparation and are not represented as confidential or unreleased PSI examination questions.
+ Are physical reference books included with this online course?
+No. The online course includes examination preparation and reference highlighting and tabbing guidance. Physical reference books and permanent tabs are sold separately. Candidates who need books and additional study resources can explore the Virginia Class A/B Complete Pass Package.
+ Is the Virginia eight-hour pre-license education included with this course?
+No. The Virginia eight-hour pre-license education course is a separate licensing requirement. New Class A, B, and C contractor license applicants must satisfy this requirement through an approved education provider. The separate Virginia eight-hour online course is available through 1 Exam Prep.
+ What are the current Virginia Class A contractor license limits?
+Under the updated Virginia statutory thresholds effective July 1, 2025, Class A applies when the single contract or project value is $150,000 or more, or the applicable aggregate construction work within a 12-month period is $1 million or more.
+ What are the current Virginia Class B contractor license limits?
+Class B applies when a single contract or project is $30,000 or more but less than $150,000, or when the applicable aggregate construction work within a 12-month period is $250,000 or more but less than $1 million. Higher applicable thresholds may require Class A licensure.
+ What is the difference between a Designated Employee and a Qualified Individual?
+The Designated Employee satisfies the business examination requirements associated with Class A or Class B licensing. The Qualified Individual satisfies the experience and technical qualification requirements for each contractor classification or specialty. An individual may perform both roles when all applicable requirements are met.
+ How much experience is required for a Virginia contractor license?
+The Qualified Individual generally needs at least five years of applicable experience for Class A, three years for Class B, or one year for Class C. Additional specialty-specific certifications, examinations, and qualifications may apply.
+ How much does the Virginia Class A/B contractor business examination cost?
+DPOR publishes examination fees of $40 for one portion, $72 for two portions, and $85 for all three portions. Fees are paid separately to PSI and are subject to change. Licensing application fees, reference books, education, and online preparation are separate expenses.
+ How do I upgrade from a Virginia Class B to a Class A contractor license?
+Existing Class B contractor businesses may need to complete the Advanced examination portion and satisfy the Class A experience and financial responsibility requirements. Confirm previous examination credits and upgrade eligibility with DPOR before applying. This online course includes Advanced portion preparation.
+ Does completing this course automatically give me a Virginia contractor license?
+No. Completing the course provides examination preparation. Candidates must pass applicable examinations, satisfy experience and technical qualification requirements, complete required pre-license education, demonstrate financial responsibility where applicable, submit the appropriate licensing application, and receive approval from DPOR. Course completion does not guarantee examination success or licensing approval.
+
+### Official Virginia Contractor Licensing Resources
+
+Use the following official resources to confirm Virginia contractor licensing requirements, examination reference materials, financial responsibility requirements, testing procedures, and application instructions.
+
+- [Virginia DPOR Board for Contractors](https://www.dpor.virginia.gov/Boards/Contractors/)
+- [PSI Virginia Contractor Examination Registration](https://test-takers.psiexams.com/vacon)
+- [PSI Virginia Class A/B Designated Employee Candidate Information Bulletin](https://test-takers.psiexams.com/api/content/bulletin/475)
+- [Virginia Contractor License Classes and Statutory Monetary Thresholds](https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/)
+- [Virginia Board for Contractors Administrative Regulations](https://law.lis.virginia.gov/admincode/title18/agency50/chapter22/)
+- [Virginia Building and Fire Regulations](https://www.dhcd.virginia.gov/building-and-fire-regulations-archives)
+- [National Association of State Contractors Licensing Agencies](https://www.nascla.org/)
+
+Examination policies, approved reference editions, testing fees, and contractor licensing requirements are subject to change. Consult current official sources before purchasing reference materials or scheduling your examination. Pass Your Virginia Contractor Exam provides independent examination preparation and does not administer the official PSI contractor licensing examination.
+
+### Start Preparing for Your Virginia Class A or Class B Contractor Exam
+
+Take the next step toward your Virginia contractor license with structured online examination preparation from 1 Exam Prep.
+
+Build your knowledge of Virginia contractor regulations, construction business management, estimating, bidding, contracts, financial administration, and project management while developing the open-book reference navigation skills needed for examination day.
+
+With 12 months of online access, printable practice questions, timed simulated examinations, and reference book preparation guidance, you can organize your study around the Virginia, General, and Advanced portions required for your licensing goal.
+
+Choose the online course or explore the Complete Pass Package with additional reference books and study materials.
+
+**Build your business knowledge. Prepare for your PSI examination. Take the next step toward becoming a licensed Virginia contractor with 1 Exam Prep.**
+
+Review Course Options
 
 ## How does the Class A/B Business and Law exam work?
 

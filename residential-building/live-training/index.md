@@ -39,6 +39,7 @@ The Live Virtual Training costs $595 and is written for the Residential Building
 
 ## About this Residential Building Contractor (RBC) package
 
+Virginia Residential Building Contractor Exam Prep - Live Virtual + Self Study Training
 Prepare for the Virginia Residential Building Contractor examination with a flexible training program that combines **Live Virtual instruction** with **Self Study exam preparation**. This training format is designed for candidates who want the structure and interaction of scheduled instructor-led classes while also having the flexibility to review residential construction concepts, practice exam questions, and work with the reference books independently.
 
 Virginia identifies Residential Building Contracting by the classification abbreviation **RBC**. The classification covers construction, remodeling, repair, improvement, removal, or demolition involving dwellings and townhouses as defined by the Virginia Uniform Statewide Building Code, including accessory buildings and structures located on those properties. The classification does not itself provide authority for electrical, plumbing, HVAC, or gas-fitting services.
@@ -121,16 +122,16 @@ Successful completion of the required examination occurs before the contractor a
 
 ### Reference Books
 
-- **NASCLA Contractors Guide to Business, Law and Project Management, 14th Edition**
- This contractor-focused reference supports study of business organization, project management, estimating, contracts, financial management, risk management, employment considerations, and other subjects related to operating and managing a contracting business.
+- **NASCLA Contractors Guide to Business, Law and Project Management, 11th Edition**
+This contractor-focused reference supports study of business organization, project management, estimating, contracts, financial management, risk management, employment considerations, and other subjects related to operating and managing a contracting business.
 - **Virginia Uniform Statewide Building Code, 2018**
- This Virginia-specific reference provides state building-code and regulatory material useful for understanding construction requirements and Virginia's building regulatory structure.
+This Virginia-specific reference provides state building-code and regulatory material useful for understanding construction requirements and Virginia's building regulatory structure.
 - **International Residential Code for One- and Two-Family Dwellings, 2021**
- This residential code reference covers requirements for one- and two-family dwellings and townhouses. Candidates can use it to review building planning, foundations, structural systems, framing, exterior construction, means of egress, and other residential building requirements.
+This residential code reference covers requirements for one- and two-family dwellings and townhouses. Candidates can use it to review building planning, foundations, structural systems, framing, exterior construction, means of egress, and other residential building requirements.
 - **Carpentry and Building Construction, 2016**
- This practical construction reference supports study of carpentry, foundations, floor systems, wall framing, roofs, exterior construction, interior work, materials, tools, plans, and other residential building methods.
+This practical construction reference supports study of carpentry, foundations, floor systems, wall framing, roofs, exterior construction, interior work, materials, tools, plans, and other residential building methods.
 - **Builders Technical Supplement, 2011**
- This technical reference provides additional material useful for residential building contractor exam preparation and complements the construction textbook and residential code references.
+This technical reference provides additional material useful for residential building contractor exam preparation and complements the construction textbook and residential code references.
 
 The books should be incorporated into preparation from the beginning. Candidates who regularly work with the references during Live Virtual and Self Study training can develop a better understanding of which book addresses each type of question.
 
@@ -186,7 +187,7 @@ Yes. Virginia's contractor specialty examination rules permit approved reference
 
 ### What books are used for preparation?
 
-The provided references are NASCLA Contractors Guide to Business, Law and Project Management, 14th Edition; Virginia Uniform Statewide Building Code, 2018; International Residential Code for One- and Two-Family Dwellings, 2021; Carpentry and Building Construction, 2016; and Builders Technical Supplement, 2011.
+The provided references are NASCLA Contractors Guide to Business, Law and Project Management, 11th Edition; Virginia Uniform Statewide Building Code, 2018; International Residential Code for One- and Two-Family Dwellings, 2021; Carpentry and Building Construction, 2016; and Builders Technical Supplement, 2011.
 
 ### Can I highlight and tab my exam books?
 

@@ -123,7 +123,7 @@ Study Guide + NEC with Tabs
 
 The study guide, the national electrical code and pre-printed tabs.
 
-$249.95 (was $350) Save 29%  to $339.95
+$249.95 (was $350) Save 29%  to $349.95
 [Buy now](https://1examprep.com/cart/45967743516729:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-nec-tabs-2026/)
 
 Study Guide + Calculations + NEC

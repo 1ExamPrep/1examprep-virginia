@@ -42,6 +42,7 @@ The Books and Courses Rental costs $1,485 to $2,235 with the options above and i
 
 ## About this Class A/B Business and Law package
 
+Virginia Residential Building Contractor - Book Rental Package (Class A/B Business and Trade)
 Prepare for the Virginia Residential Building Contractor licensing process with a comprehensive rental book package designed to support both the **Residential Building Contractor trade examination** and applicable **Class A or Class B contractor business examination preparation**. This package combines residential construction references, code books, technical building materials, Virginia contractor business and law references, and state-specific regulatory resources in one coordinated study library.
 
 Virginia identifies Residential Building Contracting by the classification abbreviation **RBC**. The classification applies to residential construction involving dwellings and townhouses, including applicable accessory buildings and structures. Candidates preparing for the RBC classification should expect to study a broad range of residential building subjects, including foundations, framing, exterior construction, plans and specifications, carpentry, code requirements, safety, and other technical areas associated with residential construction.
@@ -52,7 +53,7 @@ The package includes the core residential building references along with the **N
 
 ### What You Get
 
-- **Included Rental Book:** NASCLA Contractors Guide to Business, Law and Project Management, 14th Edition.
+- **Included Rental Book:** NASCLA Contractors Guide to Business, Law and Project Management, 11th Edition.
 - **Included Rental Book:** Virginia Uniform Statewide Building Code, 2018.
 - **Included Rental Book:** International Residential Code for One- and Two-Family Dwellings, 2021.
 - **Included Rental Book:** Carpentry and Building Construction, 2016.
@@ -120,20 +121,20 @@ The Residential Building classification does not itself provide unrestricted aut
 
 ### Reference Books
 
-- **Included Rental Book: NASCLA Contractors Guide to Business, Law and Project Management, 14th Edition**
- This contractor-focused reference supports study of business organization, project management, estimating, contracts, financial management, risk management, employment responsibilities, and other contractor business subjects.
+- **Included Rental Book: NASCLA Contractors Guide to Business, Law and Project Management, 11th Edition**
+This contractor-focused reference supports study of business organization, project management, estimating, contracts, financial management, risk management, employment responsibilities, and other contractor business subjects.
 - **Included Rental Book: Virginia Uniform Statewide Building Code, 2018**
- This Virginia-specific reference provides state building-code and regulatory material useful for understanding the Commonwealth's construction requirements and the relationship between Virginia provisions and model building codes.
+This Virginia-specific reference provides state building-code and regulatory material useful for understanding the Commonwealth's construction requirements and the relationship between Virginia provisions and model building codes.
 - **Included Rental Book: International Residential Code for One- and Two-Family Dwellings, 2021**
- This residential code reference addresses requirements applicable to one- and two-family dwellings and townhouses. Candidates can use it to review building planning, foundations, framing, structural systems, exterior construction, means of egress, and other residential code topics.
+This residential code reference addresses requirements applicable to one- and two-family dwellings and townhouses. Candidates can use it to review building planning, foundations, framing, structural systems, exterior construction, means of egress, and other residential code topics.
 - **Included Rental Book: Carpentry and Building Construction, 2016**
- This practical construction reference supports study of residential building techniques, carpentry, foundations, framing, roofs, exterior construction, interior construction, materials, tools, and construction-document concepts.
+This practical construction reference supports study of residential building techniques, carpentry, foundations, framing, roofs, exterior construction, interior construction, materials, tools, and construction-document concepts.
 - **Included Rental Book: Builders Technical Supplement, 2011**
- This technical supplement provides additional construction information useful for RBC exam preparation and complements the residential code and carpentry references.
+This technical supplement provides additional construction information useful for RBC exam preparation and complements the residential code and carpentry references.
 - **Included Rental Book: NASCLA Contractor’s Guide to Business, Law and Project Management, Virginia 11th Edition**
- This Virginia-specific contractor reference supports preparation for applicable Class A or Class B business examination subjects involving business management, contractor law, project management, contracts, financial responsibilities, and state-specific requirements.
+This Virginia-specific contractor reference supports preparation for applicable Class A or Class B business examination subjects involving business management, contractor law, project management, contracts, financial responsibilities, and state-specific requirements.
 - **Included Rental Book: Virginia Uniform Statewide Building Code, 2021 Edition, USBC**
- This Virginia regulatory reference supports study of applicable state building-code material used in contractor business and regulatory preparation.
+This Virginia regulatory reference supports study of applicable state building-code material used in contractor business and regulatory preparation.
 
 The complete rental package provides separate references for technical residential construction and contractor business preparation. Candidates can use the residential building books for RBC study while keeping the Virginia business and regulatory books organized for Class A or Class B examination preparation.
 

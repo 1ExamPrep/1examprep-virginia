@@ -39,19 +39,20 @@ The The 1 Package (all-inclusive) costs $2,610 and is written for the Residentia
 
 ## About this Residential Building Contractor (RBC) package
 
+The 1 Package: All-Inclusive Virginia Residential Building Contractor Exam, Licensing & Business Setup Solution
 The 1 Package is an all-inclusive preparation, licensing, and business setup solution for professionals working toward a Virginia Residential Building Contractor license. This comprehensive package combines residential construction exam preparation, contractor business and law study, rental reference books, **1 year of course access**, Application Service, business formation, EIN filing, and contractor compliance guidance into one coordinated solution.
 
 Virginia identifies Residential Building Contracting by the classification abbreviation **RBC**. The classification applies to residential construction involving dwellings and townhouses, including applicable accessory buildings and structures. Candidates preparing for RBC licensing need knowledge across multiple phases of residential construction, including foundations, framing, exterior construction, carpentry, plans and specifications, residential code requirements, safety, and other technical building subjects.
 
 The 1 Package is designed for builders, remodelers, construction supervisors, experienced tradespeople, entrepreneurs, and Qualified Individuals who want support beyond an exam prep course alone. It addresses technical preparation while also helping customers work through applicable contractor licensing and business setup steps.
 
-The included reference library brings together the technical construction books used for RBC preparation along with Virginia contractor business and regulatory materials. Candidates receive the NASCLA Contractors Guide to Business, Law and Project Management, 14th Edition; Virginia Uniform Statewide Building Code, 2018; International Residential Code for One- and Two-Family Dwellings, 2021; Carpentry and Building Construction, 2016; Builders Technical Supplement, 2011; NASCLA Contractor’s Guide to Business, Law and Project Management, Virginia 11th Edition; and Virginia Uniform Statewide Building Code, 2021 Edition, USBC.
+The included reference library brings together the technical construction books used for RBC preparation along with Virginia contractor business and regulatory materials. Candidates receive the NASCLA Contractors Guide to Business, Law and Project Management, 11th Edition; Virginia Uniform Statewide Building Code, 2018; International Residential Code for One- and Two-Family Dwellings, 2021; Carpentry and Building Construction, 2016; Builders Technical Supplement, 2011; NASCLA Contractor’s Guide to Business, Law and Project Management, Virginia 11th Edition; and Virginia Uniform Statewide Building Code, 2021 Edition, USBC.
 
 Some book(s) are highlighted and tabbed for exam preparation. This helps candidates create a more organized reference-navigation strategy for open-book testing while reducing the amount of initial book preparation needed before beginning serious study.
 
 ### What You Get
 
-- **Included Book:** NASCLA Contractors Guide to Business, Law and Project Management, 14th Edition.
+- **Included Book:** NASCLA Contractors Guide to Business, Law and Project Management, 11th Edition.
 - **Included Book:** Virginia Uniform Statewide Building Code, 2018.
 - **Included Book:** International Residential Code for One- and Two-Family Dwellings, 2021.
 - **Included Book:** Carpentry and Building Construction, 2016.
@@ -126,20 +127,20 @@ The RBC classification focuses on residential construction within Virginia's def
 
 ### Reference Books
 
-- **Included Book: NASCLA Contractors Guide to Business, Law and Project Management, 14th Edition**
- This contractor-focused reference supports preparation involving business organization, project management, contracts, estimating, financial management, risk management, employment responsibilities, and other contractor business subjects.
+- **Included Book: NASCLA Contractors Guide to Business, Law and Project Management, 11th Edition**
+This contractor-focused reference supports preparation involving business organization, project management, contracts, estimating, financial management, risk management, employment responsibilities, and other contractor business subjects.
 - **Included Book: Virginia Uniform Statewide Building Code, 2018**
- This Virginia-specific reference provides building-code and regulatory information useful for understanding Virginia construction requirements and state building regulations.
+This Virginia-specific reference provides building-code and regulatory information useful for understanding Virginia construction requirements and state building regulations.
 - **Included Book: International Residential Code for One- and Two-Family Dwellings, 2021**
- This residential code reference addresses requirements affecting one- and two-family dwellings and townhouses. It supports study of building planning, foundations, floors, walls, roofs, exterior construction, structural provisions, and other residential code topics.
+This residential code reference addresses requirements affecting one- and two-family dwellings and townhouses. It supports study of building planning, foundations, floors, walls, roofs, exterior construction, structural provisions, and other residential code topics.
 - **Included Book: Carpentry and Building Construction, 2016**
- This practical construction reference supports study of carpentry, foundation construction, framing, floor systems, walls, roofs, exterior construction, interior work, materials, tools, and common residential building methods.
+This practical construction reference supports study of carpentry, foundation construction, framing, floor systems, walls, roofs, exterior construction, interior work, materials, tools, and common residential building methods.
 - **Included Book: Builders Technical Supplement, 2011**
- This technical supplement provides additional residential building material that complements the construction textbook and residential code reference during RBC examination preparation.
+This technical supplement provides additional residential building material that complements the construction textbook and residential code reference during RBC examination preparation.
 - **Included Book: NASCLA Contractor’s Guide to Business, Law and Project Management, Virginia 11th Edition**
- This Virginia-specific contractor reference supports preparation for applicable business, law, project management, contracting, and regulatory subjects associated with Virginia contractor licensing.
+This Virginia-specific contractor reference supports preparation for applicable business, law, project management, contracting, and regulatory subjects associated with Virginia contractor licensing.
 - **Included Book: Virginia Uniform Statewide Building Code, 2021 Edition, USBC**
- This Virginia regulatory reference supports broader contractor business and state code preparation associated with the Virginia licensing process.
+This Virginia regulatory reference supports broader contractor business and state code preparation associated with the Virginia licensing process.
 
 The books can be separated into two study tracks. Residential technical references support RBC preparation, while the contractor business and Virginia regulatory references support applicable Class A or Class B business preparation. Some book(s) are highlighted and tabbed to make reference navigation more efficient.
 

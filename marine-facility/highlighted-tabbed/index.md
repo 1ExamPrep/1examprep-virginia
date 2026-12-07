@@ -41,7 +41,7 @@ The Highlighted and Tabbed Books costs $1,195 and is written for the Marine Faci
 
 Prepare for the **Virginia Marine Facility Contractor Exam** with a complete pre-highlighted and tabbed reference package built around the technical books associated with marine facility construction, structural concrete, reinforcing steel, construction equipment, and jobsite safety. This package is designed for candidates pursuing the Virginia **Marine Facility Contracting specialty (MCC)** who want an organized set of references for study and open-book exam preparation.
 
-Marine facility construction can involve structures built to provide access to, impede, or alter a body of surface water. Virginia identifies this work under the Marine Facility Contracting specialty. The specialty does not include accessory structures or electrical, HVAC, or plumbing functions. :chatgpt-content-reference{index="0"}
+Marine facility construction can involve structures built to provide access to, impede, or alter a body of surface water. Virginia identifies this work under the Marine Facility Contracting specialty. The specialty does not include accessory structures or electrical, HVAC, or plumbing functions.
 
 The technical nature of marine construction makes reference familiarity especially important. Candidates may need to understand concrete construction, reinforcing steel, structural requirements, construction planning, equipment, and OSHA safety requirements. The books in this package address those major areas and provide a coordinated library for exam-focused preparation.
 
@@ -62,9 +62,9 @@ Each included book is pre-highlighted and permanently tabbed to help candidates 
 
 ### Exam Details
 
-The **Virginia Marine Facility Contracting examination** is a technical specialty examination associated with the MCC designation. Virginia identifies Marine Facility Contracting as a specialty requiring pre-approval and successful completion of a technical examination by the applicable Qualified Individual. :chatgpt-content-reference{index="1"}
+The **Virginia Marine Facility Contracting examination** is a technical specialty examination associated with the MCC designation. Virginia identifies Marine Facility Contracting as a specialty requiring pre-approval and successful completion of a technical examination by the applicable Qualified Individual.
 
-The examination program is administered through PSI for the Virginia Board for Contractors. Candidates must receive eligibility approval before scheduling the specialty examination. PSI's current contractor specialty bulletin also identifies Marine Facility Contracting among the Virginia technical specialty examinations. :chatgpt-content-reference{index="2"}
+The examination program is administered through PSI for the Virginia Board for Contractors. Candidates must receive eligibility approval before scheduling the specialty examination. PSI's current contractor specialty bulletin also identifies Marine Facility Contracting among the Virginia technical specialty examinations.
 
 Marine construction requires candidates to work across several technical areas. Concrete structures, reinforcing steel, construction equipment, material handling, planning, and safety can all be relevant to marine facility projects. A strong preparation strategy should therefore combine technical understanding with repeated use of the references.
 
@@ -72,7 +72,7 @@ Instead of attempting to memorize complete code books or technical manuals, cand
 
 ### Open Book Test
 
-The Virginia contractor specialty examination is an **open book test**. PSI allows candidates to bring reference books. References may be highlighted, underlined, and indexed before the examination, but they must otherwise remain unmarked. Study guides are not permitted as exam-room references. :chatgpt-content-reference{index="3"}
+The Virginia contractor specialty examination is an **open book test**. PSI allows candidates to bring reference books. References may be highlighted, underlined, and indexed before the examination, but they must otherwise remain unmarked. Study guides are not permitted as exam-room references.
 
 The open-book format makes the preparation of these references especially useful. Permanent tabs can provide quick access to major chapters or technical subjects, while highlighting can help important information stand out once the correct section has been located.
 
@@ -84,23 +84,23 @@ Questions involving structural concrete requirements may require navigation of *
 
 ### Licensing Steps
 
-Virginia contractor licenses are issued to business entities and sole proprietors. A contractor license consists of a license class together with one or more classifications or specialty designations. Virginia uses Class A, Class B, and Class C contractor licenses, while the classification or specialty determines the type of contracting work authorized. :chatgpt-content-reference{index="4"}
+Virginia contractor licenses are issued to business entities and sole proprietors. A contractor license consists of a license class together with one or more classifications or specialty designations. Virginia uses Class A, Class B, and Class C contractor licenses, while the classification or specialty determines the type of contracting work authorized.
 
 1. **Determine the appropriate Virginia contractor license class.** The business must determine whether it is pursuing Class A, Class B, or Class C licensing.
 2. **Select Marine Facility Contracting.** MCC is the Virginia specialty designation for qualifying marine facility work.
 3. **Identify the Qualified Individual.** The business must designate a Qualified Individual for the requested specialty.
 4. **Meet the applicable experience requirements.** Virginia requires applicable experience for the Qualified Individual based on the contractor license class being pursued.
-5. **Complete pre-license education.** Virginia requires eight hours of approved pre-license education for new Class A, Class B, and Class C contractor licenses. :chatgpt-content-reference{index="5"}
-6. **Obtain approval for the MCC specialty examination.** Marine Facility Contracting is a specialty requiring pre-approval and successful completion of a technical exam. :chatgpt-content-reference{index="6"}
+5. **Complete pre-license education.** Virginia requires eight hours of approved pre-license education for new Class A, Class B, and Class C contractor licenses.
+6. **Obtain approval for the MCC specialty examination.** Marine Facility Contracting is a specialty requiring pre-approval and successful completion of a technical exam.
 7. **Prepare for the technical examination.** Study structural concrete, reinforcing steel, construction methods, equipment, and safety using the included references.
 8. **Complete additional requirements for the selected license class.** Business examination and documentation requirements vary according to the license class.
 9. **Submit the contractor license application.** Successful examination completion is part of the process; the business must also complete the Virginia Board for Contractors application requirements.
 
 ### State Requirements
 
-Virginia defines **Marine Facility Contracting** as the service providing for the construction, repair, improvement, or removal of a structure whose purpose is to provide access to, impede, or alter a body of surface water. The Commercial Building Contractor and Highway/Heavy classifications also provide for this function. :chatgpt-content-reference{index="7"}
+Virginia defines **Marine Facility Contracting** as the service providing for the construction, repair, improvement, or removal of a structure whose purpose is to provide access to, impede, or alter a body of surface water. The Commercial Building Contractor and Highway/Heavy classifications also provide for this function.
 
-The MCC specialty does not provide for construction of accessory structures or for electrical, HVAC, or plumbing functions. Contractors performing work outside the scope of the MCC specialty must hold the appropriate authorization for those functions. :chatgpt-content-reference{index="8"}
+The MCC specialty does not provide for construction of accessory structures or for electrical, HVAC, or plumbing functions. Contractors performing work outside the scope of the MCC specialty must hold the appropriate authorization for those functions.
 
 The business must also satisfy the general Virginia contractor licensing requirements associated with its selected license class. This includes the Qualified Individual requirements, applicable experience, pre-license education, examination requirements, and completion of the contractor license application.
 
@@ -129,7 +129,7 @@ The package contains the listed references prepared for Virginia Marine Facility
 - **Design and Control of Concrete Mixtures, 17th Edition**
 - **ACI 318-14: Building Code Requirements for Structural Concrete and Commentary**
 
-PSI permits reference books to be highlighted, underlined, and indexed before the exam, provided they otherwise comply with examination rules. :chatgpt-content-reference{index="9"}
+PSI permits reference books to be highlighted, underlined, and indexed before the exam, provided they otherwise comply with examination rules.
 
 ### Test Information and Study Materials
 
@@ -191,11 +191,11 @@ No. Virginia's MCC specialty does not provide for electrical, HVAC, or plumbing 
 
 ### Is the Virginia Marine Facility Contractor exam open book?
 
-Yes. Virginia contractor specialty examinations allow candidates to bring permitted reference books under PSI's examination rules. :chatgpt-content-reference{index="10"}
+Yes. Virginia contractor specialty examinations allow candidates to bring permitted reference books under PSI's examination rules.
 
 ### Can the references be highlighted?
 
-Yes. PSI permits allowable reference books to be highlighted and underlined before the examination, provided they otherwise comply with testing rules. :chatgpt-content-reference{index="11"}
+Yes. PSI permits allowable reference books to be highlighted and underlined before the examination, provided they otherwise comply with testing rules.
 
 ### Why is OSHA included in this package?
 
