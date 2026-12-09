@@ -1,7 +1,7 @@
 ---
 title: Virginia Mechanical Plans Examiner (M3) Book Package
 url: https://passyourvirginiacontractorexam.com/mechanical-plans-examiner/book-package/
-updated: 2026-12-07
+updated: 2026-12-09
 site: Pass Your Virginia Contractor Exam
 description: Book Package for the Virginia Mechanical Plans Examiner (M3) exam: the reference books the exam is written to, new and unmarked. $345. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $345 (was $445) Save 22% [Buy now, go to checkout](https://1examprep.com/cart/50
 - Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Book Package include?
 
@@ -198,7 +198,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 7, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

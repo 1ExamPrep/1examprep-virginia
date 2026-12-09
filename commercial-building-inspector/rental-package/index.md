@@ -1,7 +1,7 @@
 ---
 title: Commercial Building Inspector (B2) Books and Courses Rental
 url: https://passyourvirginiacontractorexam.com/commercial-building-inspector/rental-package/
-updated: 2026-12-07
+updated: 2026-12-09
 site: Pass Your Virginia Contractor Exam
 description: Books and Courses Rental for the Virginia Commercial Building Inspector (B2) exam: the reference books on rental plus the online course, returned after your.
 ---
@@ -27,7 +27,7 @@ $1,290 (was $1,590) Save 19% [Buy now, go to checkout](https://1examprep.com/car
 - Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Books and Courses Rental include?
 
@@ -279,7 +279,7 @@ Yes. Rental books are returned after your exam, using the return instructions th
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 7, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 
