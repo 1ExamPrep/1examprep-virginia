@@ -1,7 +1,7 @@
 ---
 title: Residential Plumbing Inspector: Highlighted and Tabbed Books
 url: https://passyourvirginiacontractorexam.com/residential-plumbing-inspector/highlighted-tabbed-2/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Highlighted and Tabbed Books for the Virginia Residential Plumbing Inspector (P1) exam: the reference books already highlighted and permanently tabbed, ready.
 ---
@@ -27,7 +27,7 @@ $345 (was $545) Save 37% [Buy now, go to checkout](https://1examprep.com/cart/46
 - Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Highlighted and Tabbed Books include?
 
@@ -179,15 +179,6 @@ Begin by learning the table of contents, plumbing chapters, definitions, and ind
 
 **Please allow up to 15 business days for tabbed and highlighted book package orders.**
 
-## How does the Residential Plumbing Inspector (P1) exam work?
-
-The Residential Plumbing Inspector (P1) exam is a code official certification. It is taken after the Virginia Building Code Academy Core class and leads to DHCD certification.
-
-- Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
-- The path is the Virginia Building Code Academy Core class, the classes for your certification, then the required exam, usually an ICC exam.
-- Building, fire and property maintenance officials apply within 12 months of hire; technical assistants have 18 months.
-- Certified officials complete 16 hours of DHCD-approved continuing education every 2 years.
-
 ## Other Residential Plumbing Inspector (P1) options
 
 [**Online Exam Prep Course** Virginia Residential Plumbing Inspector (ICC - P1) - Online … $295](https://passyourvirginiacontractorexam.com/residential-plumbing-inspector/online-course/) · [**Book Package** Virginia Residential Plumbing Inspector (ICC - P1) Exam Book… $199](https://passyourvirginiacontractorexam.com/residential-plumbing-inspector/book-package/) · [**Highlighted and Tabbed Books** Virginia Residential Plumbing Inspector (ICC - P1) Highlight… $345](https://passyourvirginiacontractorexam.com/residential-plumbing-inspector/highlighted-tabbed/) · [**Books and Courses Rental** Virginia Residential Plumbing Inspector (ICC - P1) - Books &… $640](https://passyourvirginiacontractorexam.com/residential-plumbing-inspector/rental-package/) · [**Books and Courses Rental** Virginia Residential Plumbing Inspector (ICC - P1) - Books &… $640](https://passyourvirginiacontractorexam.com/residential-plumbing-inspector/rental-package-2/) · [**Books and Courses Rental (West Virginia edition)** West Virginia Residential Plumbing Inspector (ICC - P1) - Bo… $640](https://passyourvirginiacontractorexam.com/residential-plumbing-inspector/rental-package-west-virginia/) [Compare every Residential Plumbing Inspector (P1) package →](https://passyourvirginiacontractorexam.com/residential-plumbing-inspector/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -226,7 +217,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

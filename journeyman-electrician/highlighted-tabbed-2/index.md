@@ -1,7 +1,7 @@
 ---
 title: Virginia Journeyman Electrician Highlighted and Tabbed Books
 url: https://passyourvirginiacontractorexam.com/journeyman-electrician/highlighted-tabbed-2/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Highlighted and Tabbed Books for the Virginia Journeyman Electrician exam: the reference books already highlighted and permanently tabbed, ready for the exam.
 ---
@@ -27,7 +27,7 @@ $1,145 (was $1,345) Save 15% [Buy now, go to checkout](https://1examprep.com/car
 - Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Highlighted and Tabbed Books include?
 
@@ -231,15 +231,6 @@ The package includes NFPA 70 - National Electrical Code 2023, OSHA 29 CFR Part 1
 
 Highlighting helps identify important material, while permanent tabs create recognizable navigation points throughout the reference library. Combined with consistent practice, these features support more organized code and reference navigation.
 
-## How does the Journeyman Electrician exam work?
-
-The Journeyman Electrician exam is a tradesman exam: one person is licensed, and a contracting firm in that trade also needs its own Board for Contractors license.
-
-- Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
-- The board has to approve you before PSI lets you schedule. The exam fee is $100 for journeyman and $125 for master.
-- Pre-license education is required, and renewals need 3 hours of continuing education for electrical, plumbing and HVAC and 1 hour for gas fitting.
-- Residential plumbing and residential HVAC mechanic licenses, added on April 1, 2025, need less experience than a journeyman license.
-
 ## Other Journeyman Electrician options
 
 [**Online Exam Prep Course** Virginia Journeyman Electrician - Online Exam Prep Course $250](https://passyourvirginiacontractorexam.com/journeyman-electrician/online-course/) · [**Online Exam Prep Course** Virginia NASCLA Journeyman Electrician - Online Exam Prep $295](https://passyourvirginiacontractorexam.com/journeyman-electrician/online-course-2/) · [**Pre-Printed Tabs** Virginia Journeyman Electrician Exam; Pre-Printed Tabs $39.99](https://passyourvirginiacontractorexam.com/journeyman-electrician/tabs/) · [**Study Guide and Flash Cards** 2026 Virginia Journeyman Electrician Exam Prep and Study Gui… $109.95](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-flash-cards-2026/) · [**Study Guide** Virginia 2023 Journeyman Electrician Exam Prep and Study Gui… $59.95](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-2023/) · [**Study Guide** Virginia 2026 Journeyman Electrician Exam Prep and Study Gui… $59.95](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-2026/) · [**Book Package** Virginia Journeyman Electrician Book Package $399](https://passyourvirginiacontractorexam.com/journeyman-electrician/book-package/) · [**Book Package** Virginia NASCLA Journeyman Electrician Exam Book Package $795](https://passyourvirginiacontractorexam.com/journeyman-electrician/book-package-2/) [Compare every Journeyman Electrician package →](https://passyourvirginiacontractorexam.com/journeyman-electrician/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -278,7 +269,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DPOR Tradesmen program, Board for Contractors](https://www.dpor.virginia.gov/Boards/Tradesmen/)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

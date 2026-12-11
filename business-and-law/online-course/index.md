@@ -1,7 +1,7 @@
 ---
 title: Virginia Class A/B Business and Law Online Exam Prep Course
 url: https://passyourvirginiacontractorexam.com/business-and-law/online-course/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Online Exam Prep Course for the Virginia Class A/B Business and Law exam: an online course with practice exams you can take on a phone or laptop. $195.
 ---
@@ -27,7 +27,7 @@ $195 (was $295) Save 34% [Buy now, go to checkout](https://1examprep.com/cart/32
 - Class A and B applicants pass the Virginia and general business portions, written to the NASCLA Contractors Guide to Business, Law and Project Management, Virginia edition.
 - Online access arrives by email after purchase. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Online Exam Prep Course include?
 
@@ -620,15 +620,6 @@ Choose the online course or explore the Complete Pass Package with additional re
 
 Review Course Options
 
-## How does the Class A/B Business and Law exam work?
-
-The Class A/B Business and Law products cover the business side of a Virginia contractor license, which every Class A and B firm deals with no matter which trade classification it holds.
-
-- Class A and B applicants pass the Virginia and general business portions, written to the NASCLA Contractors Guide to Business, Law and Project Management, Virginia edition.
-- Every Class A, B and C applicant completes 8 hours of pre-license education.
-- PSI runs the exams; the fee is $40 for one portion, $72 for two and $85 for three.
-- The exams are open book, with highlighting and permanent tabs allowed in your own references.
-
 ## Other Class A/B Business and Law options
 
 [**Online Practice Exams** Virginia Class A/B Business Exam - Online Practice Questions $79.99](https://passyourvirginiacontractorexam.com/business-and-law/online-practice-exams-2/) · [**Pre-Printed Tabs** Virginia NASCLA Contractors Guide to Business, Law and Proje… $19.95](https://passyourvirginiacontractorexam.com/business-and-law/tabs/) · [**Pre-Printed Tabs** Virginia NASCLA Contractors Guide to Business, Law and Proje… $24.95](https://passyourvirginiacontractorexam.com/business-and-law/tabs-2/) · [**Highlighted and Tabbed Books** Virginia Class A/B Business Exam Book Package - Highlighted … $249](https://passyourvirginiacontractorexam.com/business-and-law/highlighted-tabbed/) · [**Books and Courses Rental** Virginia Residential Building Contractor - Book Rental Packa… $1,485](https://passyourvirginiacontractorexam.com/business-and-law/rental-package-4/) · [**Books and Courses Rental** Virginia Commercial Improvement Contracting - Book Rental Pa… $1,899](https://passyourvirginiacontractorexam.com/business-and-law/rental-package-2/) · [**Books and Courses Rental** Virginia Commercial Building Technical Contractor - Book Ren… $1,999](https://passyourvirginiacontractorexam.com/business-and-law/rental-package/) · [**Books and Courses Rental** Virginia Home Improvement Contractor Exam - Book Rental Pack… $2,385](https://passyourvirginiacontractorexam.com/business-and-law/rental-package-3/) [Compare every Class A/B Business and Law package →](https://passyourvirginiacontractorexam.com/business-and-law/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -668,7 +659,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [PSI candidate bulletin for the Virginia contractor exams](https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/CIB_PSI_Contr_BusDE.pdf)
 - [Code of Virginia, section 54.1-1100: license classes](https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: Virginia Master HVAC Live Virtual Training
 url: https://passyourvirginiacontractorexam.com/master-hvac/live-training/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Live Virtual Training for the Virginia Master HVAC exam: live virtual classes with an instructor plus self-study material. $495. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $495 (was $695) Save 29% [Buy now, go to checkout](https://1examprep.com/cart/45
 - Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Live Virtual Training include?
 
@@ -203,15 +203,6 @@ No. Exam preparation is designed to help candidates prepare for the licensing ex
 
 The examination is open book, so candidates benefit from knowing which reference applies to each technical subject and how to locate information efficiently using chapters, indexes, definitions, tables, and cross-references.
 
-## How does the Master HVAC exam work?
-
-The Master HVAC exam is a tradesman exam: one person is licensed, and a contracting firm in that trade also needs its own Board for Contractors license.
-
-- Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
-- The board has to approve you before PSI lets you schedule. The exam fee is $100 for journeyman and $125 for master.
-- Pre-license education is required, and renewals need 3 hours of continuing education for electrical, plumbing and HVAC and 1 hour for gas fitting.
-- Residential plumbing and residential HVAC mechanic licenses, added on April 1, 2025, need less experience than a journeyman license.
-
 ## Other Master HVAC options
 
 [**Book Package** Virginia Master HVAC Exam Complete Book Package $745](https://passyourvirginiacontractorexam.com/master-hvac/book-package/) · [**Highlighted and Tabbed Books** Virginia Master HVAC Exam Complete Highlighted & Tabbed Book… $1,095](https://passyourvirginiacontractorexam.com/master-hvac/highlighted-tabbed/) · [**Books and Courses Rental** Virginia Master HVAC Exam - Book Rental Package $1,685](https://passyourvirginiacontractorexam.com/master-hvac/rental-package/) · [**Flash Cards** Virginia Master HVAC Licensing Exam Prep Study Flash Cards $65](https://passyourvirginiacontractorexam.com/master-hvac/virginia-master-hvac-licensing-exam-prep-study-fla/) [Compare every Master HVAC package →](https://passyourvirginiacontractorexam.com/master-hvac/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -250,7 +241,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DPOR Tradesmen program, Board for Contractors](https://www.dpor.virginia.gov/Boards/Tradesmen/)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

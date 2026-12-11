@@ -1,7 +1,7 @@
 ---
 title: Floor and Floor Covering Contractor The 1 Package
 url: https://passyourvirginiacontractorexam.com/flooring/the-1-package/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: The 1 Package (all-inclusive) for the Virginia Floor and Floor Covering Contractor exam: everything: exam prep, books, licensing paperwork and business.
 ---
@@ -27,7 +27,7 @@ $2,710 (was $3,210) Save 16% [Buy now, go to checkout](https://1examprep.com/car
 - Virginia issues contractor licenses in three classes. Class C covers single jobs of $1,000 to under $10,000 and under $150,000 a year; Class B covers single jobs of $10,000 to under $120,000 and under $750,000 a year; Class A has no upper limit.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the The 1 Package (all-inclusive) include?
 
@@ -231,15 +231,6 @@ Yes. New Class A, Class B, and Class C contractor applicants must satisfy Virgin
 
 No. The package provides exam preparation, application support, business setup services, and compliance guidance, but examination results and licensing decisions depend on the candidate meeting the applicable Virginia requirements.
 
-## How does the Floor and Floor Covering Contractor exam work?
-
-The Floor and Floor Covering Contractor exam is the technical portion of the license for that classification. A Class A or B firm usually also needs the business and law portion, and every applicant needs the 8-hour pre-license course.
-
-- Virginia issues contractor licenses in three classes. Class C covers single jobs of $1,000 to under $10,000 and under $150,000 a year; Class B covers single jobs of $10,000 to under $120,000 and under $750,000 a year; Class A has no upper limit.
-- Every applicant completes 8 hours of pre-license education before the license is issued.
-- Class A and B firms name a designated employee or member of responsible management who passes the exams. PSI runs them, and the fee is $40 for one portion, $72 for two and $85 for three.
-- The exams are open book. You bring your own references, which may be highlighted and permanently tabbed; removable flags and loose notes are not allowed.
-
 ## Other Floor and Floor Covering Contractor options
 
 [**Online Exam Prep Course** Virginia Flooring and Floor Covering Contracting - Online Ex… $295](https://passyourvirginiacontractorexam.com/flooring/online-course/) · [**Book Package** Virginia Flooring and Floor Covering Contracting Exam Comple… $645](https://passyourvirginiacontractorexam.com/flooring/book-package/) · [**Highlighted and Tabbed Books** Virginia Flooring and Floor Covering Contracting Exam Comple… $995](https://passyourvirginiacontractorexam.com/flooring/highlighted-tabbed/) · [**Live Virtual Training** Virginia Flooring and Floor Covering Contractor Exam Prep - … $595](https://passyourvirginiacontractorexam.com/flooring/live-training/) · [**Books and Courses Rental** Virginia Flooring and Floor Covering Contractor Exam - Book … $1,585](https://passyourvirginiacontractorexam.com/flooring/rental-package/) · [**Ultimate Rental Package** Virginia Flooring and Floor Covering Contractor Ultimate Exa… $2,010](https://passyourvirginiacontractorexam.com/flooring/ultimate-rental/) [Compare every Floor and Floor Covering Contractor package →](https://passyourvirginiacontractorexam.com/flooring/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -283,7 +274,7 @@ It adds help with the Board for Contractors application and the business setup, 
 - [Code of Virginia, section 54.1-1100: license classes](https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/)
 - [PSI candidate bulletin for the Virginia contractor exams](https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/CIB_PSI_Contr_BusDE.pdf)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

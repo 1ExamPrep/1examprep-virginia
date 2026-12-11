@@ -1,7 +1,7 @@
 ---
 title: Virginia Marine Facility Contractor Ultimate Rental Package
 url: https://passyourvirginiacontractorexam.com/marine-facility/ultimate-rental/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Ultimate Rental Package for the Virginia Marine Facility Contractor exam: highlighted and tabbed rental books, the online course and live training. $2,210.
 ---
@@ -27,7 +27,7 @@ $2,210 (was $2,610) Save 15% [Buy now, go to checkout](https://1examprep.com/car
 - Virginia issues contractor licenses in three classes. Class C covers single jobs of $1,000 to under $10,000 and under $150,000 a year; Class B covers single jobs of $10,000 to under $120,000 and under $750,000 a year; Class A has no upper limit.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Ultimate Rental Package include?
 
@@ -252,15 +252,6 @@ The specialty covers qualifying construction, repair, improvement, or removal of
 
 No. Passing the specialty examination is one part of the contractor licensing process. The business must also satisfy the applicable requirements for its license class, Qualified Individual, education, experience, application, and supporting documentation.
 
-## How does the Marine Facility Contractor exam work?
-
-The Marine Facility Contractor exam is the technical portion of the license for that classification. A Class A or B firm usually also needs the business and law portion, and every applicant needs the 8-hour pre-license course.
-
-- Virginia issues contractor licenses in three classes. Class C covers single jobs of $1,000 to under $10,000 and under $150,000 a year; Class B covers single jobs of $10,000 to under $120,000 and under $750,000 a year; Class A has no upper limit.
-- Every applicant completes 8 hours of pre-license education before the license is issued.
-- Class A and B firms name a designated employee or member of responsible management who passes the exams. PSI runs them, and the fee is $40 for one portion, $72 for two and $85 for three.
-- The exams are open book. You bring your own references, which may be highlighted and permanently tabbed; removable flags and loose notes are not allowed.
-
 ## Other Marine Facility Contractor options
 
 [**Online Exam Prep Course** Virginia Marine Facility Contractor - Online Exam Prep $295](https://passyourvirginiacontractorexam.com/marine-facility/online-course/) · [**Book Package** Virginia Marine Facility Contractor Exam Complete Book Packa… $795](https://passyourvirginiacontractorexam.com/marine-facility/book-package/) · [**Highlighted and Tabbed Books** Virginia Marine Facility Contractor Exam Complete Pre-Highli… $1,195](https://passyourvirginiacontractorexam.com/marine-facility/highlighted-tabbed/) · [**Books and Courses Rental** Virginia Marine Facility Contractor - Books & Courses Rental… $1,785](https://passyourvirginiacontractorexam.com/marine-facility/rental-package/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Virginia Marine Facility Contra… $2,910](https://passyourvirginiacontractorexam.com/marine-facility/the-1-package/) [Compare every Marine Facility Contractor package →](https://passyourvirginiacontractorexam.com/marine-facility/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -304,7 +295,7 @@ Yes. Rental books are returned after your exam, using the return instructions th
 - [Code of Virginia, section 54.1-1100: license classes](https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/)
 - [PSI candidate bulletin for the Virginia contractor exams](https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/CIB_PSI_Contr_BusDE.pdf)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: Mechanical Plans Examiner (M3) Online Exam Prep Course
 url: https://passyourvirginiacontractorexam.com/mechanical-plans-examiner/online-course/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Online Exam Prep Course for the Virginia Mechanical Plans Examiner (M3) exam: an online course with practice exams you can take on a phone or laptop. $295.
 ---
@@ -27,7 +27,7 @@ $295 (was $395) Save 25% [Buy now, go to checkout](https://1examprep.com/cart/46
 - Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
 - Online access arrives by email after purchase. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Online Exam Prep Course include?
 
@@ -232,15 +232,6 @@ Study by exam category, work directly with both code books, practice locating su
 
 Yes. Experienced HVAC professionals can use the course to strengthen formal code navigation, plan-review skills, combustion-air analysis, venting review, and other topics that may differ from day-to-day installation work.
 
-## How does the Mechanical Plans Examiner (M3) exam work?
-
-The Mechanical Plans Examiner (M3) exam is a code official certification. It is taken after the Virginia Building Code Academy Core class and leads to DHCD certification.
-
-- Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
-- The path is the Virginia Building Code Academy Core class, the classes for your certification, then the required exam, usually an ICC exam.
-- Building, fire and property maintenance officials apply within 12 months of hire; technical assistants have 18 months.
-- Certified officials complete 16 hours of DHCD-approved continuing education every 2 years.
-
 ## Other Mechanical Plans Examiner (M3) options
 
 [**Book Package** Virginia Mechanical Plans Examiner (ICC - M3) Exam Book Pack… $345](https://passyourvirginiacontractorexam.com/mechanical-plans-examiner/book-package/) · [**Highlighted and Tabbed Books** Virginia Mechanical Plans Examiner (ICC - M3) Highlighted & … $545](https://passyourvirginiacontractorexam.com/mechanical-plans-examiner/highlighted-tabbed/) · [**Books and Courses Rental** Virginia Mechanical Plans Examiner (ICC - M3) - Books & Cour… $840](https://passyourvirginiacontractorexam.com/mechanical-plans-examiner/rental-package/) · [**Books and Courses Rental (West Virginia edition)** West Virginia Mechanical Plans Examiner (ICC - M3) - Books &… $840](https://passyourvirginiacontractorexam.com/mechanical-plans-examiner/rental-package-west-virginia/) [Compare every Mechanical Plans Examiner (M3) package →](https://passyourvirginiacontractorexam.com/mechanical-plans-examiner/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -279,7 +270,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

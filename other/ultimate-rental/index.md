@@ -1,7 +1,7 @@
 ---
 title: Virginia Other Exam Prep Ultimate Rental Package
 url: https://passyourvirginiacontractorexam.com/other/ultimate-rental/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Ultimate Rental Package for the Virginia Other Exam Prep exam: highlighted and tabbed rental books, the online course and live training. $1,910. One-click.
 ---
@@ -27,7 +27,7 @@ $1,910 (was $2,310) Save 17% [Buy now, go to checkout](https://1examprep.com/car
 - Contractor and tradesman exams in Virginia are open book, so the code books you bring decide how fast you find answers.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Ultimate Rental Package include?
 
@@ -225,15 +225,6 @@ No. Passing the technical examination is one component of the licensing process.
 
 The Ultimate package combines highlighted and permanently tabbed rental references with 1 year of course access and Application Service. It is designed for candidates who want extended exam preparation and contractor application support together in one package.
 
-## How does the Other Exam Prep exam work?
-
-The Other Exam Prep items are references and short courses that sit beside the exam prep for any of the licenses on this site.
-
-- Contractor and tradesman exams in Virginia are open book, so the code books you bring decide how fast you find answers.
-- Highlighting and permanent tabs are allowed in your own references; removable flags are not.
-- Bring the edition named in your candidate bulletin, which is not always the newest one.
-- Books ship from the fulfillment center; online courses arrive by email after purchase.
-
 ## Other Other Exam Prep options
 
 [**Online Exam Prep Course** Virginia Drywall Contracting - Online Exam Prep $295](https://passyourvirginiacontractorexam.com/other/online-course/) · [**Code Book** Virginia NASCLA Contractor's Guide to Business, Law and Proj… $124.99](https://passyourvirginiacontractorexam.com/other/code-book/) · [**Code Book** Virginia NASCLA Contractor's Guide to Business, Law and Proj… $149.99](https://passyourvirginiacontractorexam.com/other/code-book-2/) · [**Code Book** Virginia NASCLA Highlighted & Tabbed Contractor's Guide to B… $264.99](https://passyourvirginiacontractorexam.com/other/code-book-3/) · [**Code Book** Virginia NASCLA Highlighted & Tabbed Contractor's Guide to B… $309.99](https://passyourvirginiacontractorexam.com/other/code-book-4/) · [**Books and Courses Rental** New Virginia Drywall Contractor - Books & Courses Rental Pac… $1,485](https://passyourvirginiacontractorexam.com/other/rental-package/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive New Virginia Drywall Contractor… $2,610](https://passyourvirginiacontractorexam.com/other/the-1-package/) [Compare every Other Exam Prep package →](https://passyourvirginiacontractorexam.com/other/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -276,7 +267,7 @@ Yes. Rental books are returned after your exam, using the return instructions th
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

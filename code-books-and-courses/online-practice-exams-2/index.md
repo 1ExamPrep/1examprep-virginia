@@ -1,7 +1,7 @@
 ---
 title: Code Books and Code Courses: Online Practice Exams
 url: https://passyourvirginiacontractorexam.com/code-books-and-courses/online-practice-exams-2/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Online Practice Exams for the Virginia Code Books and Code Courses exam: timed practice questions online, with explanations. $79.99. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $79.99 (was $129.99) Save 38% [Buy now, go to checkout](https://1examprep.com/ca
 - Contractor and tradesman exams in Virginia are open book, so the code books you bring decide how fast you find answers.
 - Online access arrives by email after purchase. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Online Practice Exams include?
 
@@ -42,15 +42,6 @@ The Online Practice Exams costs $79.99 and is written for the Code Books and Cod
 The ONLINE COURSE REVIEW TO THE INTERNATIONAL PLUMBING CODE (IPC)® by Pass Your Virginia Contractor Exam provides a comprehensive study framework aligned with the International Code Council (ICC) standards for plumbing professionals. This course focuses on the structure and enforcement of the International Plumbing Code, covering fixture requirements, water distribution, sanitary drainage, vent systems, and health safeguards as defined by the IPC. Designed for plumbers, inspectors, and contractors pursuing licensing or certification, it emphasizes code interpretation, cross-references with local amendments, and exam-oriented practice questions. The IPC content supports state and county-level plumbing license exams and is a core reference for continuing education in plumbing systems and construction code compliance.
 
 This course includes the following modules:
-
-## How does the Code Books and Code Courses exam work?
-
-The Code Books and Code Courses items are references and short courses that sit beside the exam prep for any of the licenses on this site.
-
-- Contractor and tradesman exams in Virginia are open book, so the code books you bring decide how fast you find answers.
-- Highlighting and permanent tabs are allowed in your own references; removable flags are not.
-- Bring the edition named in your candidate bulletin, which is not always the newest one.
-- Books ship from the fulfillment center; online courses arrive by email after purchase.
 
 ## Other Code Books and Code Courses options
 
@@ -90,7 +81,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

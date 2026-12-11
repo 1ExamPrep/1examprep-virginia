@@ -1,7 +1,7 @@
 ---
 title: Residential Energy Inspector / Plans Examiner Books and
 url: https://passyourvirginiacontractorexam.com/residential-energy-inspector/rental-package/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Books and Courses Rental for the Virginia Residential Energy Inspector / Plans Examiner exam: the reference books on rental plus the online course, returned.
 ---
@@ -27,7 +27,7 @@ $540 (was $840) Save 36% [Buy now, go to checkout](https://1examprep.com/cart/46
 - Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Books and Courses Rental include?
 
@@ -216,15 +216,6 @@ Study directly from the 2021 International Energy Conservation Code, work throug
 
 **Please allow up to 15 business days for book & course rental package orders.**
 
-## How does the Residential Energy Inspector / Plans Examiner exam work?
-
-The Residential Energy Inspector / Plans Examiner exam is a code official certification. It is taken after the Virginia Building Code Academy Core class and leads to DHCD certification.
-
-- Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
-- The path is the Virginia Building Code Academy Core class, the classes for your certification, then the required exam, usually an ICC exam.
-- Building, fire and property maintenance officials apply within 12 months of hire; technical assistants have 18 months.
-- Certified officials complete 16 hours of DHCD-approved continuing education every 2 years.
-
 ## Other Residential Energy Inspector / Plans Examiner options
 
 [**Online Exam Prep Course** Virginia Residential Energy Inspector / Plans Examiner (ICC … $295](https://passyourvirginiacontractorexam.com/residential-energy-inspector/online-course/) · [**Book Package** Virginia Residential Energy Inspector / Plans Examiner (ICC … $129](https://passyourvirginiacontractorexam.com/residential-energy-inspector/book-package/) · [**Highlighted and Tabbed Books** Virginia Residential Energy Inspector / Plans Examiner (ICC … $245](https://passyourvirginiacontractorexam.com/residential-energy-inspector/highlighted-tabbed/) · [**Live Virtual Training** Virginia Residential Energy Inspector / Plans Examiner (ICC … $495](https://passyourvirginiacontractorexam.com/residential-energy-inspector/live-training/) · [**Books and Courses Rental (West Virginia edition)** West Virginia Residential Energy Inspector / Plans Examiner … $540](https://passyourvirginiacontractorexam.com/residential-energy-inspector/rental-package-west-virginia/) [Compare every Residential Energy Inspector / Plans Examiner package →](https://passyourvirginiacontractorexam.com/residential-energy-inspector/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -267,7 +258,7 @@ Yes. Rental books are returned after your exam, using the return instructions th
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

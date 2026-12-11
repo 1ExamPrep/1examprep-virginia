@@ -1,7 +1,7 @@
 ---
 title: Master Gas Fitter (LP) The 1 Package (all-inclusive)
 url: https://passyourvirginiacontractorexam.com/master-gas-fitter/the-1-package/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: The 1 Package (all-inclusive) for the Virginia Master Gas Fitter (LP) exam: everything: exam prep, books, licensing paperwork and business setup. $2,597.
 ---
@@ -27,7 +27,7 @@ $2,597 (was $3,495) Save 26% [Buy now, go to checkout](https://1examprep.com/car
 - Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the The 1 Package (all-inclusive) include?
 
@@ -93,15 +93,6 @@ All books are **professionally highlighted and tabbed** for quick reference duri
 With **The 1 Package**, you get everything you need in one place—exam prep, business setup, and full support every step of the way.
 **Start your journey today and take your contracting career to the next level!**
 
-## How does the Master Gas Fitter (LP) exam work?
-
-The Master Gas Fitter (LP) exam is a tradesman exam: one person is licensed, and a contracting firm in that trade also needs its own Board for Contractors license.
-
-- Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
-- The board has to approve you before PSI lets you schedule. The exam fee is $100 for journeyman and $125 for master.
-- Pre-license education is required, and renewals need 3 hours of continuing education for electrical, plumbing and HVAC and 1 hour for gas fitting.
-- Residential plumbing and residential HVAC mechanic licenses, added on April 1, 2025, need less experience than a journeyman license.
-
 ## Other Master Gas Fitter (LP) options
 
 [**Online Exam Prep Course** Virginia Master Gasfitter Contractor - Online Exam Prep Cour… $295](https://passyourvirginiacontractorexam.com/master-gas-fitter/online-course/) · [**Pre-Printed Tabs** Virginia Master Gasfitter Exam; Pre-Printed Tabs $39.99](https://passyourvirginiacontractorexam.com/master-gas-fitter/tabs/) · [**Book Package** Virginia Master Gasfitter Contractor Book Package $445](https://passyourvirginiacontractorexam.com/master-gas-fitter/book-package/) · [**Highlighted and Tabbed Books** Virginia Master Gasfitter Contractor - Highlighted and Tabbe… $645](https://passyourvirginiacontractorexam.com/master-gas-fitter/highlighted-tabbed/) · [**Live Virtual Training** Virginia Master Gasfitter Contractor Exam Prep - Live Virtua… $495](https://passyourvirginiacontractorexam.com/master-gas-fitter/live-training/) · [**Books and Courses Rental** Virginia Master Gasfitter Contractor - Book & Course Rental … $1,235](https://passyourvirginiacontractorexam.com/master-gas-fitter/rental-package/) · [**Ultimate Rental Package** Virginia Master Gasfitter Contractor Ultimate Exam Prep Rent… $1,660](https://passyourvirginiacontractorexam.com/master-gas-fitter/ultimate-rental/) [Compare every Master Gas Fitter (LP) package →](https://passyourvirginiacontractorexam.com/master-gas-fitter/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -144,7 +135,7 @@ It adds help with the Board for Contractors application and the business setup, 
 - [DPOR Tradesmen program, Board for Contractors](https://www.dpor.virginia.gov/Boards/Tradesmen/)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

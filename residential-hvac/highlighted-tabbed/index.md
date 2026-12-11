@@ -1,7 +1,7 @@
 ---
 title: Residential HVAC Tradesman Highlighted and Tabbed Books
 url: https://passyourvirginiacontractorexam.com/residential-hvac/highlighted-tabbed/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Highlighted and Tabbed Books for the Virginia Residential HVAC Tradesman exam: the reference books already highlighted and permanently tabbed, ready for the.
 ---
@@ -27,7 +27,7 @@ $1,495 (was $1,695) Save 12% [Buy now, go to checkout](https://1examprep.com/car
 - Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Highlighted and Tabbed Books include?
 
@@ -232,15 +232,6 @@ No. The Residential HVAC credential is limited to residential HVAC work and does
 
 No. The Residential HVAC Tradesman license is an individual credential. Virginia contractor business licensing is a separate requirement when the scope and value of contracting work require a contractor license.
 
-## How does the Residential HVAC Tradesman exam work?
-
-The Residential HVAC Tradesman exam is a tradesman exam: one person is licensed, and a contracting firm in that trade also needs its own Board for Contractors license.
-
-- Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
-- The board has to approve you before PSI lets you schedule. The exam fee is $100 for journeyman and $125 for master.
-- Pre-license education is required, and renewals need 3 hours of continuing education for electrical, plumbing and HVAC and 1 hour for gas fitting.
-- Residential plumbing and residential HVAC mechanic licenses, added on April 1, 2025, need less experience than a journeyman license.
-
 ## Other Residential HVAC Tradesman options
 
 [**Online Exam Prep Course** Virginia Residential HVAC Tradesman - Online Exam Prep $295](https://passyourvirginiacontractorexam.com/residential-hvac/online-course/) · [**Book Package** Virginia Residential HVAC Tradesman Book Package $745](https://passyourvirginiacontractorexam.com/residential-hvac/book-package/) · [**Ultimate Rental Package** Virginia Residential HVAC Tradesman Ultimate Exam Prep Renta… $2,510](https://passyourvirginiacontractorexam.com/residential-hvac/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Virginia Residential HVAC Trade… $3,210](https://passyourvirginiacontractorexam.com/residential-hvac/the-1-package/) [Compare every Residential HVAC Tradesman package →](https://passyourvirginiacontractorexam.com/residential-hvac/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -279,7 +270,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DPOR Tradesmen program, Board for Contractors](https://www.dpor.virginia.gov/Boards/Tradesmen/)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

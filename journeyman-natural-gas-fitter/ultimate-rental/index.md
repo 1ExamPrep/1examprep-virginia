@@ -1,7 +1,7 @@
 ---
 title: Journeyman Natural Gas Fitter Ultimate Rental Package
 url: https://passyourvirginiacontractorexam.com/journeyman-natural-gas-fitter/ultimate-rental/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Ultimate Rental Package for the Virginia Journeyman Natural Gas Fitter exam: highlighted and tabbed rental books, the online course and live training.
 ---
@@ -27,7 +27,7 @@ $1,660 (was $1,960) Save 15% [Buy now, go to checkout](https://1examprep.com/car
 - Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Ultimate Rental Package include?
 
@@ -241,15 +241,6 @@ Natural and LP Gas Piping and Pipe Sizing represent most of the examination. Can
 
 No. The package provides exam preparation, rental reference materials, application support, and structured study resources. Examination results and licensing decisions depend on the candidate meeting the applicable Virginia requirements and successfully completing the process.
 
-## How does the Journeyman Natural Gas Fitter exam work?
-
-The Journeyman Natural Gas Fitter exam is a tradesman exam: one person is licensed, and a contracting firm in that trade also needs its own Board for Contractors license.
-
-- Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
-- The board has to approve you before PSI lets you schedule. The exam fee is $100 for journeyman and $125 for master.
-- Pre-license education is required, and renewals need 3 hours of continuing education for electrical, plumbing and HVAC and 1 hour for gas fitting.
-- Residential plumbing and residential HVAC mechanic licenses, added on April 1, 2025, need less experience than a journeyman license.
-
 ## Other Journeyman Natural Gas Fitter options
 
 [**Online Exam Prep Course** Virginia Journeyman Natural Gasfitter- Online Exam Prep $295](https://passyourvirginiacontractorexam.com/journeyman-natural-gas-fitter/online-course/) · [**Highlighted and Tabbed Books** Virginia Journeyman Natural Gasfitter Exam Complete Highligh… $645](https://passyourvirginiacontractorexam.com/journeyman-natural-gas-fitter/highlighted-tabbed/) · [**Live Virtual Training** Virginia Journeyman Natural Gasfitter Exam Prep - Live Virtu… $495](https://passyourvirginiacontractorexam.com/journeyman-natural-gas-fitter/live-training/) · [**Books and Courses Rental** Virginia Journeyman Natural Gasfitter - Book Rental Package $1,235](https://passyourvirginiacontractorexam.com/journeyman-natural-gas-fitter/rental-package/) [Compare every Journeyman Natural Gas Fitter package →](https://passyourvirginiacontractorexam.com/journeyman-natural-gas-fitter/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -292,7 +283,7 @@ Yes. Rental books are returned after your exam, using the return instructions th
 - [DPOR Tradesmen program, Board for Contractors](https://www.dpor.virginia.gov/Boards/Tradesmen/)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

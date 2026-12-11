@@ -1,7 +1,7 @@
 ---
 title: Insulation and Weather Stripping Contractor Highlighted and
 url: https://passyourvirginiacontractorexam.com/insulation/highlighted-tabbed/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Highlighted and Tabbed Books for the Virginia Insulation and Weather Stripping Contractor exam: the reference books already highlighted and permanently.
 ---
@@ -27,7 +27,7 @@ $1,495 (was $1,695) Save 12% [Buy now, go to checkout](https://1examprep.com/car
 - Virginia issues contractor licenses in three classes. Class C covers single jobs of $1,000 to under $10,000 and under $150,000 a year; Class B covers single jobs of $10,000 to under $120,000 and under $750,000 a year; Class A has no upper limit.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Highlighted and Tabbed Books include?
 
@@ -226,15 +226,6 @@ No. Passing the specialty examination is one component of Virginia contractor li
 
 Prepared references can help organize major technical sections and create recognizable navigation points. Candidates should still practice extensively with the books so the reference structure becomes familiar before the examination.
 
-## How does the Insulation and Weather Stripping Contractor exam work?
-
-The Insulation and Weather Stripping Contractor exam is the technical portion of the license for that classification. A Class A or B firm usually also needs the business and law portion, and every applicant needs the 8-hour pre-license course.
-
-- Virginia issues contractor licenses in three classes. Class C covers single jobs of $1,000 to under $10,000 and under $150,000 a year; Class B covers single jobs of $10,000 to under $120,000 and under $750,000 a year; Class A has no upper limit.
-- Every applicant completes 8 hours of pre-license education before the license is issued.
-- Class A and B firms name a designated employee or member of responsible management who passes the exams. PSI runs them, and the fee is $40 for one portion, $72 for two and $85 for three.
-- The exams are open book. You bring your own references, which may be highlighted and permanently tabbed; removable flags and loose notes are not allowed.
-
 ## Other Insulation and Weather Stripping Contractor options
 
 [**Online Exam Prep Course** Virginia Insulation and Weather Stripping Contractor - Onlin… $295](https://passyourvirginiacontractorexam.com/insulation/online-course/) · [**Books and Courses Rental** Virginia Insulation and Weather Stripping Contractor - Books… $2,085](https://passyourvirginiacontractorexam.com/insulation/rental-package/) · [**Ultimate Rental Package** Virginia Insulation and Weather Stripping Contractor Ultimat… $2,510](https://passyourvirginiacontractorexam.com/insulation/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Virginia Insulation and Weather… $3,210](https://passyourvirginiacontractorexam.com/insulation/the-1-package/) [Compare every Insulation and Weather Stripping Contractor package →](https://passyourvirginiacontractorexam.com/insulation/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -274,7 +265,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [Code of Virginia, section 54.1-1100: license classes](https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/)
 - [PSI candidate bulletin for the Virginia contractor exams](https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/CIB_PSI_Contr_BusDE.pdf)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

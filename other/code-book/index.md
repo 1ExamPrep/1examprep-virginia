@@ -1,7 +1,7 @@
 ---
 title: Virginia Other Exam Prep Code Book
 url: https://passyourvirginiacontractorexam.com/other/code-book/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Code Book for the Virginia Other Exam Prep exam: the printed code book. $124.99. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $124.99 (was $174.99) Save 29% [Buy now, go to checkout](https://1examprep.com/c
 - Contractor and tradesman exams in Virginia are open book, so the code books you bring decide how fast you find answers.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Code Book include?
 
@@ -387,15 +387,6 @@ No. The publication supports examination preparation. Passing depends on individ
 
 All products and company names are trademarks or registered trademarks and/or copyrights of their respective holders. Use of them does not imply any affiliation with or endorsement by the respective holders.
 
-## How does the Other Exam Prep exam work?
-
-The Other Exam Prep items are references and short courses that sit beside the exam prep for any of the licenses on this site.
-
-- Contractor and tradesman exams in Virginia are open book, so the code books you bring decide how fast you find answers.
-- Highlighting and permanent tabs are allowed in your own references; removable flags are not.
-- Bring the edition named in your candidate bulletin, which is not always the newest one.
-- Books ship from the fulfillment center; online courses arrive by email after purchase.
-
 ## Other Other Exam Prep options
 
 [**Online Exam Prep Course** Virginia Drywall Contracting - Online Exam Prep $295](https://passyourvirginiacontractorexam.com/other/online-course/) · [**Code Book** Virginia NASCLA Contractor's Guide to Business, Law and Proj… $149.99](https://passyourvirginiacontractorexam.com/other/code-book-2/) · [**Code Book** Virginia NASCLA Highlighted & Tabbed Contractor's Guide to B… $264.99](https://passyourvirginiacontractorexam.com/other/code-book-3/) · [**Code Book** Virginia NASCLA Highlighted & Tabbed Contractor's Guide to B… $309.99](https://passyourvirginiacontractorexam.com/other/code-book-4/) · [**Books and Courses Rental** New Virginia Drywall Contractor - Books & Courses Rental Pac… $1,485](https://passyourvirginiacontractorexam.com/other/rental-package/) · [**Ultimate Rental Package** New Virginia Drywall Contractor Ultimate Exam Prep Rental Pa… $1,910](https://passyourvirginiacontractorexam.com/other/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive New Virginia Drywall Contractor… $2,610](https://passyourvirginiacontractorexam.com/other/the-1-package/) [Compare every Other Exam Prep package →](https://passyourvirginiacontractorexam.com/other/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -434,7 +425,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

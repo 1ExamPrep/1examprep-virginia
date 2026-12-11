@@ -1,7 +1,7 @@
 ---
 title: NASCLA Electrical Contractor Ultimate Rental Package
 url: https://passyourvirginiacontractorexam.com/electrical-contractor-nascla/ultimate-rental/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Ultimate Rental Package for the Virginia NASCLA Electrical Contractor exam: highlighted and tabbed rental books, the online course and live training. $3,005.
 ---
@@ -27,7 +27,7 @@ $3,005 (was $3,405) Save 12% [Buy now, go to checkout](https://1examprep.com/car
 - Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Ultimate Rental Package include?
 
@@ -245,15 +245,6 @@ No. A passing NASCLA examination can satisfy an accepted trade-examination compo
 
 The highlighted and tabbed format provides an organized way to work with large technical references. Tabs help candidates reach major sections efficiently, while highlighting helps important information stand out during study and practice.
 
-## How does the NASCLA Electrical Contractor exam work?
-
-The NASCLA Electrical Contractor exam is a tradesman exam: one person is licensed, and a contracting firm in that trade also needs its own Board for Contractors license.
-
-- Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
-- The board has to approve you before PSI lets you schedule. The exam fee is $100 for journeyman and $125 for master.
-- Pre-license education is required, and renewals need 3 hours of continuing education for electrical, plumbing and HVAC and 1 hour for gas fitting.
-- Residential plumbing and residential HVAC mechanic licenses, added on April 1, 2025, need less experience than a journeyman license.
-
 ## Other NASCLA Electrical Contractor options
 
 [**Online Exam Prep Course** Virginia NASCLA Master Electrical Contractor - Online Exam P… $295](https://passyourvirginiacontractorexam.com/electrical-contractor-nascla/online-course/) · [**Book Package** Virginia NASCLA Master Electrical Contractor Exam Book Packa… $1,340](https://passyourvirginiacontractorexam.com/electrical-contractor-nascla/book-package/) · [**Highlighted and Tabbed Books** Virginia NASCLA Master Electrical Contractor - Highlighted a… $1,990](https://passyourvirginiacontractorexam.com/electrical-contractor-nascla/highlighted-tabbed/) · [**Live Virtual Training** Virginia NASCLA Master Electrical Contractor Exam Prep - Liv… $595](https://passyourvirginiacontractorexam.com/electrical-contractor-nascla/live-training/) · [**Books and Courses Rental** Virginia NASCLA Master Electrical Contractor - Books & Cours… $2,580](https://passyourvirginiacontractorexam.com/electrical-contractor-nascla/rental-package/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Virginia NASCLA Master Electric… $3,600](https://passyourvirginiacontractorexam.com/electrical-contractor-nascla/the-1-package/) · [**Online Exam Prep Course (any state)** NASCLA Residential Electrical - Online Exam Prep Course $350](https://passyourvirginiacontractorexam.com/electrical-contractor-nascla/online-course-any-state-2/) · [**Online Exam Prep Course (any state)** NASCLA Master Unlimited Electrical Contractor Exam - Online … $395](https://passyourvirginiacontractorexam.com/electrical-contractor-nascla/online-course-any-state/) [Compare every NASCLA Electrical Contractor package →](https://passyourvirginiacontractorexam.com/electrical-contractor-nascla/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -296,7 +287,7 @@ Yes. Rental books are returned after your exam, using the return instructions th
 - [DPOR Tradesmen program, Board for Contractors](https://www.dpor.virginia.gov/Boards/Tradesmen/)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

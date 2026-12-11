@@ -1,7 +1,7 @@
 ---
 title: Application and Business Filing Services Licensing Service
 url: https://passyourvirginiacontractorexam.com/licensing-services/licensing-service-3/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Licensing Service for the Virginia Application and Business Filing Services exam: help preparing and filing the license application. $295. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $295 (was $395) Save 25% [Buy now, go to checkout](https://1examprep.com/cart/45
 - Class A and B applicants pass the Virginia and general business portions, written to the NASCLA Contractors Guide to Business, Law and Project Management, Virginia edition.
 - The service starts after purchase; we contact you for the details. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Licensing Service include?
 
@@ -219,15 +219,6 @@ No. Approval is controlled by the Virginia State Corporation Commission. This se
 
 A formation setup service helps reduce confusion, organize required information, and create a clearer process for starting the business entity. Many business owners prefer support when dealing with entity type selection, business names, registered agent information, filing details, annual compliance planning, tax registration questions, and next-step startup guidance.
 
-## How does the Application and Business Filing Services exam work?
-
-The Application and Business Filing Services products cover the business side of a Virginia contractor license, which every Class A and B firm deals with no matter which trade classification it holds.
-
-- Class A and B applicants pass the Virginia and general business portions, written to the NASCLA Contractors Guide to Business, Law and Project Management, Virginia edition.
-- Every Class A, B and C applicant completes 8 hours of pre-license education.
-- PSI runs the exams; the fee is $40 for one portion, $72 for two and $85 for three.
-- The exams are open book, with highlighting and permanent tabs allowed in your own references.
-
 ## Other Application and Business Filing Services options
 
 [**Licensing Service** Virginia Contractor License Application Service $495](https://passyourvirginiacontractorexam.com/licensing-services/licensing-service-2/) · [**Licensing Service** Ultimate Virginia State Application and Business Filing Pack… $995](https://passyourvirginiacontractorexam.com/licensing-services/licensing-service/) [Compare every Application and Business Filing Services package →](https://passyourvirginiacontractorexam.com/licensing-services/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -267,7 +258,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [PSI candidate bulletin for the Virginia contractor exams](https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/CIB_PSI_Contr_BusDE.pdf)
 - [Code of Virginia, section 54.1-1100: license classes](https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

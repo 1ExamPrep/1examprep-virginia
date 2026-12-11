@@ -1,7 +1,7 @@
 ---
 title: Commercial Energy Inspector: Highlighted and Tabbed Books
 url: https://passyourvirginiacontractorexam.com/commercial-energy-inspector/highlighted-tabbed-ohio/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Highlighted and Tabbed Books for the Virginia Commercial Energy Inspector exam: the reference books already highlighted and permanently tabbed, ready for the.
 ---
@@ -27,7 +27,7 @@ $245 (was $445) Save 45% [Buy now, go to checkout](https://1examprep.com/cart/46
 - Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Highlighted and Tabbed Books include?
 
@@ -193,15 +193,6 @@ Passing the ICC 77 exam supports the ICC certification portion of commercial ene
 
 **Please allow up to 15 business days for tabbed and highlighted book package orders.**
 
-## How does the Commercial Energy Inspector exam work?
-
-The Commercial Energy Inspector exam is a code official certification. It is taken after the Virginia Building Code Academy Core class and leads to DHCD certification.
-
-- Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
-- The path is the Virginia Building Code Academy Core class, the classes for your certification, then the required exam, usually an ICC exam.
-- Building, fire and property maintenance officials apply within 12 months of hire; technical assistants have 18 months.
-- Certified officials complete 16 hours of DHCD-approved continuing education every 2 years.
-
 ## Other Commercial Energy Inspector options
 
 [**Books and Courses Rental (West Virginia edition)** West Virginia Commercial Energy Inspector (ICC - 77) - Books… $540](https://passyourvirginiacontractorexam.com/commercial-energy-inspector/rental-package-west-virginia/) [Compare every Commercial Energy Inspector package →](https://passyourvirginiacontractorexam.com/commercial-energy-inspector/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -240,7 +231,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

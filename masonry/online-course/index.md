@@ -1,7 +1,7 @@
 ---
 title: Virginia Masonry Contractor Online Exam Prep Course
 url: https://passyourvirginiacontractorexam.com/masonry/online-course/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Online Exam Prep Course for the Virginia Masonry Contractor exam: an online course with practice exams you can take on a phone or laptop. $295. One-click.
 ---
@@ -27,7 +27,7 @@ $295 (was $395) Save 25% [Buy now, go to checkout](https://1examprep.com/cart/32
 - Virginia issues contractor licenses in three classes. Class C covers single jobs of $1,000 to under $10,000 and under $150,000 a year; Class B covers single jobs of $10,000 to under $120,000 and under $750,000 a year; Class A has no upper limit.
 - Online access arrives by email after purchase. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Online Exam Prep Course include?
 
@@ -196,15 +196,6 @@ Yes. Current Virginia requirements specify at least one year of experience for t
 
 No. Virginia's eight-hour pre-license education requirement is a separate business and regulatory requirement for new contractor licenses. The Masonry technical examination and preparation for the BRK specialty are separate from that requirement.
 
-## How does the Masonry Contractor exam work?
-
-The Masonry Contractor exam is the technical portion of the license for that classification. A Class A or B firm usually also needs the business and law portion, and every applicant needs the 8-hour pre-license course.
-
-- Virginia issues contractor licenses in three classes. Class C covers single jobs of $1,000 to under $10,000 and under $150,000 a year; Class B covers single jobs of $10,000 to under $120,000 and under $750,000 a year; Class A has no upper limit.
-- Every applicant completes 8 hours of pre-license education before the license is issued.
-- Class A and B firms name a designated employee or member of responsible management who passes the exams. PSI runs them, and the fee is $40 for one portion, $72 for two and $85 for three.
-- The exams are open book. You bring your own references, which may be highlighted and permanently tabbed; removable flags and loose notes are not allowed.
-
 ## Other Masonry Contractor options
 
 [**Pre-Printed Tabs** Virginia Masonry Contracting Exam; Pre-Printed Tabs $74.99](https://passyourvirginiacontractorexam.com/masonry/tabs/) · [**Book Package** Virginia Masonry Contractor Exam Complete Book Package $545](https://passyourvirginiacontractorexam.com/masonry/book-package/) · [**Highlighted and Tabbed Books** Virginia Masonry Contractor Exam - Highlighted and Tabbed Bo… $795](https://passyourvirginiacontractorexam.com/masonry/highlighted-tabbed/) · [**Live Virtual Training** Virginia Masonry Contractor Exam Prep - Live Virtual + Self … $495](https://passyourvirginiacontractorexam.com/masonry/live-training/) · [**Books and Courses Rental** Virginia Masonry Contractor - Books & Courses Rental Package $1,385](https://passyourvirginiacontractorexam.com/masonry/rental-package/) · [**Ultimate Rental Package** Virginia Masonry Contractor - Ultimate Exam Prep Rental Pack… $1,810](https://passyourvirginiacontractorexam.com/masonry/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Virginia Masonry Contractor Exa… $2,510](https://passyourvirginiacontractorexam.com/masonry/the-1-package/) [Compare every Masonry Contractor package →](https://passyourvirginiacontractorexam.com/masonry/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -244,7 +235,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [Code of Virginia, section 54.1-1100: license classes](https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/)
 - [PSI candidate bulletin for the Virginia contractor exams](https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/CIB_PSI_Contr_BusDE.pdf)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

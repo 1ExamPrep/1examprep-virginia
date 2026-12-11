@@ -1,7 +1,7 @@
 ---
 title: Virginia Master Natural Gas Fitter Books and Courses Rental
 url: https://passyourvirginiacontractorexam.com/master-natural-gas-fitter/rental-package/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Books and Courses Rental for the Virginia Master Natural Gas Fitter exam: the reference books on rental plus the online course, returned after your exam.
 ---
@@ -27,7 +27,7 @@ $1,805 (was $2,105) Save 14% [Buy now, go to checkout](https://1examprep.com/car
 - Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Books and Courses Rental include?
 
@@ -186,15 +186,6 @@ No. Open book means candidates may use approved references, but they still need 
 
 No. This package is designed to support preparation, but it does not guarantee a passing score, licensing approval, or any specific result. It provides organized study support, rental references, and course access to help students prepare more effectively.
 
-## How does the Master Natural Gas Fitter exam work?
-
-The Master Natural Gas Fitter exam is a tradesman exam: one person is licensed, and a contracting firm in that trade also needs its own Board for Contractors license.
-
-- Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
-- The board has to approve you before PSI lets you schedule. The exam fee is $100 for journeyman and $125 for master.
-- Pre-license education is required, and renewals need 3 hours of continuing education for electrical, plumbing and HVAC and 1 hour for gas fitting.
-- Residential plumbing and residential HVAC mechanic licenses, added on April 1, 2025, need less experience than a journeyman license.
-
 ## Other Master Natural Gas Fitter options
 
 [**Online Practice Exams** Virginia Master Natural Gasfitter - Online Practice Question… $79.99](https://passyourvirginiacontractorexam.com/master-natural-gas-fitter/online-practice-exams/) · [**Book Package** Virginia Master Natural Gasfitter Contractor Exam Complete B… $445](https://passyourvirginiacontractorexam.com/master-natural-gas-fitter/book-package/) · [**Highlighted and Tabbed Books** Virginia Master Natural Gasfitter Contractor Exam Complete P… $645](https://passyourvirginiacontractorexam.com/master-natural-gas-fitter/highlighted-tabbed/) · [**Live Virtual Training** Virginia Master Natural Gasfitter Contractor Exam Prep - Liv… $495](https://passyourvirginiacontractorexam.com/master-natural-gas-fitter/live-training/) · [**Ultimate Rental Package** Virginia Master Natural Gasfitter - Ultimate Exam Prep Renta… $1,415](https://passyourvirginiacontractorexam.com/master-natural-gas-fitter/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Virginia Master Natural Gasfitt… $2,795](https://passyourvirginiacontractorexam.com/master-natural-gas-fitter/the-1-package/) [Compare every Master Natural Gas Fitter package →](https://passyourvirginiacontractorexam.com/master-natural-gas-fitter/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -237,7 +228,7 @@ Yes. Rental books are returned after your exam, using the return instructions th
 - [DPOR Tradesmen program, Board for Contractors](https://www.dpor.virginia.gov/Boards/Tradesmen/)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: Code Books and Code Courses: Online Practice Exams
 url: https://passyourvirginiacontractorexam.com/code-books-and-courses/online-practice-exams-3/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Online Practice Exams for the Virginia Code Books and Code Courses exam: timed practice questions online, with explanations. $59.95. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $59.95 (was $66.95) Save 10% [Buy now, go to checkout](https://1examprep.com/car
 - Contractor and tradesman exams in Virginia are open book, so the code books you bring decide how fast you find answers.
 - Online access arrives by email after purchase. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Online Practice Exams include?
 
@@ -518,15 +518,6 @@ Authority: 40 U.S.C. 3701 et seq.; 29 U.S.C. 653, 655, 657; Secretary of Laborâ
 
 |highlighted-and-tabbed-osha-construction-standards-regulations-29-cfr-1926-july-2016-highlighted-and-tabbed| Code of Federal Regulations, (OSHA) 29 Part 1926, 2017 (Revised July 1, 2017)
 
-## How does the Code Books and Code Courses exam work?
-
-The Code Books and Code Courses items are references and short courses that sit beside the exam prep for any of the licenses on this site.
-
-- Contractor and tradesman exams in Virginia are open book, so the code books you bring decide how fast you find answers.
-- Highlighting and permanent tabs are allowed in your own references; removable flags are not.
-- Bring the edition named in your candidate bulletin, which is not always the newest one.
-- Books ship from the fulfillment center; online courses arrive by email after purchase.
-
 ## Other Code Books and Code Courses options
 
 [**Code Book** Virginia Uniform Statewide Building Code, 2015 - Part 1 Virg… $19.99](https://passyourvirginiacontractorexam.com/code-books-and-courses/code-book-2015/) · [**Code Book** Virginia Uniform Statewide Building Code, 2018 - Part 1 Virg… $19.99](https://passyourvirginiacontractorexam.com/code-books-and-courses/code-book-2018/) · [**Online Practice Exams (any state)** Online Course Review to the International Plumbing Code (IPC… $79.99](https://passyourvirginiacontractorexam.com/code-books-and-courses/online-practice-exams-2/) · [**Online Practice Exams (any state)** Online Course Review to the International Building Code (IBC… $125](https://passyourvirginiacontractorexam.com/code-books-and-courses/online-practice-exams/) · [**Online Exam Prep Course (any state)** National Electrical Code Webinar - Complete Series [Parts 1 … $395](https://passyourvirginiacontractorexam.com/code-books-and-courses/online-course/) [Compare every Code Books and Code Courses package →](https://passyourvirginiacontractorexam.com/code-books-and-courses/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -565,7 +556,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

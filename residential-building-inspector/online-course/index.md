@@ -1,7 +1,7 @@
 ---
 title: Residential Building Inspector (B1) Online Exam Prep Course
 url: https://passyourvirginiacontractorexam.com/residential-building-inspector/online-course/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Online Exam Prep Course for the Virginia Residential Building Inspector (B1) exam: an online course with practice exams you can take on a phone or laptop.
 ---
@@ -27,7 +27,7 @@ $295 (was $395) Save 25% [Buy now, go to checkout](https://1examprep.com/cart/46
 - Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
 - Online access arrives by email after purchase. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Online Exam Prep Course include?
 
@@ -168,15 +168,6 @@ Students should study one content area at a time, practice finding answers in th
 
 No. This course supports exam preparation through organized study, code navigation practice, residential building code review, and practice-oriented preparation. Exam results depend on the student’s preparation, knowledge, study time, and performance on exam day.
 
-## How does the Residential Building Inspector (B1) exam work?
-
-The Residential Building Inspector (B1) exam is a code official certification. It is taken after the Virginia Building Code Academy Core class and leads to DHCD certification.
-
-- Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
-- The path is the Virginia Building Code Academy Core class, the classes for your certification, then the required exam, usually an ICC exam.
-- Building, fire and property maintenance officials apply within 12 months of hire; technical assistants have 18 months.
-- Certified officials complete 16 hours of DHCD-approved continuing education every 2 years.
-
 ## Other Residential Building Inspector (B1) options
 
 [**Book Package** Virginia Residential Building Inspector (ICC - B1) Exam Book… $199](https://passyourvirginiacontractorexam.com/residential-building-inspector/book-package/) · [**Highlighted and Tabbed Books** Virginia Residential Building Inspector (ICC - B1) Highlight… $345](https://passyourvirginiacontractorexam.com/residential-building-inspector/highlighted-tabbed/) · [**Books and Courses Rental** Virginia Residential Building Inspector (ICC - B1) - Books &… $640](https://passyourvirginiacontractorexam.com/residential-building-inspector/rental-package/) [Compare every Residential Building Inspector (B1) package →](https://passyourvirginiacontractorexam.com/residential-building-inspector/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -215,7 +206,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

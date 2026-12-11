@@ -1,7 +1,7 @@
 ---
 title: Class A/B Business and Law Online Practice Exams (any state)
 url: https://passyourvirginiacontractorexam.com/business-and-law/online-practice-exams/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Online Practice Exams for the Virginia Class A/B Business and Law exam: timed practice questions online, with explanations. $79.99. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $79.99 (was $99) Save 19% [Buy now, go to checkout](https://1examprep.com/cart/1
 - Class A and B applicants pass the Virginia and general business portions, written to the NASCLA Contractors Guide to Business, Law and Project Management, Virginia edition.
 - Online access arrives by email after purchase. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Online Practice Exams include?
 
@@ -56,15 +56,6 @@ The *NASCLA Contractors Guide to Business, Law and Project Management *is organi
 **Part 2** is centered on fundamentals that you will need to operate a successful construction business. This section will cover estimating, contract management, scheduling, project management, safety and environmental responsibilities and building good relationships with employees, subcontractors and customers.
 
 **Part 3** gives you valuable information for running the administrative function of your business. Financial management, tax basics and lien laws are covered. Effective management of these areas of business is vital and can cause you serious problems if you do not give them the proper attention.
-
-## How does the Class A/B Business and Law exam work?
-
-The Class A/B Business and Law products cover the business side of a Virginia contractor license, which every Class A and B firm deals with no matter which trade classification it holds.
-
-- Class A and B applicants pass the Virginia and general business portions, written to the NASCLA Contractors Guide to Business, Law and Project Management, Virginia edition.
-- Every Class A, B and C applicant completes 8 hours of pre-license education.
-- PSI runs the exams; the fee is $40 for one portion, $72 for two and $85 for three.
-- The exams are open book, with highlighting and permanent tabs allowed in your own references.
 
 ## Other Class A/B Business and Law options
 
@@ -105,7 +96,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [PSI candidate bulletin for the Virginia contractor exams](https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/CIB_PSI_Contr_BusDE.pdf)
 - [Code of Virginia, section 54.1-1100: license classes](https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

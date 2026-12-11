@@ -1,7 +1,7 @@
 ---
 title: Commercial Mechanical Inspector: Online Exam Prep Course
 url: https://passyourvirginiacontractorexam.com/commercial-mechanical-inspector/online-course-ohio/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Online Exam Prep Course for the Virginia Commercial Mechanical Inspector (M2) exam: an online course with practice exams you can take on a phone or laptop.
 ---
@@ -27,7 +27,7 @@ $295 (was $395) Save 25% [Buy now, go to checkout](https://1examprep.com/cart/46
 - Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
 - Online access arrives by email after purchase. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Online Exam Prep Course include?
 
@@ -201,15 +201,6 @@ Use the online exam prep along with the 2021 International Mechanical Code and 2
 
 Passing the ICC M2 exam supports the ICC certification portion of commercial mechanical inspector preparation. Ohio building department certification, employment authority, and state requirements are handled separately through Ohio’s applicable building standards process.
 
-## How does the Commercial Mechanical Inspector (M2) exam work?
-
-The Commercial Mechanical Inspector (M2) exam is a code official certification. It is taken after the Virginia Building Code Academy Core class and leads to DHCD certification.
-
-- Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
-- The path is the Virginia Building Code Academy Core class, the classes for your certification, then the required exam, usually an ICC exam.
-- Building, fire and property maintenance officials apply within 12 months of hire; technical assistants have 18 months.
-- Certified officials complete 16 hours of DHCD-approved continuing education every 2 years.
-
 ## Other Commercial Mechanical Inspector (M2) options
 
 [**Online Exam Prep Course** Virginia Commercial Mechanical Inspector (ICC - M2) - Online… $295](https://passyourvirginiacontractorexam.com/commercial-mechanical-inspector/online-course/) · [**Book Package** Virginia Commercial Mechanical Inspector (ICC - M2) Exam Boo… $345](https://passyourvirginiacontractorexam.com/commercial-mechanical-inspector/book-package/) · [**Highlighted and Tabbed Books** Virginia Commercial Mechanical Inspector (ICC - M2) Highligh… $545](https://passyourvirginiacontractorexam.com/commercial-mechanical-inspector/highlighted-tabbed/) · [**Books and Courses Rental** Virginia Commercial Mechanical Inspector (ICC - M2) - Books … $840](https://passyourvirginiacontractorexam.com/commercial-mechanical-inspector/rental-package/) · [**Highlighted and Tabbed Books (Ohio edition)** Ohio Commercial Mechanical Inspector (ICC - M2) Highlighted … $545](https://passyourvirginiacontractorexam.com/commercial-mechanical-inspector/highlighted-tabbed-ohio/) · [**Books and Courses Rental (West Virginia edition)** West Virginia Commercial Mechanical Inspector (ICC - M2) - B… $840](https://passyourvirginiacontractorexam.com/commercial-mechanical-inspector/rental-package-west-virginia/) [Compare every Commercial Mechanical Inspector (M2) package →](https://passyourvirginiacontractorexam.com/commercial-mechanical-inspector/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -248,7 +239,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

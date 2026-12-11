@@ -1,7 +1,7 @@
 ---
 title: Building Plans Examiner: Books and Courses Rental
 url: https://passyourvirginiacontractorexam.com/building-plans-examiner/rental-package-west-virginia/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Books and Courses Rental for the Virginia Building Plans Examiner (B3) exam: the reference books on rental plus the online course, returned after your exam.
 ---
@@ -27,7 +27,7 @@ $1,290 (was $1,590) Save 19% [Buy now, go to checkout](https://1examprep.com/car
 - Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Books and Courses Rental include?
 
@@ -199,15 +199,6 @@ No exam preparation package can guarantee a passing score. This package is desig
 
 **Please allow up to 15 business days for book & course rental package orders.**
 
-## How does the Building Plans Examiner (B3) exam work?
-
-The Building Plans Examiner (B3) exam is a code official certification. It is taken after the Virginia Building Code Academy Core class and leads to DHCD certification.
-
-- Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
-- The path is the Virginia Building Code Academy Core class, the classes for your certification, then the required exam, usually an ICC exam.
-- Building, fire and property maintenance officials apply within 12 months of hire; technical assistants have 18 months.
-- Certified officials complete 16 hours of DHCD-approved continuing education every 2 years.
-
 ## Other Building Plans Examiner (B3) options
 
 [**Online Exam Prep Course** Virginia Building Plans Examiner (ICC - B3) - Online Exam Pr… $295](https://passyourvirginiacontractorexam.com/building-plans-examiner/online-course/) · [**Book Package** Virginia Building Plans Examiner (ICC - B3) Exam Book Packag… $695](https://passyourvirginiacontractorexam.com/building-plans-examiner/book-package/) · [**Highlighted and Tabbed Books** Virginia Building Plans Examiner (ICC - B3) Highlighted & Ta… $995](https://passyourvirginiacontractorexam.com/building-plans-examiner/highlighted-tabbed/) · [**Books and Courses Rental** Virginia Building Plans Examiner (ICC - B3) - Books & Course… $1,290](https://passyourvirginiacontractorexam.com/building-plans-examiner/rental-package/) · [**Highlighted and Tabbed Books (Ohio edition)** Ohio Building Plans Examiner (ICC - B3) Highlighted & Tabbed… $995](https://passyourvirginiacontractorexam.com/building-plans-examiner/highlighted-tabbed-ohio/) [Compare every Building Plans Examiner (B3) package →](https://passyourvirginiacontractorexam.com/building-plans-examiner/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -250,7 +241,7 @@ Yes. Rental books are returned after your exam, using the return instructions th
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

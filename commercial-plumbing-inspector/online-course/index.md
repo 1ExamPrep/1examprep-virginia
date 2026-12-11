@@ -1,7 +1,7 @@
 ---
 title: Commercial Plumbing Inspector (P2) Online Exam Prep Course
 url: https://passyourvirginiacontractorexam.com/commercial-plumbing-inspector/online-course/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Online Exam Prep Course for the Virginia Commercial Plumbing Inspector (P2) exam: an online course with practice exams you can take on a phone or laptop.
 ---
@@ -27,7 +27,7 @@ $295 (was $395) Save 25% [Buy now, go to checkout](https://1examprep.com/cart/46
 - Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
 - Online access arrives by email after purchase. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Online Exam Prep Course include?
 
@@ -166,15 +166,6 @@ Yes. Code navigation is one of the most important skills for an open book ICC ex
 
 No. Passing the exam is only one part of the certification path. Virginia candidates must also meet the current state requirements for the Commercial Plumbing Inspector credential, including required coursework and any documentation required by Virginia DHCD.
 
-## How does the Commercial Plumbing Inspector (P2) exam work?
-
-The Commercial Plumbing Inspector (P2) exam is a code official certification. It is taken after the Virginia Building Code Academy Core class and leads to DHCD certification.
-
-- Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
-- The path is the Virginia Building Code Academy Core class, the classes for your certification, then the required exam, usually an ICC exam.
-- Building, fire and property maintenance officials apply within 12 months of hire; technical assistants have 18 months.
-- Certified officials complete 16 hours of DHCD-approved continuing education every 2 years.
-
 ## Other Commercial Plumbing Inspector (P2) options
 
 [**Book Package** Virginia Commercial Plumbing Inspector (ICC - P2) Exam Book … $395](https://passyourvirginiacontractorexam.com/commercial-plumbing-inspector/book-package/) · [**Highlighted and Tabbed Books** Virginia Commercial Plumbing Inspector (ICC - P2) Highlighte… $645](https://passyourvirginiacontractorexam.com/commercial-plumbing-inspector/highlighted-tabbed/) · [**Books and Courses Rental** Virginia Commercial Plumbing Inspector (ICC - P2) - Books & … $940](https://passyourvirginiacontractorexam.com/commercial-plumbing-inspector/rental-package/) · [**Books and Courses Rental (West Virginia edition)** West Virginia Commercial Plumbing Inspector (ICC - P2) - Boo… $940](https://passyourvirginiacontractorexam.com/commercial-plumbing-inspector/rental-package-west-virginia/) [Compare every Commercial Plumbing Inspector (P2) package →](https://passyourvirginiacontractorexam.com/commercial-plumbing-inspector/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -213,7 +204,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: 8-Hour Pre-License Education Online Exam Prep Course
 url: https://passyourvirginiacontractorexam.com/pre-license-education/online-course/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Online Exam Prep Course for the Virginia 8-Hour Pre-License Education exam: an online course with practice exams you can take on a phone or laptop. $89.
 ---
@@ -27,7 +27,7 @@ $89 [Buy now, go to checkout](https://1examprep.com/cart/44568533893177:1?attrib
 - Class A and B applicants pass the Virginia and general business portions, written to the NASCLA Contractors Guide to Business, Law and Project Management, Virginia edition.
 - Online access arrives by email after purchase. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Online Exam Prep Course include?
 
@@ -101,15 +101,6 @@ Once you complete the course, we will report your completion to the DPOR within 
 
 **Get started today with a trusted, DPOR-approved provider and take the next step toward becoming a licensed Virginia contractor.**
 
-## How does the 8-Hour Pre-License Education exam work?
-
-The 8-Hour Pre-License Education products cover the business side of a Virginia contractor license, which every Class A and B firm deals with no matter which trade classification it holds.
-
-- Class A and B applicants pass the Virginia and general business portions, written to the NASCLA Contractors Guide to Business, Law and Project Management, Virginia edition.
-- Every Class A, B and C applicant completes 8 hours of pre-license education.
-- PSI runs the exams; the fee is $40 for one portion, $72 for two and $85 for three.
-- The exams are open book, with highlighting and permanent tabs allowed in your own references.
-
 ## Other 8-Hour Pre-License Education options
 
 No other option is listed for this license yet.
@@ -150,7 +141,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [PSI candidate bulletin for the Virginia contractor exams](https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/CIB_PSI_Contr_BusDE.pdf)
 - [Code of Virginia, section 54.1-1100: license classes](https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

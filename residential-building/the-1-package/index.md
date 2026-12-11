@@ -1,7 +1,7 @@
 ---
 title: Residential Building Contractor The 1 Package
 url: https://passyourvirginiacontractorexam.com/residential-building/the-1-package/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: The 1 Package (all-inclusive) for the Virginia Residential Building Contractor (RBC) exam: everything: exam prep, books, licensing paperwork and business.
 ---
@@ -27,7 +27,7 @@ $2,610 (was $3,110) Save 16% [Buy now, go to checkout](https://1examprep.com/car
 - Virginia issues contractor licenses in three classes. Class C covers single jobs of $1,000 to under $10,000 and under $150,000 a year; Class B covers single jobs of $10,000 to under $120,000 and under $750,000 a year; Class A has no upper limit.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the The 1 Package (all-inclusive) include?
 
@@ -222,15 +222,6 @@ The Virginia Residential Building Contractor examination contains 80 questions. 
 
 No. Passing the technical exam is one part of the licensing process. The contractor business must also satisfy applicable license-class, Qualified Individual, pre-license education, business examination, and application requirements.
 
-## How does the Residential Building Contractor (RBC) exam work?
-
-The Residential Building Contractor (RBC) exam is the technical portion of the license for that classification. A Class A or B firm usually also needs the business and law portion, and every applicant needs the 8-hour pre-license course.
-
-- Virginia issues contractor licenses in three classes. Class C covers single jobs of $1,000 to under $10,000 and under $150,000 a year; Class B covers single jobs of $10,000 to under $120,000 and under $750,000 a year; Class A has no upper limit.
-- Every applicant completes 8 hours of pre-license education before the license is issued.
-- Class A and B firms name a designated employee or member of responsible management who passes the exams. PSI runs them, and the fee is $40 for one portion, $72 for two and $85 for three.
-- The exams are open book. You bring your own references, which may be highlighted and permanently tabbed; removable flags and loose notes are not allowed.
-
 ## Other Residential Building Contractor (RBC) options
 
 [**Online Exam Prep Course** Virginia Residential Building Contractor - Online Exam Prep … $295](https://passyourvirginiacontractorexam.com/residential-building/online-course/) · [**Pre-Printed Tabs** Virginia Residential Building Contractor Exam; Pre-Printed T… $49.99](https://passyourvirginiacontractorexam.com/residential-building/tabs/) · [**Book Package** Virginia Residential Building Contractor Book Package $545](https://passyourvirginiacontractorexam.com/residential-building/book-package/) · [**Highlighted and Tabbed Books** Virginia Residential Building Contractor - Highlighted and T… $895](https://passyourvirginiacontractorexam.com/residential-building/highlighted-tabbed/) · [**Live Virtual Training** Virginia Residential Building Contractor Exam Prep - Live Vi… $595](https://passyourvirginiacontractorexam.com/residential-building/live-training/) · [**Ultimate Rental Package** Virginia Residential Building Contractor Ultimate Exam Prep … $1,910](https://passyourvirginiacontractorexam.com/residential-building/ultimate-rental/) [Compare every Residential Building Contractor (RBC) package →](https://passyourvirginiacontractorexam.com/residential-building/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -274,7 +265,7 @@ It adds help with the Board for Contractors application and the business setup, 
 - [Code of Virginia, section 54.1-1100: license classes](https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/)
 - [PSI candidate bulletin for the Virginia contractor exams](https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/CIB_PSI_Contr_BusDE.pdf)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

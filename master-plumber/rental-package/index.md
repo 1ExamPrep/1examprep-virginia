@@ -1,7 +1,7 @@
 ---
 title: Virginia Master Plumber Books and Courses Rental
 url: https://passyourvirginiacontractorexam.com/master-plumber/rental-package/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Books and Courses Rental for the Virginia Master Plumber exam: the reference books on rental plus the online course, returned after your exam. $885.
 ---
@@ -27,7 +27,7 @@ $885 (was $1,185) Save 25% [Buy now, go to checkout](https://1examprep.com/cart/
 - Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Books and Courses Rental include?
 
@@ -216,15 +216,6 @@ PSI administers Virginia tradesman examinations after candidates receive the req
 
 No. The Master Plumber credential is an individual tradesman license. A plumbing contracting business must separately satisfy Virginia contractor licensing requirements.
 
-## How does the Master Plumber exam work?
-
-The Master Plumber exam is a tradesman exam: one person is licensed, and a contracting firm in that trade also needs its own Board for Contractors license.
-
-- Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
-- The board has to approve you before PSI lets you schedule. The exam fee is $100 for journeyman and $125 for master.
-- Pre-license education is required, and renewals need 3 hours of continuing education for electrical, plumbing and HVAC and 1 hour for gas fitting.
-- Residential plumbing and residential HVAC mechanic licenses, added on April 1, 2025, need less experience than a journeyman license.
-
 ## Other Master Plumber options
 
 [**Online Exam Prep Course** Virginia Master Plumber Exam - Online Exam Prep Course $295](https://passyourvirginiacontractorexam.com/master-plumber/online-course/) · [**Pre-Printed Tabs** Virginia Master Plumber Exam; Pre-Printed Tabs $29.99](https://passyourvirginiacontractorexam.com/master-plumber/tabs/) · [**Book Package** Virginia Master Plumber Exam Complete Book Package $195](https://passyourvirginiacontractorexam.com/master-plumber/book-package/) · [**Highlighted and Tabbed Books** Virginia Master Plumber Exam Complete Highlighted & Tabbed B… $295](https://passyourvirginiacontractorexam.com/master-plumber/highlighted-tabbed/) · [**Live Virtual Training** Virginia Master Plumber Exam Prep - Live Virtual + Self Stud… $495](https://passyourvirginiacontractorexam.com/master-plumber/live-training/) · [**Ultimate Rental Package** Virginia Master Plumber Ultimate Exam Prep Rental Package $1,310](https://passyourvirginiacontractorexam.com/master-plumber/ultimate-rental/) [Compare every Master Plumber package →](https://passyourvirginiacontractorexam.com/master-plumber/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -267,7 +258,7 @@ Yes. Rental books are returned after your exam, using the return instructions th
 - [DPOR Tradesmen program, Board for Contractors](https://www.dpor.virginia.gov/Boards/Tradesmen/)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

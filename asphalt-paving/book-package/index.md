@@ -1,7 +1,7 @@
 ---
 title: Asphalt Paving and Sealcoating Contractor Book Package
 url: https://passyourvirginiacontractorexam.com/asphalt-paving/book-package/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Book Package for the Virginia Asphalt Paving and Sealcoating Contractor exam: the reference books the exam is written to, new and unmarked. $795. One-click.
 ---
@@ -27,7 +27,7 @@ $795 (was $1,195) Save 33% [Buy now, go to checkout](https://1examprep.com/cart/
 - Virginia issues contractor licenses in three classes. Class C covers single jobs of $1,000 to under $10,000 and under $150,000 a year; Class B covers single jobs of $10,000 to under $120,000 and under $750,000 a year; Class A has no upper limit.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Book Package include?
 
@@ -226,15 +226,6 @@ No. The specialty examination is part of the Virginia contractor licensing proce
 
 The complete package brings together references addressing asphalt, paving, excavation, grading, equipment, traffic control, and OSHA safety so candidates can organize their technical exam preparation around the principal PAV content areas.
 
-## How does the Asphalt Paving and Sealcoating Contractor exam work?
-
-The Asphalt Paving and Sealcoating Contractor exam is the technical portion of the license for that classification. A Class A or B firm usually also needs the business and law portion, and every applicant needs the 8-hour pre-license course.
-
-- Virginia issues contractor licenses in three classes. Class C covers single jobs of $1,000 to under $10,000 and under $150,000 a year; Class B covers single jobs of $10,000 to under $120,000 and under $750,000 a year; Class A has no upper limit.
-- Every applicant completes 8 hours of pre-license education before the license is issued.
-- Class A and B firms name a designated employee or member of responsible management who passes the exams. PSI runs them, and the fee is $40 for one portion, $72 for two and $85 for three.
-- The exams are open book. You bring your own references, which may be highlighted and permanently tabbed; removable flags and loose notes are not allowed.
-
 ## Other Asphalt Paving and Sealcoating Contractor options
 
 [**Highlighted and Tabbed Books** Virginia Asphalt Paving & Sealcoating Contractor Exam Comple… $1,495](https://passyourvirginiacontractorexam.com/asphalt-paving/highlighted-tabbed/) [Compare every Asphalt Paving and Sealcoating Contractor package →](https://passyourvirginiacontractorexam.com/asphalt-paving/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -274,7 +265,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [Code of Virginia, section 54.1-1100: license classes](https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/)
 - [PSI candidate bulletin for the Virginia contractor exams](https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/CIB_PSI_Contr_BusDE.pdf)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

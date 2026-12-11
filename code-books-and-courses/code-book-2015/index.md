@@ -1,7 +1,7 @@
 ---
 title: Virginia Code Books and Code Courses Code Book (2015)
 url: https://passyourvirginiacontractorexam.com/code-books-and-courses/code-book-2015/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Code Book for the Virginia Code Books and Code Courses exam: the printed code book. $19.99. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $19.99 (was $22.25) Save 10% [Buy now, go to checkout](https://1examprep.com/car
 - Contractor and tradesman exams in Virginia are open book, so the code books you bring decide how fast you find answers.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Code Book include?
 
@@ -46,15 +46,6 @@ The *Virginia Uniform Statewide Building Code, 2015 - Part 1 Virginia Constructi
 Comes bound in a binder.
 
 **The Virginia Uniform Statewide Building Code (USBC)** is divided into three stand-alone parts. **Part I** contains regulations specific to the construction of new buildings and structures and is known as the **Virginia Construction Code**.
-
-## How does the Code Books and Code Courses exam work?
-
-The Code Books and Code Courses items are references and short courses that sit beside the exam prep for any of the licenses on this site.
-
-- Contractor and tradesman exams in Virginia are open book, so the code books you bring decide how fast you find answers.
-- Highlighting and permanent tabs are allowed in your own references; removable flags are not.
-- Bring the edition named in your candidate bulletin, which is not always the newest one.
-- Books ship from the fulfillment center; online courses arrive by email after purchase.
 
 ## Other Code Books and Code Courses options
 
@@ -94,7 +85,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

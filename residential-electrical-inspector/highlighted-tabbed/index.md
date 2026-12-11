@@ -1,7 +1,7 @@
 ---
 title: Residential Electrical Inspector Highlighted and Tabbed
 url: https://passyourvirginiacontractorexam.com/residential-electrical-inspector/highlighted-tabbed/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Highlighted and Tabbed Books for the Virginia Residential Electrical Inspector (E1) exam: the reference books already highlighted and permanently tabbed.
 ---
@@ -27,7 +27,7 @@ $395 (was $595) Save 34% [Buy now, go to checkout](https://1examprep.com/cart/45
 - Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Highlighted and Tabbed Books include?
 
@@ -201,15 +201,6 @@ Study directly from the 2021 International Residential Code, learn the electrica
 
 **Please allow up to 15 business days for tabbed and highlighted book package orders.**
 
-## How does the Residential Electrical Inspector (E1) exam work?
-
-The Residential Electrical Inspector (E1) exam is a code official certification. It is taken after the Virginia Building Code Academy Core class and leads to DHCD certification.
-
-- Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
-- The path is the Virginia Building Code Academy Core class, the classes for your certification, then the required exam, usually an ICC exam.
-- Building, fire and property maintenance officials apply within 12 months of hire; technical assistants have 18 months.
-- Certified officials complete 16 hours of DHCD-approved continuing education every 2 years.
-
 ## Other Residential Electrical Inspector (E1) options
 
 [**Book Package** Virginia Residential Electrical Inspector - (ICC - E1) Exam … $295](https://passyourvirginiacontractorexam.com/residential-electrical-inspector/book-package/) · [**Highlighted and Tabbed Books (Ohio edition)** Ohio Residential Electrical Inspector - (ICC - E1) Highlight… $395](https://passyourvirginiacontractorexam.com/residential-electrical-inspector/highlighted-tabbed-ohio/) [Compare every Residential Electrical Inspector (E1) package →](https://passyourvirginiacontractorexam.com/residential-electrical-inspector/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -248,7 +239,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: Painting and Wall Covering Contractor The 1 Package
 url: https://passyourvirginiacontractorexam.com/painting/the-1-package/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: The 1 Package (all-inclusive) for the Virginia Painting and Wall Covering Contractor exam: everything: exam prep, books, licensing paperwork and business.
 ---
@@ -27,7 +27,7 @@ $2,795 (was $3,495) Save 20% [Buy now, go to checkout](https://1examprep.com/car
 - Virginia issues contractor licenses in three classes. Class C covers single jobs of $1,000 to under $10,000 and under $150,000 a year; Class B covers single jobs of $10,000 to under $120,000 and under $750,000 a year; Class A has no upper limit.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the The 1 Package (all-inclusive) include?
 
@@ -102,15 +102,6 @@ All books are **professionally highlighted and tabbed** for quick reference duri
 With **The 1 Package**, you get everything you need in one place—exam prep, business setup, and full support every step of the way.
 **Start your journey today and take your contracting career to the next level!**
 
-## How does the Painting and Wall Covering Contractor exam work?
-
-The Painting and Wall Covering Contractor exam is the technical portion of the license for that classification. A Class A or B firm usually also needs the business and law portion, and every applicant needs the 8-hour pre-license course.
-
-- Virginia issues contractor licenses in three classes. Class C covers single jobs of $1,000 to under $10,000 and under $150,000 a year; Class B covers single jobs of $10,000 to under $120,000 and under $750,000 a year; Class A has no upper limit.
-- Every applicant completes 8 hours of pre-license education before the license is issued.
-- Class A and B firms name a designated employee or member of responsible management who passes the exams. PSI runs them, and the fee is $40 for one portion, $72 for two and $85 for three.
-- The exams are open book. You bring your own references, which may be highlighted and permanently tabbed; removable flags and loose notes are not allowed.
-
 ## Other Painting and Wall Covering Contractor options
 
 [**Online Exam Prep Course** Virginia Painting and Wall Covering Contractor - Online Exam… $295](https://passyourvirginiacontractorexam.com/painting/online-course/) · [**Pre-Printed Tabs** Virginia Painting and Wall Covering Contracting Exam; Pre-Pr… $39.99](https://passyourvirginiacontractorexam.com/painting/tabs/) · [**Book Package** Virginia Painting and Wall Covering Contractor Complete Book… $345](https://passyourvirginiacontractorexam.com/painting/book-package/) · [**Highlighted and Tabbed Books** Virginia Painting and Wall Covering Contractor - Highlighted… $595](https://passyourvirginiacontractorexam.com/painting/highlighted-tabbed/) · [**Books and Courses Rental** Virginia Painting and Wallcovering Contractor - Book & Cours… $1,185](https://passyourvirginiacontractorexam.com/painting/rental-package/) · [**Ultimate Rental Package** Virginia Painting and Wallcovering Contractor Ultimate Exam … $1,610](https://passyourvirginiacontractorexam.com/painting/ultimate-rental/) [Compare every Painting and Wall Covering Contractor package →](https://passyourvirginiacontractorexam.com/painting/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -154,7 +145,7 @@ It adds help with the Board for Contractors application and the business setup, 
 - [Code of Virginia, section 54.1-1100: license classes](https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/)
 - [PSI candidate bulletin for the Virginia contractor exams](https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/CIB_PSI_Contr_BusDE.pdf)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

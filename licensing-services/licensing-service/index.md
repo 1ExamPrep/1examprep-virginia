@@ -1,7 +1,7 @@
 ---
 title: Application and Business Filing Services Licensing Service
 url: https://passyourvirginiacontractorexam.com/licensing-services/licensing-service/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Licensing Service for the Virginia Application and Business Filing Services exam: help preparing and filing the license application. $995. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $995 (was $1,295) Save 23% [Buy now, go to checkout](https://1examprep.com/cart/
 - Class A and B applicants pass the Virginia and general business portions, written to the NASCLA Contractors Guide to Business, Law and Project Management, Virginia edition.
 - The service starts after purchase; we contact you for the details. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Licensing Service include?
 
@@ -56,15 +56,6 @@ The *Ultimate Virginia State Application and Business Filing Package* from Pass 
 - **EIN Filing**
 - **Expedited Services on All of the Above
 **NOTE: Package does NOT include the application processing fee required by the State. Separate check(s) or money order(s) made payable to the State will be required to submit your application(s).
-
-## How does the Application and Business Filing Services exam work?
-
-The Application and Business Filing Services products cover the business side of a Virginia contractor license, which every Class A and B firm deals with no matter which trade classification it holds.
-
-- Class A and B applicants pass the Virginia and general business portions, written to the NASCLA Contractors Guide to Business, Law and Project Management, Virginia edition.
-- Every Class A, B and C applicant completes 8 hours of pre-license education.
-- PSI runs the exams; the fee is $40 for one portion, $72 for two and $85 for three.
-- The exams are open book, with highlighting and permanent tabs allowed in your own references.
 
 ## Other Application and Business Filing Services options
 
@@ -105,7 +96,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [PSI candidate bulletin for the Virginia contractor exams](https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/CIB_PSI_Contr_BusDE.pdf)
 - [Code of Virginia, section 54.1-1100: license classes](https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

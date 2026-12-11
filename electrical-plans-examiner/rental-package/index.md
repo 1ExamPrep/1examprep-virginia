@@ -1,7 +1,7 @@
 ---
 title: Electrical Plans Examiner (E3) Books and Courses Rental
 url: https://passyourvirginiacontractorexam.com/electrical-plans-examiner/rental-package/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Books and Courses Rental for the Virginia Electrical Plans Examiner (E3) exam: the reference books on rental plus the online course, returned after your.
 ---
@@ -27,7 +27,7 @@ $720 (was $920) Save 22% [Buy now, go to checkout](https://1examprep.com/cart/46
 - Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Books and Courses Rental include?
 
@@ -217,15 +217,6 @@ Ugly's Electrical References is included because it supports study of electrical
 
 Study directly from the 2020 National Electrical Code, work through the course material, use Ugly's Electrical References for calculation and reference support, learn the NEC layout, review services, feeders, branch circuits, wiring methods, grounding and bonding, overcurrent protection, motors, transformers, special occupancies, special equipment, special systems, and complete timed lookup practice.
 
-## How does the Electrical Plans Examiner (E3) exam work?
-
-The Electrical Plans Examiner (E3) exam is a code official certification. It is taken after the Virginia Building Code Academy Core class and leads to DHCD certification.
-
-- Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
-- The path is the Virginia Building Code Academy Core class, the classes for your certification, then the required exam, usually an ICC exam.
-- Building, fire and property maintenance officials apply within 12 months of hire; technical assistants have 18 months.
-- Certified officials complete 16 hours of DHCD-approved continuing education every 2 years.
-
 ## Other Electrical Plans Examiner (E3) options
 
 [**Online Exam Prep Course** Virginia Electrical Plans Examiner - (ICC - E3) - Online Exa… $295](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/online-course/) · [**Book Package** Virginia Electrical Plans Examiner - (ICC - E3) Exam Book Pa… $225](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/book-package/) · [**Highlighted and Tabbed Books** Virginia Electrical Plans Examiner - (ICC - E3) Highlighted … $425](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/highlighted-tabbed/) · [**Live Virtual Training** Virginia Electrical Plans Examiner - (ICC - E3) Exam Prep - … $495](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/live-training/) · [**Highlighted and Tabbed Books (Ohio edition)** Ohio Electrical Plans Examiner - (ICC - E3) Highlighted & Ta… $425](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/highlighted-tabbed-ohio/) · [**Books and Courses Rental (West Virginia edition)** West Virginia Electrical Plans Examiner - (ICC - E3) - Books… $720](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/rental-package-west-virginia/) [Compare every Electrical Plans Examiner (E3) package →](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -268,7 +259,7 @@ Yes. Rental books are returned after your exam, using the return instructions th
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

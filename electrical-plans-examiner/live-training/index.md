@@ -1,7 +1,7 @@
 ---
 title: Electrical Plans Examiner (E3) Live Virtual Training
 url: https://passyourvirginiacontractorexam.com/electrical-plans-examiner/live-training/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Live Virtual Training for the Virginia Electrical Plans Examiner (E3) exam: live virtual classes with an instructor plus self-study material. $495. One-click.
 ---
@@ -27,7 +27,7 @@ $495 (was $695) Save 29% [Buy now, go to checkout](https://1examprep.com/cart/46
 - Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Live Virtual Training include?
 
@@ -195,15 +195,6 @@ Study by topic, learn the NEC article structure, practice using the index and ta
 
 Ugly's Electrical References supports quick review of formulas, conversions, diagrams, symbols, wiring information, conductor data, and electrical tables. It can help candidates strengthen calculation skills and technical reference use during preparation.
 
-## How does the Electrical Plans Examiner (E3) exam work?
-
-The Electrical Plans Examiner (E3) exam is a code official certification. It is taken after the Virginia Building Code Academy Core class and leads to DHCD certification.
-
-- Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
-- The path is the Virginia Building Code Academy Core class, the classes for your certification, then the required exam, usually an ICC exam.
-- Building, fire and property maintenance officials apply within 12 months of hire; technical assistants have 18 months.
-- Certified officials complete 16 hours of DHCD-approved continuing education every 2 years.
-
 ## Other Electrical Plans Examiner (E3) options
 
 [**Online Exam Prep Course** Virginia Electrical Plans Examiner - (ICC - E3) - Online Exa… $295](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/online-course/) · [**Book Package** Virginia Electrical Plans Examiner - (ICC - E3) Exam Book Pa… $225](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/book-package/) · [**Highlighted and Tabbed Books** Virginia Electrical Plans Examiner - (ICC - E3) Highlighted … $425](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/highlighted-tabbed/) · [**Books and Courses Rental** Virginia Electrical Plans Examiner - (ICC - E3) - Books & Co… $720](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/rental-package/) · [**Highlighted and Tabbed Books (Ohio edition)** Ohio Electrical Plans Examiner - (ICC - E3) Highlighted & Ta… $425](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/highlighted-tabbed-ohio/) · [**Books and Courses Rental (West Virginia edition)** West Virginia Electrical Plans Examiner - (ICC - E3) - Books… $720](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/rental-package-west-virginia/) [Compare every Electrical Plans Examiner (E3) package →](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -242,7 +233,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

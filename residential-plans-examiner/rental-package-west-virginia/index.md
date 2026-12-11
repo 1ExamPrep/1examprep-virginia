@@ -1,7 +1,7 @@
 ---
 title: Residential Plans Examiner: Books and Courses Rental
 url: https://passyourvirginiacontractorexam.com/residential-plans-examiner/rental-package-west-virginia/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Books and Courses Rental for the Virginia Residential Plans Examiner (R3) exam: the reference books on rental plus the online course, returned after your.
 ---
@@ -27,7 +27,7 @@ $640 (was $940) Save 32% [Buy now, go to checkout](https://1examprep.com/cart/46
 - Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Books and Courses Rental include?
 
@@ -181,15 +181,6 @@ No exam preparation package can guarantee a passing score. This package is desig
 
 **Please allow up to 15 business days for book & course rental package orders**
 
-## How does the Residential Plans Examiner (R3) exam work?
-
-The Residential Plans Examiner (R3) exam is a code official certification. It is taken after the Virginia Building Code Academy Core class and leads to DHCD certification.
-
-- Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
-- The path is the Virginia Building Code Academy Core class, the classes for your certification, then the required exam, usually an ICC exam.
-- Building, fire and property maintenance officials apply within 12 months of hire; technical assistants have 18 months.
-- Certified officials complete 16 hours of DHCD-approved continuing education every 2 years.
-
 ## Other Residential Plans Examiner (R3) options
 
 [**Online Exam Prep Course** Virginia Residential Plans Examiner (ICC - R3) - Online Exam… $295](https://passyourvirginiacontractorexam.com/residential-plans-examiner/online-course/) · [**Book Package** Virginia Residential Plans Examiner (ICC - R3) Exam Book Pac… $199](https://passyourvirginiacontractorexam.com/residential-plans-examiner/book-package/) · [**Highlighted and Tabbed Books** Virginia Residential Plans Examiner (ICC - R3) Highlighted &… $345](https://passyourvirginiacontractorexam.com/residential-plans-examiner/highlighted-tabbed/) · [**Books and Courses Rental** Virginia Residential Plans Examiner (ICC - R3) - Books & Cou… $640](https://passyourvirginiacontractorexam.com/residential-plans-examiner/rental-package/) [Compare every Residential Plans Examiner (R3) package →](https://passyourvirginiacontractorexam.com/residential-plans-examiner/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -232,7 +223,7 @@ Yes. Rental books are returned after your exam, using the return instructions th
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

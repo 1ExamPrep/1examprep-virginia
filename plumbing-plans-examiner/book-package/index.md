@@ -1,7 +1,7 @@
 ---
 title: Virginia Plumbing Plans Examiner (P3) Book Package
 url: https://passyourvirginiacontractorexam.com/plumbing-plans-examiner/book-package/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Book Package for the Virginia Plumbing Plans Examiner (P3) exam: the reference books the exam is written to, new and unmarked. $395. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $395 (was $495) Save 20% [Buy now, go to checkout](https://1examprep.com/cart/50
 - Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Book Package include?
 
@@ -198,15 +198,6 @@ This package is useful for Virginia Plumbing Plans Examiner candidates, code enf
 
 Study directly from the listed references, learn the layout of each book, practice fixture counts, water supply sizing, drainage fixture unit calculations, venting provisions, storm drainage requirements, accessibility requirements, and timed code lookup exercises.
 
-## How does the Plumbing Plans Examiner (P3) exam work?
-
-The Plumbing Plans Examiner (P3) exam is a code official certification. It is taken after the Virginia Building Code Academy Core class and leads to DHCD certification.
-
-- Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
-- The path is the Virginia Building Code Academy Core class, the classes for your certification, then the required exam, usually an ICC exam.
-- Building, fire and property maintenance officials apply within 12 months of hire; technical assistants have 18 months.
-- Certified officials complete 16 hours of DHCD-approved continuing education every 2 years.
-
 ## Other Plumbing Plans Examiner (P3) options
 
 [**Online Exam Prep Course** Virginia Plumbing Plans Examiner (ICC - P3) - Online Exam Pr… $295](https://passyourvirginiacontractorexam.com/plumbing-plans-examiner/online-course/) · [**Highlighted and Tabbed Books** Virginia Plumbing Plans Examiner (ICC - P3) Highlighted & Ta… $645](https://passyourvirginiacontractorexam.com/plumbing-plans-examiner/highlighted-tabbed/) · [**Books and Courses Rental** Virginia Plumbing Plans Examiner (ICC - P3) - Books & Course… $940](https://passyourvirginiacontractorexam.com/plumbing-plans-examiner/rental-package/) · [**Highlighted and Tabbed Books (Ohio edition)** Cleveland Ohio Plumbing Plans Examiner (ICC - P3) Highlighte… $645](https://passyourvirginiacontractorexam.com/plumbing-plans-examiner/highlighted-tabbed-ohio/) · [**Highlighted and Tabbed Books (Ohio edition)** Ohio Plumbing Plans Examiner (ICC - P3) Highlighted & Tabbed… $645](https://passyourvirginiacontractorexam.com/plumbing-plans-examiner/highlighted-tabbed-ohio-2/) [Compare every Plumbing Plans Examiner (P3) package →](https://passyourvirginiacontractorexam.com/plumbing-plans-examiner/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -245,7 +236,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

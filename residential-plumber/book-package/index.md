@@ -1,7 +1,7 @@
 ---
 title: Virginia Residential Plumber Tradesman Book Package
 url: https://passyourvirginiacontractorexam.com/residential-plumber/book-package/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Virginia Contractor Exam
 description: Book Package for the Virginia Residential Plumber Tradesman exam: the reference books the exam is written to, new and unmarked. $195. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $195 (was $295) Save 34% [Buy now, go to checkout](https://1examprep.com/cart/50
 - Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Book Package include?
 
@@ -227,15 +227,6 @@ No. The Residential Plumber Tradesman credential is issued to an individual. A c
 
 The examination includes questions involving Standards of Practice, Standards of Conduct, renewal and reinstatement, definitions, and qualifications for licensure. These subjects are covered by the Virginia Board for Contractors Individual License and Certification Regulations.
 
-## How does the Residential Plumber Tradesman exam work?
-
-The Residential Plumber Tradesman exam is a tradesman exam: one person is licensed, and a contracting firm in that trade also needs its own Board for Contractors license.
-
-- Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
-- The board has to approve you before PSI lets you schedule. The exam fee is $100 for journeyman and $125 for master.
-- Pre-license education is required, and renewals need 3 hours of continuing education for electrical, plumbing and HVAC and 1 hour for gas fitting.
-- Residential plumbing and residential HVAC mechanic licenses, added on April 1, 2025, need less experience than a journeyman license.
-
 ## Other Residential Plumber Tradesman options
 
 [**Online Exam Prep Course** Virginia Residential Plumber Tradesman - Online Course $295](https://passyourvirginiacontractorexam.com/residential-plumber/online-course/) · [**Highlighted and Tabbed Books** Virginia Residential Plumber Tradesman Highlighted & Tabbed … $345](https://passyourvirginiacontractorexam.com/residential-plumber/highlighted-tabbed/) · [**Books and Courses Rental** Virginia Residential Plumber Tradesman - Books & Courses Ren… $935](https://passyourvirginiacontractorexam.com/residential-plumber/rental-package/) · [**Ultimate Rental Package** Virginia Residential Plumber Tradesman Ultimate Exam Prep Re… $1,360](https://passyourvirginiacontractorexam.com/residential-plumber/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Virginia Residential Plumber Tr… $2,060](https://passyourvirginiacontractorexam.com/residential-plumber/the-1-package/) [Compare every Residential Plumber Tradesman package →](https://passyourvirginiacontractorexam.com/residential-plumber/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
@@ -274,7 +265,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DPOR Tradesmen program, Board for Contractors](https://www.dpor.virginia.gov/Boards/Tradesmen/)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 9, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 
