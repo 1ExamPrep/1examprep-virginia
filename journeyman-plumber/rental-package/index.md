@@ -1,7 +1,7 @@
 ---
 title: Virginia Journeyman Plumber Books and Courses Rental
 url: https://passyourvirginiacontractorexam.com/journeyman-plumber/rental-package/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Virginia Contractor Exam
 description: Books and Courses Rental for the Virginia Journeyman Plumber exam: the reference books on rental plus the online course, returned after your exam. $325.
 ---
@@ -27,7 +27,7 @@ $325 (was $625) Save 48% [Buy now, go to checkout](https://1examprep.com/cart/44
 - Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Books and Courses Rental include?
 
@@ -122,7 +122,7 @@ Yes. Rental books are returned after your exam, using the return instructions th
 - [DPOR Tradesmen program, Board for Contractors](https://www.dpor.virginia.gov/Boards/Tradesmen/)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 
