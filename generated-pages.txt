@@ -47,6 +47,7 @@ electrical-plans-examiner/book-package
 electrical-plans-examiner/highlighted-tabbed
 electrical-plans-examiner/live-training
 electrical-plans-examiner/rental-package
+electrical-plans-examiner/virginia-electrical-plans-examiner-icc-e3-exam-stu
 electrical-plans-examiner/highlighted-tabbed-ohio
 electrical-plans-examiner/rental-package-west-virginia
 mechanical-plans-examiner
@@ -84,6 +85,7 @@ commercial-electrical-inspector/book-package
 commercial-electrical-inspector/highlighted-tabbed
 commercial-electrical-inspector/live-training
 commercial-electrical-inspector/rental-package
+commercial-electrical-inspector/virginia-commercial-electrical-inspector-icc-e2-ex
 commercial-electrical-inspector/highlighted-tabbed-ohio
 commercial-electrical-inspector/rental-package-west-virginia
 residential-electrical-inspector
@@ -367,6 +369,7 @@ refrigeration/live-training
 refrigeration/rental-package
 refrigeration/ultimate-rental
 refrigeration/the-1-package
+refrigeration/virginia-refrigeration-contractor-exam-study-flash
 fire-alarm
 fire-alarm/book-package
 fire-alarm/highlighted-tabbed

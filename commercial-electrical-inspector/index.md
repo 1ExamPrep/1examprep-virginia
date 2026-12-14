@@ -1,28 +1,28 @@
 ---
 title: Virginia Commercial Electrical Inspector (E2) Exam Prep
 url: https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your Virginia Contractor Exam
-description: Commercial Electrical Inspector (E2) exam prep for Virginia: 7 options from $225 to $720, including book package, books and courses rental, highlighted and.
+description: Commercial Electrical Inspector (E2) exam prep for Virginia: 8 options from $85 to $720, including book package, books and courses rental, flash cards.
 ---
 
 [All licenses](https://passyourvirginiacontractorexam.com/) /[Building officials: inspectors and plans examiners](https://passyourvirginiacontractorexam.com/#officials) /Commercial Electrical Inspector (E2)
 
 # Commercial Electrical Inspector (E2) exam prep
 
-The Commercial Electrical Inspector (E2) certification is an ICC exam that Virginia code officials take as part of their DHCD certification, together with the Virginia Building Code Academy classes. Here are 7 packages, from $225 to $720, each with one-click checkout.
+The Commercial Electrical Inspector (E2) certification is an ICC exam that Virginia code officials take as part of their DHCD certification, together with the Virginia Building Code Academy classes. Here are 8 packages, from $85 to $720, each with one-click checkout.
 See the packages
 
 ## Key takeaways
 
-- 7 options for the Commercial Electrical Inspector (E2) exam, from $225 to $720.
+- 8 options for the Commercial Electrical Inspector (E2) exam, from $85 to $720.
 - Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
 - Building, fire and property maintenance officials apply within 12 months of hire; technical assistants have 18 months.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
-## 7 Commercial Electrical Inspector (E2) packages
+## 8 Commercial Electrical Inspector (E2) packages
 
 Buy now adds the item to your cart and opens secure checkout at 1 Exam Prep. Details shows the full description first.
 
@@ -39,7 +39,7 @@ Book Package
 
 The reference books the exam is written to, new and unmarked.
 
-$225 (was $325) Save 31%  to $425
+$225 (was $325) Save 31%  to $510
 [Buy now](https://1examprep.com/cart/46473931849785:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/book-package/)
 
 Highlighted and Tabbed Books
@@ -47,7 +47,7 @@ Highlighted and Tabbed Books
 
 The reference books already highlighted and permanently tabbed, ready for the exam room.
 
-$425 (was $625) Save 32%  to $720
+$425 (was $625) Save 32%  to $805
 [Buy now](https://1examprep.com/cart/46473947054137:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/highlighted-tabbed/)
 
 Live Virtual Training
@@ -66,12 +66,20 @@ The reference books on rental plus the online course, returned after your exam.
 $720 (was $920) Save 22%  to $1,400
 [Buy now](https://1examprep.com/cart/46348846792761:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/rental-package/)
 
+Flash Cards
+[Virginia Commercial Electrical Inspector - (ICC - E2) Exam Study Flash Cards + Cram Sheet Combo](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/virginia-commercial-electrical-inspector-icc-e2-ex/)
+
+Exam prep.
+
+$85 (was $135) Save 37%
+[Buy now](https://1examprep.com/cart/51442117836857:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/virginia-commercial-electrical-inspector-icc-e2-ex/)
+
 Highlighted and Tabbed Books (Ohio edition)
 [Ohio Commercial Electrical Inspector - (ICC - E2) Highlighted & Tabbed Book Package](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/highlighted-tabbed-ohio/)
 
 The reference books already highlighted and permanently tabbed, ready for the exam room.
 
-$425 (was $625) Save 32%
+$425 (was $625) Save 32%  to $805
 [Buy now](https://1examprep.com/cart/46109423599673:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/highlighted-tabbed-ohio/)
 
 Books and Courses Rental (West Virginia edition)
@@ -92,6 +100,7 @@ Option | What you get | Price
 [Highlighted and Tabbed Books](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/highlighted-tabbed/) | the reference books already highlighted and permanently tabbed, ready for the exam room | $425
 [Live Virtual Training](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/live-training/) | live virtual classes with an instructor plus self-study material | $595
 [Books and Courses Rental](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/rental-package/) | the reference books on rental plus the online course, returned after your exam | $720
+[Flash Cards](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/virginia-commercial-electrical-inspector-icc-e2-ex/) | exam prep | $85
 [Highlighted and Tabbed Books](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/highlighted-tabbed-ohio/) (Ohio edition) | the reference books already highlighted and permanently tabbed, ready for the exam room | $425
 [Books and Courses Rental](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/rental-package-west-virginia/) (West Virginia edition) | the reference books on rental plus the online course, returned after your exam | $720
 
@@ -106,13 +115,13 @@ The Commercial Electrical Inspector (E2) exam is a code official certification. 
 
 ### Which Commercial Electrical Inspector (E2) option should I choose?
 
-The Book Package at $225 is the lightest way into the Commercial Electrical Inspector (E2) exam: the reference books the exam is written to, new and unmarked. Highlighted and Tabbed Books at $425 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. Live Virtual Training at $595 suits people who learn better with an instructor and a fixed schedule. The Books and Courses Rental at $720 is the most complete option: the reference books on rental plus the online course, returned after your exam.
+The Flash Cards at $85 is the lightest way into the Commercial Electrical Inspector (E2) exam: exam prep. Highlighted and Tabbed Books at $425 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. Live Virtual Training at $595 suits people who learn better with an instructor and a fixed schedule. The Books and Courses Rental at $720 is the most complete option: the reference books on rental plus the online course, returned after your exam.
 
 ## Commercial Electrical Inspector (E2) exam questions
 
 ### How much does Commercial Electrical Inspector (E2) exam prep cost?
 
-Commercial Electrical Inspector (E2) exam prep runs from $225 to $720 across 7 options: Online Exam Prep Course $295; Book Package $225; Highlighted and Tabbed Books $425; Live Virtual Training $595; Books and Courses Rental $720; Highlighted and Tabbed Books (Ohio edition) $425; and 1 more.
+Commercial Electrical Inspector (E2) exam prep runs from $85 to $720 across 8 options: Online Exam Prep Course $295; Book Package $225; Highlighted and Tabbed Books $425; Live Virtual Training $595; Books and Courses Rental $720; Flash Cards $85; and 2 more.
 
 ### Is the Commercial Electrical Inspector (E2) exam open book?
 
@@ -169,7 +178,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

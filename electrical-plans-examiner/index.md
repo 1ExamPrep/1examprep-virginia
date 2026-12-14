@@ -1,28 +1,28 @@
 ---
 title: Virginia Electrical Plans Examiner (E3) Exam Prep
 url: https://passyourvirginiacontractorexam.com/electrical-plans-examiner/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your Virginia Contractor Exam
-description: Electrical Plans Examiner (E3) exam prep for Virginia: 7 options from $225 to $720, including book package, books and courses rental, highlighted and tabbed.
+description: Electrical Plans Examiner (E3) exam prep for Virginia: 8 options from $85 to $720, including book package, books and courses rental, flash cards. One-click.
 ---
 
 [All licenses](https://passyourvirginiacontractorexam.com/) /[Building officials: inspectors and plans examiners](https://passyourvirginiacontractorexam.com/#officials) /Electrical Plans Examiner (E3)
 
 # Electrical Plans Examiner (E3) exam prep
 
-The Electrical Plans Examiner (E3) certification is an ICC exam that Virginia code officials take as part of their DHCD certification, together with the Virginia Building Code Academy classes. Here are 7 packages, from $225 to $720, each with one-click checkout.
+The Electrical Plans Examiner (E3) certification is an ICC exam that Virginia code officials take as part of their DHCD certification, together with the Virginia Building Code Academy classes. Here are 8 packages, from $85 to $720, each with one-click checkout.
 See the packages
 
 ## Key takeaways
 
-- 7 options for the Electrical Plans Examiner (E3) exam, from $225 to $720.
+- 8 options for the Electrical Plans Examiner (E3) exam, from $85 to $720.
 - Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
 - Building, fire and property maintenance officials apply within 12 months of hire; technical assistants have 18 months.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
-## 7 Electrical Plans Examiner (E3) packages
+## 8 Electrical Plans Examiner (E3) packages
 
 Buy now adds the item to your cart and opens secure checkout at 1 Exam Prep. Details shows the full description first.
 
@@ -39,7 +39,7 @@ Book Package
 
 The reference books the exam is written to, new and unmarked.
 
-$225 (was $695) Save 68%  to $425
+$225 (was $695) Save 68%  to $510
 [Buy now](https://1examprep.com/cart/46479787393081:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/book-package/)
 
 Highlighted and Tabbed Books
@@ -47,7 +47,7 @@ Highlighted and Tabbed Books
 
 The reference books already highlighted and permanently tabbed, ready for the exam room.
 
-$425 (was $625) Save 32%  to $720
+$425 (was $625) Save 32%  to $805
 [Buy now](https://1examprep.com/cart/46479808036921:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/highlighted-tabbed/)
 
 Live Virtual Training
@@ -66,12 +66,20 @@ The reference books on rental plus the online course, returned after your exam.
 $720 (was $920) Save 22%  to $1,370
 [Buy now](https://1examprep.com/cart/46315040342073:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/rental-package/)
 
+Flash Cards
+[Virginia Electrical Plans Examiner - (ICC - E3) Exam Study Flash Cards + Cram Sheet Combo](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/virginia-electrical-plans-examiner-icc-e3-exam-stu/)
+
+Exam prep.
+
+$85 (was $135) Save 37%
+[Buy now](https://1examprep.com/cart/51442118033465:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/virginia-electrical-plans-examiner-icc-e3-exam-stu/)
+
 Highlighted and Tabbed Books (Ohio edition)
 [Ohio Electrical Plans Examiner - (ICC - E3) Highlighted & Tabbed Book Package](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/highlighted-tabbed-ohio/)
 
 The reference books already highlighted and permanently tabbed, ready for the exam room.
 
-$425 (was $625) Save 32%
+$425 (was $625) Save 32%  to $805
 [Buy now](https://1examprep.com/cart/46109879500857:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/highlighted-tabbed-ohio/)
 
 Books and Courses Rental (West Virginia edition)
@@ -92,6 +100,7 @@ Option | What you get | Price
 [Highlighted and Tabbed Books](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/highlighted-tabbed/) | the reference books already highlighted and permanently tabbed, ready for the exam room | $425
 [Live Virtual Training](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/live-training/) | live virtual classes with an instructor plus self-study material | $495
 [Books and Courses Rental](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/rental-package/) | the reference books on rental plus the online course, returned after your exam | $720
+[Flash Cards](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/virginia-electrical-plans-examiner-icc-e3-exam-stu/) | exam prep | $85
 [Highlighted and Tabbed Books](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/highlighted-tabbed-ohio/) (Ohio edition) | the reference books already highlighted and permanently tabbed, ready for the exam room | $425
 [Books and Courses Rental](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/rental-package-west-virginia/) (West Virginia edition) | the reference books on rental plus the online course, returned after your exam | $720
 
@@ -106,13 +115,13 @@ The Electrical Plans Examiner (E3) exam is a code official certification. It is 
 
 ### Which Electrical Plans Examiner (E3) option should I choose?
 
-The Book Package at $225 is the lightest way into the Electrical Plans Examiner (E3) exam: the reference books the exam is written to, new and unmarked. Highlighted and Tabbed Books at $425 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. Live Virtual Training at $495 suits people who learn better with an instructor and a fixed schedule. The Books and Courses Rental at $720 is the most complete option: the reference books on rental plus the online course, returned after your exam.
+The Flash Cards at $85 is the lightest way into the Electrical Plans Examiner (E3) exam: exam prep. Highlighted and Tabbed Books at $425 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. Live Virtual Training at $495 suits people who learn better with an instructor and a fixed schedule. The Books and Courses Rental at $720 is the most complete option: the reference books on rental plus the online course, returned after your exam.
 
 ## Electrical Plans Examiner (E3) exam questions
 
 ### How much does Electrical Plans Examiner (E3) exam prep cost?
 
-Electrical Plans Examiner (E3) exam prep runs from $225 to $720 across 7 options: Online Exam Prep Course $295; Book Package $225; Highlighted and Tabbed Books $425; Live Virtual Training $495; Books and Courses Rental $720; Highlighted and Tabbed Books (Ohio edition) $425; and 1 more.
+Electrical Plans Examiner (E3) exam prep runs from $85 to $720 across 8 options: Online Exam Prep Course $295; Book Package $225; Highlighted and Tabbed Books $425; Live Virtual Training $495; Books and Courses Rental $720; Flash Cards $85; and 2 more.
 
 ### Is the Electrical Plans Examiner (E3) exam open book?
 
@@ -169,7 +178,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

@@ -1,6 +1,6 @@
 # Pass Your Virginia Contractor Exam
 
-> Exam prep for 61 Virginia licenses: Board for Contractors trade classifications (Class A, B and C), the business and law exam, tradesman licenses (electrician, plumber, HVAC, gas fitter) and ICC inspector and plans examiner certifications. 369 products: online courses, reference book packages, highlighted and tabbed books, rentals, live virtual training and The 1 Package. Buy buttons go straight to checkout; orders are fulfilled by 1 Exam Prep. Phone (877) 775-9400, email sales@1examprep.com.
+> Exam prep for 61 Virginia licenses: Board for Contractors trade classifications (Class A, B and C), the business and law exam, tradesman licenses (electrician, plumber, HVAC, gas fitter) and ICC inspector and plans examiner certifications. 372 products: online courses, reference book packages, highlighted and tabbed books, rentals, live virtual training and The 1 Package. Buy buttons go straight to checkout; orders are fulfilled by 1 Exam Prep. Phone (877) 775-9400, email sales@1examprep.com.
 
 ## How the site is organised
 
@@ -22,7 +22,7 @@
 - [Painting and Wall Covering Contractor](https://passyourvirginiacontractorexam.com/painting/index.md): 7 options from $39.99
 - [Tile, Marble, Ceramic and Terrazzo Contractor](https://passyourvirginiacontractorexam.com/tile/index.md): 7 options from $295
 - [Swimming Pool Construction Contractor](https://passyourvirginiacontractorexam.com/swimming-pool/index.md): 8 options from $99.99
-- [Refrigeration Contractor](https://passyourvirginiacontractorexam.com/refrigeration/index.md): 7 options from $295
+- [Refrigeration Contractor](https://passyourvirginiacontractorexam.com/refrigeration/index.md): 8 options from $75
 - [Fire Alarm Systems Contractor](https://passyourvirginiacontractorexam.com/fire-alarm/index.md): 2 options from $545
 - [Framing Contractor](https://passyourvirginiacontractorexam.com/framing/index.md): 1 option from $595
 - [Finish Carpentry Contractor](https://passyourvirginiacontractorexam.com/finish-carpentry/index.md): 6 options from $145
@@ -66,14 +66,14 @@
 - [Commercial Energy Plans Examiner](https://passyourvirginiacontractorexam.com/commercial-energy-plans-examiner/index.md): 1 option from $540
 - [Building Plans Examiner (B3)](https://passyourvirginiacontractorexam.com/building-plans-examiner/index.md): 6 options from $295
 - [Residential Plans Examiner (R3)](https://passyourvirginiacontractorexam.com/residential-plans-examiner/index.md): 5 options from $199
-- [Electrical Plans Examiner (E3)](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/index.md): 7 options from $225
+- [Electrical Plans Examiner (E3)](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/index.md): 8 options from $85
 - [Mechanical Plans Examiner (M3)](https://passyourvirginiacontractorexam.com/mechanical-plans-examiner/index.md): 5 options from $295
 - [Plumbing Plans Examiner (P3)](https://passyourvirginiacontractorexam.com/plumbing-plans-examiner/index.md): 6 options from $295
 - [Fire Plans Examiner](https://passyourvirginiacontractorexam.com/fire-plans-examiner/index.md): 1 option from $945
 - [Fire Inspector II](https://passyourvirginiacontractorexam.com/fire-inspector/index.md): 1 option from $595
 - [Commercial Building Inspector (B2)](https://passyourvirginiacontractorexam.com/commercial-building-inspector/index.md): 6 options from $295
 - [Residential Building Inspector (B1)](https://passyourvirginiacontractorexam.com/residential-building-inspector/index.md): 4 options from $199
-- [Commercial Electrical Inspector (E2)](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/index.md): 7 options from $225
+- [Commercial Electrical Inspector (E2)](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/index.md): 8 options from $85
 - [Residential Electrical Inspector (E1)](https://passyourvirginiacontractorexam.com/residential-electrical-inspector/index.md): 3 options from $295
 - [Commercial Mechanical Inspector (M2)](https://passyourvirginiacontractorexam.com/commercial-mechanical-inspector/index.md): 7 options from $295
 - [Commercial Plumbing Inspector (P2)](https://passyourvirginiacontractorexam.com/commercial-plumbing-inspector/index.md): 5 options from $295

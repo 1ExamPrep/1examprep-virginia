@@ -1,7 +1,7 @@
 ---
 title: Virginia Contractor Exam Prep for Every License
 url: https://passyourvirginiacontractorexam.com/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your Virginia Contractor Exam
 description: Virginia contractor exam prep for 61 licenses: Class A, B and C trade classifications, tradesman licenses and ICC inspector exams. Books, courses and The 1.
 ---
@@ -12,12 +12,12 @@ Exam prep for 61 Virginia licenses: contractor classes A, B and C, tradesman lic
 
 ## Key takeaways
 
-- 369 products across 61 license classes, from $19.95 to $4,674.
+- 372 products across 61 license classes, from $19.95 to $4,674.
 - Class A, B and C contractor applicants all complete 8 hours of pre-license education; Class A and B also pass PSI exams costing $40 to $85.
 - Tradesman exams cost $100 for journeyman and $125 for master, paid to PSI after board approval.
 - Every Buy now button goes straight to secure checkout at our fulfillment center, 1 Exam Prep.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## Contractor license classes
 
@@ -35,7 +35,7 @@ Board for Contractors trade classifications for a Class A, B or C license. The d
 - [**Painting and Wall Covering Contractor** 7 options from $39.99](https://passyourvirginiacontractorexam.com/painting/)
 - [**Tile, Marble, Ceramic and Terrazzo Contractor** 7 options from $295](https://passyourvirginiacontractorexam.com/tile/)
 - [**Swimming Pool Construction Contractor** 8 options from $99.99](https://passyourvirginiacontractorexam.com/swimming-pool/)
-- [**Refrigeration Contractor** 7 options from $295](https://passyourvirginiacontractorexam.com/refrigeration/)
+- [**Refrigeration Contractor** 8 options from $75](https://passyourvirginiacontractorexam.com/refrigeration/)
 - [**Fire Alarm Systems Contractor** 2 options from $545](https://passyourvirginiacontractorexam.com/fire-alarm/)
 - [**Framing Contractor** 1 option from $595](https://passyourvirginiacontractorexam.com/framing/)
 - [**Finish Carpentry Contractor** 6 options from $145](https://passyourvirginiacontractorexam.com/finish-carpentry/)
@@ -85,14 +85,14 @@ ICC certification exams for code officials. ICC exams are national, so a few Ohi
 - [**Commercial Energy Plans Examiner** 1 option from $540](https://passyourvirginiacontractorexam.com/commercial-energy-plans-examiner/)
 - [**Building Plans Examiner (B3)** 6 options from $295](https://passyourvirginiacontractorexam.com/building-plans-examiner/)
 - [**Residential Plans Examiner (R3)** 5 options from $199](https://passyourvirginiacontractorexam.com/residential-plans-examiner/)
-- [**Electrical Plans Examiner (E3)** 7 options from $225](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/)
+- [**Electrical Plans Examiner (E3)** 8 options from $85](https://passyourvirginiacontractorexam.com/electrical-plans-examiner/)
 - [**Mechanical Plans Examiner (M3)** 5 options from $295](https://passyourvirginiacontractorexam.com/mechanical-plans-examiner/)
 - [**Plumbing Plans Examiner (P3)** 6 options from $295](https://passyourvirginiacontractorexam.com/plumbing-plans-examiner/)
 - [**Fire Plans Examiner** 1 option from $945](https://passyourvirginiacontractorexam.com/fire-plans-examiner/)
 - [**Fire Inspector II** 1 option from $595](https://passyourvirginiacontractorexam.com/fire-inspector/)
 - [**Commercial Building Inspector (B2)** 6 options from $295](https://passyourvirginiacontractorexam.com/commercial-building-inspector/)
 - [**Residential Building Inspector (B1)** 4 options from $199](https://passyourvirginiacontractorexam.com/residential-building-inspector/)
-- [**Commercial Electrical Inspector (E2)** 7 options from $225](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/)
+- [**Commercial Electrical Inspector (E2)** 8 options from $85](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/)
 - [**Residential Electrical Inspector (E1)** 3 options from $295](https://passyourvirginiacontractorexam.com/residential-electrical-inspector/)
 - [**Commercial Mechanical Inspector (M2)** 7 options from $295](https://passyourvirginiacontractorexam.com/commercial-mechanical-inspector/)
 - [**Commercial Plumbing Inspector (P2)** 5 options from $295](https://passyourvirginiacontractorexam.com/commercial-plumbing-inspector/)
@@ -205,7 +205,7 @@ The 1 Package is the all-inclusive option for a contractor classification: the e
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 - [DPOR Tradesmen program](https://www.dpor.virginia.gov/Boards/Tradesmen/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ## Your exam date is not moving. *Start today.*
 

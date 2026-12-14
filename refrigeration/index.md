@@ -1,28 +1,28 @@
 ---
 title: Virginia Refrigeration Contractor Exam Prep
 url: https://passyourvirginiacontractorexam.com/refrigeration/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your Virginia Contractor Exam
-description: Refrigeration Contractor exam prep for Virginia: 7 options from $295 to $2,410, including book package, books and courses rental, highlighted and tabbed.
+description: Refrigeration Contractor exam prep for Virginia: 8 options from $75 to $2,410, including book package, books and courses rental, flash cards. One-click.
 ---
 
 [All licenses](https://passyourvirginiacontractorexam.com/) /[Contractor license classes](https://passyourvirginiacontractorexam.com/#contractor) /Refrigeration Contractor
 
 # Refrigeration Contractor exam prep
 
-The Refrigeration Contractor specialty covers installing and servicing commercial and industrial refrigeration systems such as walk-in coolers, freezers and process cooling. Here are 7 packages, from $295 to $2,410, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
+The Refrigeration Contractor specialty covers installing and servicing commercial and industrial refrigeration systems such as walk-in coolers, freezers and process cooling. Here are 8 packages, from $75 to $2,410, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
 See the packages
 
 ## Key takeaways
 
-- 7 options for the Refrigeration Contractor exam, from $295 to $2,410.
+- 8 options for the Refrigeration Contractor exam, from $75 to $2,410.
 - Virginia issues contractor licenses in three classes. Class C covers single jobs of $1,000 to under $10,000 and under $150,000 a year; Class B covers single jobs of $10,000 to under $120,000 and under $750,000 a year; Class A has no upper limit.
 - Class A and B firms name a designated employee or member of responsible management who passes the exams. PSI runs them, and the fee is $40 for one portion, $72 for two and $85 for three.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
-## 7 Refrigeration Contractor packages
+## 8 Refrigeration Contractor packages
 
 Buy now adds the item to your cart and opens secure checkout at 1 Exam Prep. Details shows the full description first.
 
@@ -39,7 +39,7 @@ Book Package
 
 The reference books the exam is written to, new and unmarked.
 
-$495 (was $595) Save 17%  to $695
+$495 (was $595) Save 17%  to $770
 [Buy now](https://1examprep.com/cart/50674173607993:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/refrigeration/book-package/)
 
 Highlighted and Tabbed Books
@@ -47,7 +47,7 @@ Highlighted and Tabbed Books
 
 The reference books already highlighted and permanently tabbed, ready for the exam room.
 
-$695 (was $895) Save 22%  to $990
+$695 (was $895) Save 22%  to $1,065
 [Buy now](https://1examprep.com/cart/50674257887289:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/refrigeration/highlighted-tabbed/)
 
 Live Virtual Training
@@ -82,6 +82,14 @@ Everything: exam prep, books, licensing paperwork and business setup.
 $2,410 (was $2,910) Save 17%
 [Buy now](https://1examprep.com/cart/44449252704313:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/refrigeration/the-1-package/)
 
+Flash Cards
+[Virginia Refrigeration Contractor Exam Study Flash Cards + Cram Sheet Combo](https://passyourvirginiacontractorexam.com/refrigeration/virginia-refrigeration-contractor-exam-study-flash/)
+
+Exam prep.
+
+$75 (was $125) Save 40%
+[Buy now](https://1examprep.com/cart/51442126520377:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/refrigeration/virginia-refrigeration-contractor-exam-study-flash/)
+
 ## How do the Refrigeration Contractor options compare?
 
 Prices are the starting price for each option; some offer add-ons at checkout.
@@ -94,6 +102,7 @@ Option | What you get | Price
 [Books and Courses Rental](https://passyourvirginiacontractorexam.com/refrigeration/rental-package/) | the reference books on rental plus the online course, returned after your exam | $1,285
 [Ultimate Rental Package](https://passyourvirginiacontractorexam.com/refrigeration/ultimate-rental/) | highlighted and tabbed rental books, the online course and live training | $1,710
 [The 1 Package (all-inclusive)](https://passyourvirginiacontractorexam.com/refrigeration/the-1-package/) | everything: exam prep, books, licensing paperwork and business setup | $2,410
+[Flash Cards](https://passyourvirginiacontractorexam.com/refrigeration/virginia-refrigeration-contractor-exam-study-flash/) | exam prep | $75
 
 ## How does the Refrigeration Contractor exam work?
 
@@ -106,13 +115,13 @@ The Refrigeration Contractor exam is the technical portion of the license for th
 
 ### Which Refrigeration Contractor option should I choose?
 
-The Online Exam Prep Course at $295 is the lightest way into the Refrigeration Contractor exam: an online course with practice exams you can take on a phone or laptop. Highlighted and Tabbed Books at $695 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. Live Virtual Training at $495 suits people who learn better with an instructor and a fixed schedule. The The 1 Package (all-inclusive) at $2,410 is the most complete option: everything: exam prep, books, licensing paperwork and business setup.
+The Flash Cards at $75 is the lightest way into the Refrigeration Contractor exam: exam prep. Highlighted and Tabbed Books at $695 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. Live Virtual Training at $495 suits people who learn better with an instructor and a fixed schedule. The The 1 Package (all-inclusive) at $2,410 is the most complete option: everything: exam prep, books, licensing paperwork and business setup.
 
 ## Refrigeration Contractor exam questions
 
 ### How much does Refrigeration Contractor exam prep cost?
 
-Refrigeration Contractor exam prep runs from $295 to $2,410 across 7 options: Online Exam Prep Course $295; Book Package $495; Highlighted and Tabbed Books $695; Live Virtual Training $495; Books and Courses Rental $1,285; Ultimate Rental Package $1,710; and 1 more.
+Refrigeration Contractor exam prep runs from $75 to $2,410 across 8 options: Online Exam Prep Course $295; Book Package $495; Highlighted and Tabbed Books $695; Live Virtual Training $495; Books and Courses Rental $1,285; Ultimate Rental Package $1,710; and 2 more.
 
 ### Is the Refrigeration Contractor exam open book?
 
@@ -170,7 +179,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [Code of Virginia, section 54.1-1100: license classes](https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/)
 - [PSI candidate bulletin for the Virginia contractor exams](https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/CIB_PSI_Contr_BusDE.pdf)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

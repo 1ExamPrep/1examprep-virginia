@@ -1,7 +1,7 @@
 ---
 title: Refrigeration Contractor Highlighted and Tabbed Books
 url: https://passyourvirginiacontractorexam.com/refrigeration/highlighted-tabbed/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your Virginia Contractor Exam
 description: Highlighted and Tabbed Books for the Virginia Refrigeration Contractor exam: the reference books already highlighted and permanently tabbed, ready for the.
 ---
@@ -27,18 +27,18 @@ $695 (was $895) Save 22% [Buy now, go to checkout](https://1examprep.com/cart/50
 - Virginia issues contractor licenses in three classes. Class C covers single jobs of $1,000 to under $10,000 and under $150,000 a year; Class B covers single jobs of $10,000 to under $120,000 and under $750,000 a year; Class A has no upper limit.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Highlighted and Tabbed Books include?
 
 - Highlighted and Tabbed Books: the reference books already highlighted and permanently tabbed, ready for the exam room
 - Written for the Refrigeration Contractor exam
 - Books ship from our fulfillment center, 1 Exam Prep
-- Options from $695 to $990, chosen above before checkout
+- Options from $695 to $1,065, chosen above before checkout
 
-The Highlighted and Tabbed Books costs $695 to $990 with the options above and is written for the Refrigeration Contractor exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Highlighted and Tabbed Books costs $695 to $1,065 with the options above and is written for the Refrigeration Contractor exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
-**Options at checkout:** Highlighted & Tabbed Book Package; Highlighted & Tabbed Book Package + Online Courses [+$295]. Pick one above and the price updates.
+**Options at checkout:** Highlighted & Tabbed Book Package; Highlighted & Tabbed Book Package + Online Courses [+$295]; Highlighted & Tabbed Book Package + Online Courses + Flash Cards / Cram Sheet Combo [+$370]. Pick one above and the price updates.
 
 ## About this Refrigeration Contractor package
 
@@ -220,7 +220,7 @@ No. Passing the REF specialty examination is one part of the contractor licensin
 
 ## Other Refrigeration Contractor options
 
-[**Online Exam Prep Course** Virginia Refrigeration Contractor Exam - Online Exam Prep Co… $295](https://passyourvirginiacontractorexam.com/refrigeration/online-course/) · [**Book Package** Virginia Refrigeration Contractor Exam Complete Book Package $495](https://passyourvirginiacontractorexam.com/refrigeration/book-package/) · [**Live Virtual Training** Virginia Refrigeration Contractor Exam Prep - Live Virtual +… $495](https://passyourvirginiacontractorexam.com/refrigeration/live-training/) · [**Books and Courses Rental** Virginia Refrigeration Contractor Exam Book Rental Package $1,285](https://passyourvirginiacontractorexam.com/refrigeration/rental-package/) · [**Ultimate Rental Package** Virginia Refrigeration Contractor Ultimate Exam Prep Rental … $1,710](https://passyourvirginiacontractorexam.com/refrigeration/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Virginia Refrigeration Contract… $2,410](https://passyourvirginiacontractorexam.com/refrigeration/the-1-package/) [Compare every Refrigeration Contractor package →](https://passyourvirginiacontractorexam.com/refrigeration/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
+[**Online Exam Prep Course** Virginia Refrigeration Contractor Exam - Online Exam Prep Co… $295](https://passyourvirginiacontractorexam.com/refrigeration/online-course/) · [**Book Package** Virginia Refrigeration Contractor Exam Complete Book Package $495](https://passyourvirginiacontractorexam.com/refrigeration/book-package/) · [**Live Virtual Training** Virginia Refrigeration Contractor Exam Prep - Live Virtual +… $495](https://passyourvirginiacontractorexam.com/refrigeration/live-training/) · [**Books and Courses Rental** Virginia Refrigeration Contractor Exam Book Rental Package $1,285](https://passyourvirginiacontractorexam.com/refrigeration/rental-package/) · [**Ultimate Rental Package** Virginia Refrigeration Contractor Ultimate Exam Prep Rental … $1,710](https://passyourvirginiacontractorexam.com/refrigeration/ultimate-rental/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Virginia Refrigeration Contract… $2,410](https://passyourvirginiacontractorexam.com/refrigeration/the-1-package/) · [**Flash Cards** Virginia Refrigeration Contractor Exam Study Flash Cards + C… $75](https://passyourvirginiacontractorexam.com/refrigeration/virginia-refrigeration-contractor-exam-study-flash/) [Compare every Refrigeration Contractor package →](https://passyourvirginiacontractorexam.com/refrigeration/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
 
 ### More contractor license classes
 [NASCLA Commercial General Building Contractor](https://passyourvirginiacontractorexam.com/nascla-commercial-general-building/) · [Commercial Building Contractor (CBC)](https://passyourvirginiacontractorexam.com/commercial-building/) · [Commercial Improvement Contractor (CIC)](https://passyourvirginiacontractorexam.com/commercial-improvement/) · [Residential Building Contractor (RBC)](https://passyourvirginiacontractorexam.com/residential-building/) · [Home Improvement Contractor (HIC)](https://passyourvirginiacontractorexam.com/home-improvement/) · [Virginia exam FAQ](https://passyourvirginiacontractorexam.com/faq/) · [Study tips](https://passyourvirginiacontractorexam.com/blog/)
@@ -229,7 +229,7 @@ No. Passing the REF specialty examination is one part of the contractor licensin
 
 ### How much is the Virginia Refrigeration Contractor Exam Highlighted & Tabbed Book Package?
 
-$695 to $990 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$695 to $1,065 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 
@@ -257,7 +257,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [Code of Virginia, section 54.1-1100: license classes](https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/)
 - [PSI candidate bulletin for the Virginia contractor exams](https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/CIB_PSI_Contr_BusDE.pdf)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

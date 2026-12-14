@@ -1,7 +1,7 @@
 ---
 title: Commercial Electrical Inspector (E2) Live Virtual Training
 url: https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/live-training/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your Virginia Contractor Exam
 description: Live Virtual Training for the Virginia Commercial Electrical Inspector (E2) exam: live virtual classes with an instructor plus self-study material. $595.
 ---
@@ -27,7 +27,7 @@ $595 (was $795) Save 25% [Buy now, go to checkout](https://1examprep.com/cart/46
 - Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Live Virtual Training include?
 
@@ -197,7 +197,7 @@ Ugly's Electrical References supports quick review of formulas, conversions, dia
 
 ## Other Commercial Electrical Inspector (E2) options
 
-[**Online Exam Prep Course** Virginia Commercial Electrical Inspector - (ICC - E2) - Onli… $295](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/online-course/) · [**Book Package** Virginia Commercial Electrical Inspector - (ICC - E2) Exam B… $225](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/book-package/) · [**Highlighted and Tabbed Books** Virginia Commercial Electrical Inspector - (ICC - E2) Highli… $425](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/highlighted-tabbed/) · [**Books and Courses Rental** Virginia Commercial Electrical Inspector - (ICC - E2) - Book… $720](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/rental-package/) · [**Highlighted and Tabbed Books (Ohio edition)** Ohio Commercial Electrical Inspector - (ICC - E2) Highlighte… $425](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/highlighted-tabbed-ohio/) · [**Books and Courses Rental (West Virginia edition)** West Virginia Commercial Electrical Inspector - (ICC - E2) -… $720](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/rental-package-west-virginia/) [Compare every Commercial Electrical Inspector (E2) package →](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
+[**Online Exam Prep Course** Virginia Commercial Electrical Inspector - (ICC - E2) - Onli… $295](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/online-course/) · [**Book Package** Virginia Commercial Electrical Inspector - (ICC - E2) Exam B… $225](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/book-package/) · [**Highlighted and Tabbed Books** Virginia Commercial Electrical Inspector - (ICC - E2) Highli… $425](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/highlighted-tabbed/) · [**Books and Courses Rental** Virginia Commercial Electrical Inspector - (ICC - E2) - Book… $720](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/rental-package/) · [**Flash Cards** Virginia Commercial Electrical Inspector - (ICC - E2) Exam S… $85](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/virginia-commercial-electrical-inspector-icc-e2-ex/) · [**Highlighted and Tabbed Books (Ohio edition)** Ohio Commercial Electrical Inspector - (ICC - E2) Highlighte… $425](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/highlighted-tabbed-ohio/) · [**Books and Courses Rental (West Virginia edition)** West Virginia Commercial Electrical Inspector - (ICC - E2) -… $720](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/rental-package-west-virginia/) [Compare every Commercial Electrical Inspector (E2) package →](https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
 
 ### More building officials
 [Residential Energy Inspector / Plans Examiner](https://passyourvirginiacontractorexam.com/residential-energy-inspector/) · [Commercial Energy Inspector](https://passyourvirginiacontractorexam.com/commercial-energy-inspector/) · [Commercial Energy Plans Examiner](https://passyourvirginiacontractorexam.com/commercial-energy-plans-examiner/) · [Building Plans Examiner (B3)](https://passyourvirginiacontractorexam.com/building-plans-examiner/) · [Residential Plans Examiner (R3)](https://passyourvirginiacontractorexam.com/residential-plans-examiner/) · [Virginia exam FAQ](https://passyourvirginiacontractorexam.com/faq/) · [Study tips](https://passyourvirginiacontractorexam.com/blog/)
@@ -233,7 +233,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 
