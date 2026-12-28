@@ -392,6 +392,7 @@ marine-facility
 marine-facility/online-course
 marine-facility/book-package
 marine-facility/highlighted-tabbed
+marine-facility/live-training
 marine-facility/rental-package
 marine-facility/ultimate-rental
 marine-facility/the-1-package
@@ -405,6 +406,8 @@ billboard-sign/book-package
 farm-improvement
 farm-improvement/online-course
 farm-improvement/highlighted-tabbed
+farm-improvement/live-training
+farm-improvement/rental-package
 farm-improvement/ultimate-rental
 farm-improvement/the-1-package
 landscape-service

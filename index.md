@@ -1,7 +1,7 @@
 ---
 title: Virginia Contractor Exam Prep for Every License
 url: https://passyourvirginiacontractorexam.com/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Virginia Contractor Exam
 description: Virginia contractor exam prep for 61 licenses: Class A, B and C trade classifications, tradesman licenses and ICC inspector exams. Books, courses and The 1.
 ---
@@ -12,12 +12,12 @@ Exam prep for 61 Virginia licenses: contractor classes A, B and C, tradesman lic
 
 ## Key takeaways
 
-- 372 products across 61 license classes, from $19.95 to $4,674.
+- 375 products across 61 license classes, from $19.95 to $4,674.
 - Class A, B and C contractor applicants all complete 8 hours of pre-license education; Class A and B also pass PSI exams costing $40 to $85.
 - Tradesman exams cost $100 for journeyman and $125 for master, paid to PSI after board approval.
 - Every Buy now button goes straight to secure checkout at our fulfillment center, 1 Exam Prep.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## Contractor license classes
 
@@ -40,11 +40,11 @@ Board for Contractors trade classifications for a Class A, B or C license. The d
 - [**Framing Contractor** 1 option from $595](https://passyourvirginiacontractorexam.com/framing/)
 - [**Finish Carpentry Contractor** 6 options from $145](https://passyourvirginiacontractorexam.com/finish-carpentry/)
 - [**Insulation and Weather Stripping Contractor** 5 options from $295](https://passyourvirginiacontractorexam.com/insulation/)
-- [**Marine Facility Contractor** 6 options from $295](https://passyourvirginiacontractorexam.com/marine-facility/)
+- [**Marine Facility Contractor** 7 options from $295](https://passyourvirginiacontractorexam.com/marine-facility/)
 - [**Alternative Energy Systems Contractor** 1 option from $545](https://passyourvirginiacontractorexam.com/alternative-energy/)
 - [**Asphalt Paving and Sealcoating Contractor** 2 options from $795](https://passyourvirginiacontractorexam.com/asphalt-paving/)
 - [**Billboard Sign Contractor** 1 option from $195](https://passyourvirginiacontractorexam.com/billboard-sign/)
-- [**Farm Improvement Contractor** 4 options from $295](https://passyourvirginiacontractorexam.com/farm-improvement/)
+- [**Farm Improvement Contractor** 6 options from $295](https://passyourvirginiacontractorexam.com/farm-improvement/)
 - [**Landscape Service Contractor** 1 option from $1,095](https://passyourvirginiacontractorexam.com/landscape-service/)
 - [**Steel Erection Contractor** 1 option from $695](https://passyourvirginiacontractorexam.com/steel-erection/)
 - [**Underground Utility and Excavating Contractor** 1 option from $1,195](https://passyourvirginiacontractorexam.com/underground-utility/)
@@ -131,14 +131,14 @@ Code Book | the printed code book | $19.99 to $309.99 | 6
 Book Package | the reference books the exam is written to, new and unmarked | $129 to $2,244 | 51
 Study Guide + NEC with Tabs | the study guide, the National Electrical Code and pre-printed tabs | $249.95 | 4
 Study Guide + Calculations + NEC | the study guide, the calculations guide and the National Electrical Code | $279.95 | 4
-Super Combo | study guide, calculations guide, flash cards, the NEC and tabs | $349.95 | 4
+Super Combo | study guide, calculations guide, flash cards, the NEC and tabs | $359.95 | 4
 Jump Start Package | a starter set of books and online practice | $350 to $360 | 7
 Complete Package | the books, tabs and course together | $350 to $354.99 | 5
-Ultimate Combo | the full study set plus the online test kit | $399.95 | 4
+Ultimate Combo | the full study set plus the online test kit | $419.95 | 4
 Highlighted and Tabbed Books | the reference books already highlighted and permanently tabbed, ready for the exam room | $225 to $3,094 | 57
 Study Package with NEC Course | the study package plus an instructor-led NEC course | $499.95 | 4
-Live Virtual Training | live virtual classes with an instructor plus self-study material | $495 to $595 | 23
-Books and Courses Rental | the reference books on rental plus the online course, returned after your exam | $325 to $3,684 | 56
+Live Virtual Training | live virtual classes with an instructor plus self-study material | $495 to $595 | 25
+Books and Courses Rental | the reference books on rental plus the online course, returned after your exam | $325 to $3,684 | 57
 Ultimate Rental Package | highlighted and tabbed rental books, the online course and live training | $895 to $4,109 | 28
 Licensing Service | help preparing and filing the license application | $295 to $995 | 4
 The 1 Package (all-inclusive) | everything: exam prep, books, licensing paperwork and business setup | $1,960 to $4,674 | 23
@@ -205,7 +205,7 @@ The 1 Package is the all-inclusive option for a contractor classification: the e
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 - [DPOR Tradesmen program](https://www.dpor.virginia.gov/Boards/Tradesmen/)
 
-Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 28, 2026. Rules change, so confirm with the board before you apply.
 
 ## Your exam date is not moving. *Start today.*
 

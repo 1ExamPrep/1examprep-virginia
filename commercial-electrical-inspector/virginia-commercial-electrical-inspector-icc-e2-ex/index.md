@@ -1,7 +1,7 @@
 ---
 title: Virginia Commercial Electrical Inspector (E2) Flash Cards
 url: https://passyourvirginiacontractorexam.com/commercial-electrical-inspector/virginia-commercial-electrical-inspector-icc-e2-ex/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Virginia Contractor Exam
 description: Flash Cards for the Virginia Commercial Electrical Inspector (E2) exam: exam prep. $85. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $85 (was $135) Save 37% [Buy now, go to checkout](https://1examprep.com/cart/514
 - Virginia code officials are certified by the Department of Housing and Community Development (DHCD), not by DPOR.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Flash Cards include?
 
@@ -242,7 +242,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DHCD: earn a code official certification](https://www.dhcd.virginia.gov/earn-certification)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 28, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

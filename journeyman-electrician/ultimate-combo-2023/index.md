@@ -1,9 +1,9 @@
 ---
 title: Virginia Journeyman Electrician Ultimate Combo (2023)
 url: https://passyourvirginiacontractorexam.com/journeyman-electrician/ultimate-combo-2023/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Virginia Contractor Exam
-description: Ultimate Combo for the Virginia Journeyman Electrician exam: the full study set plus the online test kit. $399.95. One-click checkout.
+description: Ultimate Combo for the Virginia Journeyman Electrician exam: the full study set plus the online test kit. $419.95. One-click checkout.
 ---
 
 [All licenses](https://passyourvirginiacontractorexam.com/) /[Tradesman licenses](https://passyourvirginiacontractorexam.com/#trades) /[Journeyman Electrician](https://passyourvirginiacontractorexam.com/journeyman-electrician/) /Ultimate Combo
@@ -12,9 +12,9 @@ Journeyman Electrician · Ultimate Combo
 
 # 2023 Virginia Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo
 
-The 2023 Virginia Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo is the full study set plus the online test kit for the Journeyman Electrician exam (Virginia), at $399.95, 19% off the $495 list price. Books ship from our fulfillment center; online parts arrive by email. Call (877) 775-9400 with questions first.
+The 2023 Virginia Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo is the full study set plus the online test kit for the Journeyman Electrician exam (Virginia), at $419.95, 15% off the $495 list price. Books ship from our fulfillment center; online parts arrive by email. Call (877) 775-9400 with questions first.
 
-$399.95 (was $495) Save 19% [Buy now, go to checkout](https://1examprep.com/cart/46290874204217:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com)
+$419.95 (was $495) Save 15% [Buy now, go to checkout](https://1examprep.com/cart/46290874204217:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online parts arrive by email
@@ -22,38 +22,38 @@ $399.95 (was $495) Save 19% [Buy now, go to checkout](https://1examprep.com/cart
 
 ## Key takeaways
 
-- Ultimate Combo: $399.95, down from $495.
+- Ultimate Combo: $419.95, down from $495.
 - For the Journeyman Electrician exam; the full study set plus the online test kit.
 - Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Ultimate Combo include?
 
 - Ultimate Combo: the full study set plus the online test kit
 - Written for the Journeyman Electrician exam
 - Books ship from our fulfillment center; online parts arrive by email
-- Options from $399.95 to $499.95, chosen above before checkout
+- Options from $419.95 to $499.95, chosen above before checkout
 
-The Ultimate Combo costs $399.95 to $499.95 with the options above and is written for the Journeyman Electrician exam. Books ship from our fulfillment center; online parts arrive by email, and Buy now takes you straight to checkout.
+The Ultimate Combo costs $419.95 to $499.95 with the options above and is written for the Journeyman Electrician exam. Books ship from our fulfillment center; online parts arrive by email, and Buy now takes you straight to checkout.
 
-**Options at checkout:** Electrician Study Package; Electrician Study Package + NEC Instructor Led Overview [+$100]. Pick one above and the price updates.
+**Options at checkout:** Electrician Study Package; Electrician Study Package + NEC Instructor Led Overview [+$80]. Pick one above and the price updates.
 
 ## About this Journeyman Electrician package
 
-The 2023 Virginia Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo is built for candidates preparing for the Virginia Journeyman Electrician exam with a complete, organized study package based on the 2023 National Electrical Code. This Ultimate Combo includes the 2023 Virginia Journeyman Electrician Study Guide, 2023 Electrician Calculations Study Guide, National Electrical Code 2023 Paperback with Tabs, 2023 Journeyman Electrician Flash Cards, the 2023 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit (Based on the 2023 National Electrical Code), 1 year of course access, and Application Service.
+The 2023 Virginia Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo is built for candidates preparing for the Virginia Journeyman Electrician exam with a complete, organized study package based on the 2023 National Electrical Code. This Ultimate Combo includes the 2023 Virginia Journeyman Electrician Study Guide, 2023 Electrician Calculations Study Guide, National Electrical Code 2023 Paperback with Tabs, 2023 Journeyman Electrician Flash Cards, the 2023 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit (Based on the 2023 National Electrical Code), and 1 year of course access.
 
 Virginia journeyman electrician exam preparation requires more than general jobsite experience. Candidates need to understand electrical code language, trade theory, calculations, wiring methods, grounding and bonding, services, feeders, branch circuits, electrical equipment, motors, low-voltage concepts, and Virginia tradesman rules. The exam also requires strong reference navigation because candidates must know how to locate information quickly and apply it correctly under timed conditions.
 
 This Ultimate Combo gives students several ways to study. The Virginia-focused study guide helps organize the main journeyman electrician exam topics. The calculations guide supports math-based preparation and formula practice. The National Electrical Code 2023 Paperback with Tabs helps candidates build speed with code navigation. The flash cards support repeated recall of important terms, formulas, and trade concepts. The Online Test Success Kit adds exam-question practice and study guidance based on the 2023 National Electrical Code.
 
-This package is a strong fit for electrical apprentices, experienced tradespeople preparing for Virginia licensure, candidates applying through documented work experience, students retesting after a prior attempt, and anyone who wants printed study tools, a tabbed code book, flash cards, online practice support, course access, and Application Service in one package.
+This package is a strong fit for electrical apprentices, experienced tradespeople preparing for Virginia licensure, candidates applying through documented work experience, students retesting after a prior attempt, and anyone who wants printed study tools, a tabbed code book, flash cards, online practice support, and course access in one package.
 
 ### What You Get
 
 - **Included Book(s):** 2023 Virginia Journeyman Electrician Study Guide, 2023 Electrician Calculations Study Guide, National Electrical Code 2023 Paperback with Tabs, and 2023 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit (Based on the 2023 National Electrical Code).
-- **Included Study Material:** 2023 Journeyman Electrician Flash Cards.
+- **Included Study Material:** 2023 Journeyman Electrician Flash Cards + Cram Sheet.
 - **Course Access:** 1 year of course access.
 
 ### Exam Details
@@ -129,7 +129,7 @@ The 1 year of course access gives students time to study at a realistic pace. Ma
 
 Pass Your Virginia Contractor Exam helps Virginia journeyman electrician candidates prepare with organized study guidance, trade-focused review, calculation practice, reference navigation support, practice-question review, and confidence-building study structure. Electrical licensing exams require more than memorization. Candidates need to understand the trade, read questions carefully, find code answers efficiently, solve calculations accurately, and manage time during the exam.
 
-This Ultimate Combo supports that goal by combining printed study guides, a tabbed 2023 NEC paperback, journeyman electrician flash cards, the Online Test Success Kit, 1 year of course access, and Application Service. Each part of the package has a purpose. The Virginia study guide organizes exam topics. The calculations guide supports math practice. The NEC supports open book navigation. The flash cards reinforce recall. The Online Test Success Kit provides practice-question review. The course access gives students time to review consistently.
+This Ultimate Combo supports that goal by combining printed study guides, a tabbed 2023 NEC paperback, journeyman electrician flash cards, the Online Test Success Kit, and 1 year of course access. Each part of the package has a purpose. The Virginia study guide organizes exam topics. The calculations guide supports math practice. The NEC supports open book navigation. The flash cards reinforce recall. The Online Test Success Kit provides practice-question review. The course access gives students time to review consistently.
 
 Pass Your Virginia Contractor Exam also supports better study habits. Instead of studying randomly, candidates can work through a more structured preparation plan, identify weak areas, revisit difficult topics, and practice applying code rules to exam-style questions. This makes study time more productive and helps candidates build familiarity with the materials they will use during preparation.
 
@@ -137,7 +137,7 @@ No exam prep package can guarantee a passing score or licensing approval, but or
 
 ### Who is this Virginia Journeyman Electrician Ultimate Combo for?
 
-This Ultimate Combo is for candidates preparing for the Virginia Journeyman Electrician exam who want study guides, a tabbed 2023 NEC paperback, flash cards, online exam-question practice, course access, and Application Service in one package. It is useful for apprentices, experienced electrical workers, applicants preparing documentation, and candidates who want a more organized study path.
+This Ultimate Combo is for candidates preparing for the Virginia Journeyman Electrician exam who want study guides, a tabbed 2023 NEC paperback, flash cards, online exam-question practice, and course access in one package. It is useful for apprentices, experienced electrical workers, applicants preparing documentation, and candidates who want a more organized study path.
 
 ### Is the Virginia Journeyman Electrician exam open book?
 
@@ -177,7 +177,7 @@ Use the tabbed code book during regular study sessions to practice locating arti
 
 ## Other Journeyman Electrician options
 
-[**Online Exam Prep Course** Virginia Journeyman Electrician - Online Exam Prep Course $250](https://passyourvirginiacontractorexam.com/journeyman-electrician/online-course/) · [**Online Exam Prep Course** Virginia NASCLA Journeyman Electrician - Online Exam Prep $295](https://passyourvirginiacontractorexam.com/journeyman-electrician/online-course-2/) · [**Pre-Printed Tabs** Virginia Journeyman Electrician Exam; Pre-Printed Tabs $39.99](https://passyourvirginiacontractorexam.com/journeyman-electrician/tabs/) · [**Study Guide and Flash Cards** 2026 Virginia Journeyman Electrician Exam Prep and Study Gui… $109.95](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-flash-cards-2026/) · [**Study Guide** Virginia 2023 Journeyman Electrician Exam Prep and Study Gui… $59.95](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-2023/) · [**Study Guide** Virginia 2026 Journeyman Electrician Exam Prep and Study Gui… $59.95](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-2026/) · [**Book Package** Virginia Journeyman Electrician Book Package $399](https://passyourvirginiacontractorexam.com/journeyman-electrician/book-package/) · [**Book Package** Virginia NASCLA Journeyman Electrician Exam Book Package $795](https://passyourvirginiacontractorexam.com/journeyman-electrician/book-package-2/) [Compare every Journeyman Electrician package →](https://passyourvirginiacontractorexam.com/journeyman-electrician/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
+[**Online Exam Prep Course** Virginia Journeyman Electrician - Online Exam Prep Course $250](https://passyourvirginiacontractorexam.com/journeyman-electrician/online-course/) · [**Online Exam Prep Course** Virginia NASCLA Journeyman Electrician - Online Exam Prep $295](https://passyourvirginiacontractorexam.com/journeyman-electrician/online-course-2/) · [**Pre-Printed Tabs** Virginia Journeyman Electrician Exam; Pre-Printed Tabs $39.99](https://passyourvirginiacontractorexam.com/journeyman-electrician/tabs/) · [**Study Guide and Flash Cards** 2026 Virginia Journeyman Electrician Exam Prep and Study Gui… $109.95](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-flash-cards-2026/) · [**Study Guide** Virginia 2023 Journeyman Electrician Exam Prep and Study Gui… $59.95](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-2023/) · [**Study Guide** Virginia 2026 Journeyman Electrician Exam Prep and Study Gui… $59.95](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-2026/) · [**Book Package** Virginia Journeyman Electrician Book Package $545](https://passyourvirginiacontractorexam.com/journeyman-electrician/book-package/) · [**Book Package** Virginia NASCLA Journeyman Electrician Exam Book Package $795](https://passyourvirginiacontractorexam.com/journeyman-electrician/book-package-2/) [Compare every Journeyman Electrician package →](https://passyourvirginiacontractorexam.com/journeyman-electrician/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
 
 ### More tradesman licenses
 [NASCLA Electrical Contractor](https://passyourvirginiacontractorexam.com/electrical-contractor-nascla/) · [Master Electrician](https://passyourvirginiacontractorexam.com/master-electrician/) · [Residential Plumber Tradesman](https://passyourvirginiacontractorexam.com/residential-plumber/) · [Journeyman Plumber](https://passyourvirginiacontractorexam.com/journeyman-plumber/) · [Master Plumber](https://passyourvirginiacontractorexam.com/master-plumber/) · [Virginia exam FAQ](https://passyourvirginiacontractorexam.com/faq/) · [Study tips](https://passyourvirginiacontractorexam.com/blog/)
@@ -186,7 +186,7 @@ Use the tabbed code book during regular study sessions to practice locating arti
 
 ### How much is the 2023 Virginia Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate?
 
-$399.95 to $499.95 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$419.95 to $499.95 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 
@@ -213,7 +213,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DPOR Tradesmen program, Board for Contractors](https://www.dpor.virginia.gov/Boards/Tradesmen/)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 28, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

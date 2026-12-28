@@ -1,7 +1,7 @@
 ---
 title: Marine Facility Contractor The 1 Package (all-inclusive)
 url: https://passyourvirginiacontractorexam.com/marine-facility/the-1-package/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Virginia Contractor Exam
 description: The 1 Package (all-inclusive) for the Virginia Marine Facility Contractor exam: everything: exam prep, books, licensing paperwork and business setup. $2,910.
 ---
@@ -27,7 +27,7 @@ $2,910 (was $3,410) Save 15% [Buy now, go to checkout](https://1examprep.com/car
 - Virginia issues contractor licenses in three classes. Class C covers single jobs of $1,000 to under $10,000 and under $150,000 a year; Class B covers single jobs of $10,000 to under $120,000 and under $750,000 a year; Class A has no upper limit.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the The 1 Package (all-inclusive) include?
 
@@ -277,7 +277,7 @@ No. The package provides exam preparation, application support, and business set
 
 ## Other Marine Facility Contractor options
 
-[**Online Exam Prep Course** Virginia Marine Facility Contractor - Online Exam Prep $295](https://passyourvirginiacontractorexam.com/marine-facility/online-course/) · [**Book Package** Virginia Marine Facility Contractor Exam Complete Book Packa… $795](https://passyourvirginiacontractorexam.com/marine-facility/book-package/) · [**Highlighted and Tabbed Books** Virginia Marine Facility Contractor Exam Complete Pre-Highli… $1,195](https://passyourvirginiacontractorexam.com/marine-facility/highlighted-tabbed/) · [**Books and Courses Rental** Virginia Marine Facility Contractor - Books & Courses Rental… $1,785](https://passyourvirginiacontractorexam.com/marine-facility/rental-package/) · [**Ultimate Rental Package** Virginia Marine Facility Contractor Ultimate Exam Prep Renta… $2,210](https://passyourvirginiacontractorexam.com/marine-facility/ultimate-rental/) [Compare every Marine Facility Contractor package →](https://passyourvirginiacontractorexam.com/marine-facility/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
+[**Online Exam Prep Course** Virginia Marine Facility Contractor - Online Exam Prep $295](https://passyourvirginiacontractorexam.com/marine-facility/online-course/) · [**Book Package** Virginia Marine Facility Contractor Exam Complete Book Packa… $795](https://passyourvirginiacontractorexam.com/marine-facility/book-package/) · [**Highlighted and Tabbed Books** Virginia Marine Facility Contractor Exam Complete Pre-Highli… $1,195](https://passyourvirginiacontractorexam.com/marine-facility/highlighted-tabbed/) · [**Live Virtual Training** Virginia Marine Facility Contractor Exam Prep - Live Virtual… $595](https://passyourvirginiacontractorexam.com/marine-facility/live-training/) · [**Books and Courses Rental** Virginia Marine Facility Contractor - Books & Courses Rental… $1,785](https://passyourvirginiacontractorexam.com/marine-facility/rental-package/) · [**Ultimate Rental Package** Virginia Marine Facility Contractor Ultimate Exam Prep Renta… $2,210](https://passyourvirginiacontractorexam.com/marine-facility/ultimate-rental/) [Compare every Marine Facility Contractor package →](https://passyourvirginiacontractorexam.com/marine-facility/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
 
 ### More contractor license classes
 [NASCLA Commercial General Building Contractor](https://passyourvirginiacontractorexam.com/nascla-commercial-general-building/) · [Commercial Building Contractor (CBC)](https://passyourvirginiacontractorexam.com/commercial-building/) · [Commercial Improvement Contractor (CIC)](https://passyourvirginiacontractorexam.com/commercial-improvement/) · [Residential Building Contractor (RBC)](https://passyourvirginiacontractorexam.com/residential-building/) · [Home Improvement Contractor (HIC)](https://passyourvirginiacontractorexam.com/home-improvement/) · [Virginia exam FAQ](https://passyourvirginiacontractorexam.com/faq/) · [Study tips](https://passyourvirginiacontractorexam.com/blog/)
@@ -318,7 +318,7 @@ It adds help with the Board for Contractors application and the business setup, 
 - [Code of Virginia, section 54.1-1100: license classes](https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/)
 - [PSI candidate bulletin for the Virginia contractor exams](https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/CIB_PSI_Contr_BusDE.pdf)
 
-Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 28, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

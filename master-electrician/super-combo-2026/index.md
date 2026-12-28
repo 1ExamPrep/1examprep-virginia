@@ -1,9 +1,9 @@
 ---
 title: Virginia Master Electrician Super Combo (2026)
 url: https://passyourvirginiacontractorexam.com/master-electrician/super-combo-2026/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Virginia Contractor Exam
-description: Super Combo for the Virginia Master Electrician exam: study guide, calculations guide, flash cards, the NEC and tabs. $349.95. One-click checkout.
+description: Super Combo for the Virginia Master Electrician exam: study guide, calculations guide, flash cards, the NEC and tabs. $359.95. One-click checkout.
 ---
 
 [All licenses](https://passyourvirginiacontractorexam.com/) /[Tradesman licenses](https://passyourvirginiacontractorexam.com/#trades) /[Master Electrician](https://passyourvirginiacontractorexam.com/master-electrician/) /Super Combo
@@ -12,9 +12,9 @@ Master Electrician · Super Combo
 
 # 2026 Virginia Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
 
-The 2026 Virginia Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo is study guide, calculations guide, flash cards, the NEC and tabs for the Master Electrician exam (Virginia), at $349.95, 11% off the $395 list price. Books ship from our fulfillment center, 1 Exam Prep.
+The 2026 Virginia Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo is study guide, calculations guide, flash cards, the NEC and tabs for the Master Electrician exam (Virginia), at $359.95, 9% off the $395 list price. Books ship from our fulfillment center, 1 Exam Prep.
 
-$349.95 (was $395) Save 11% [Buy now, go to checkout](https://1examprep.com/cart/46213831786553:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com)
+$359.95 (was $395) Save 9% [Buy now, go to checkout](https://1examprep.com/cart/46213831786553:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center, 1 Exam Prep
@@ -22,21 +22,21 @@ $349.95 (was $395) Save 11% [Buy now, go to checkout](https://1examprep.com/cart
 
 ## Key takeaways
 
-- Super Combo: $349.95, down from $395.
+- Super Combo: $359.95, down from $395.
 - For the Master Electrician exam; study guide, calculations guide, flash cards, the NEC and tabs.
 - Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Super Combo include?
 
 - Super Combo: study guide, calculations guide, flash cards, the NEC and tabs
 - Written for the Master Electrician exam
 - Books ship from our fulfillment center, 1 Exam Prep
-- Options from $349.95 to $399.95, chosen above before checkout
+- Options from $359.95 to $409.95, chosen above before checkout
 
-The Super Combo costs $349.95 to $399.95 with the options above and is written for the Master Electrician exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Super Combo costs $359.95 to $409.95 with the options above and is written for the Master Electrician exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
 **Options at checkout:** Electrician Study Package; Electrician Study Package + Online Course [+$50]. Pick one above and the price updates.
 
@@ -57,7 +57,7 @@ This product is based on the 2026 National Electrical Code and is built for cand
 - **2026 Virginia Master Electrician Study Guide:** A Virginia-focused study guide designed to help organize preparation around NEC-based electrical topics, Virginia master electrician exam concepts, trade knowledge, state regulation review, calculations, and master-level review.
 - **2026 Electrician Calculations Study Guide:** A calculation-focused guide created to help strengthen electrical math, load calculations, conductor sizing, branch circuit work, service and feeder calculations, box fill, raceway fill, motor calculations, transformer calculations, voltage drop, and related problem-solving skills.
 - **National Electrical Code 2026 Paperback with Tabs:** A paperback copy of the 2026 NEC paired with tabs to support faster article lookup, code navigation practice, and more organized study sessions.
-- **2026 Master Electrician Flash Cards:** A portable review tool for reinforcing formulas, terminology, code concepts, definitions, regulation reminders, and master electrician study points through repetition.
+- **2026 Master Electrician Flash Cards + Cram Sheet:** A portable review tool for reinforcing formulas, terminology, code concepts, definitions, regulation reminders, and master electrician study points through repetition.
 
 ### Exam Details
 
@@ -115,7 +115,7 @@ A Virginia-focused master electrician study guide designed to help organize prep
 A calculation-focused study guide created to help strengthen electrical math practice, including load calculations, conductor sizing, branch circuit calculations, service and feeder calculations, box fill, raceway fill, motor calculations, transformer calculations, voltage drop, and related problem-solving skills.
 - **National Electrical Code 2026 Paperback with Tabs**
 The 2026 NEC paperback paired with tabs to support faster code navigation during study, article lookup practice, and stronger familiarity with the structure of the National Electrical Code.
-- **2026 Master Electrician Flash Cards**
+- **2026 Master Electrician Flash Cards + Cram Sheet**
 A quick-review study tool for reinforcing key terms, formulas, definitions, code concepts, regulation reminders, calculation cues, and electrical topics through repetition.
 
 ### Test Information and Study Materials
@@ -193,7 +193,7 @@ This Super Combo is designed for electricians preparing for Virginia master elec
 
 ### How much is the 2026 Virginia Master Electrician + Electrician Calculations Study Guides + Flash?
 
-$349.95 to $399.95 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$359.95 to $409.95 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 
@@ -220,7 +220,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DPOR Tradesmen program, Board for Contractors](https://www.dpor.virginia.gov/Boards/Tradesmen/)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 28, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

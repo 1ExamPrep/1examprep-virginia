@@ -1,28 +1,28 @@
 ---
 title: Virginia Farm Improvement Contractor Exam Prep
 url: https://passyourvirginiacontractorexam.com/farm-improvement/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Virginia Contractor Exam
-description: Farm Improvement Contractor exam prep for Virginia: 4 options from $295 to $3,260, including highlighted and tabbed books, online exam prep course, the 1.
+description: Farm Improvement Contractor exam prep for Virginia: 6 options from $295 to $3,260, including books and courses rental, highlighted and tabbed books, live.
 ---
 
 [All licenses](https://passyourvirginiacontractorexam.com/) /[Contractor license classes](https://passyourvirginiacontractorexam.com/#contractor) /Farm Improvement Contractor
 
 # Farm Improvement Contractor exam prep
 
-The Farm Improvement Contractor specialty covers agricultural buildings and improvements such as barns, silos, fencing and other farm structures. Here are 4 packages, from $295 to $3,260, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
+The Farm Improvement Contractor specialty covers agricultural buildings and improvements such as barns, silos, fencing and other farm structures. Here are 6 packages, from $295 to $3,260, each with one-click checkout. Compare what each one includes, see how the exam works and find the answers to the questions people ask most.
 See the packages
 
 ## Key takeaways
 
-- 4 options for the Farm Improvement Contractor exam, from $295 to $3,260.
+- 6 options for the Farm Improvement Contractor exam, from $295 to $3,260.
 - Virginia issues contractor licenses in three classes. Class C covers single jobs of $1,000 to under $10,000 and under $150,000 a year; Class B covers single jobs of $10,000 to under $120,000 and under $750,000 a year; Class A has no upper limit.
 - Class A and B firms name a designated employee or member of responsible management who passes the exams. PSI runs them, and the fee is $40 for one portion, $72 for two and $85 for three.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
-## 4 Farm Improvement Contractor packages
+## 6 Farm Improvement Contractor packages
 
 Buy now adds the item to your cart and opens secure checkout at 1 Exam Prep. Details shows the full description first.
 
@@ -41,6 +41,22 @@ The reference books already highlighted and permanently tabbed, ready for the ex
 
 $1,545 (was $1,745) Save 11%
 [Buy now](https://1examprep.com/cart/44381578494009:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/farm-improvement/highlighted-tabbed/)
+
+Live Virtual Training
+[Virginia Farm Improvement Contractor Exam Prep - Live Virtual + Self Study Training Exam Prep - Live Virtual + Self Study Training](https://passyourvirginiacontractorexam.com/farm-improvement/live-training/)
+
+Live virtual classes with an instructor plus self-study material.
+
+$595 (was $795) Save 25%
+[Buy now](https://1examprep.com/cart/51708172697657:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/farm-improvement/live-training/)
+
+Books and Courses Rental
+[Virginia Farm Improvement Contracting - Books & Courses Rental Package](https://passyourvirginiacontractorexam.com/farm-improvement/rental-package/)
+
+The reference books on rental plus the online course, returned after your exam.
+
+$2,135  to $2,585
+[Buy now](https://1examprep.com/cart/50622917181497:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/farm-improvement/rental-package/)
 
 Ultimate Rental Package
 [Virginia Farm Improvement Contractor Ultimate Exam Prep Rental Package](https://passyourvirginiacontractorexam.com/farm-improvement/ultimate-rental/)
@@ -65,6 +81,8 @@ Prices are the starting price for each option; some offer add-ons at checkout.
 Option | What you get | Price
 [Online Exam Prep Course](https://passyourvirginiacontractorexam.com/farm-improvement/online-course/) | an online course with practice exams you can take on a phone or laptop | $295
 [Highlighted and Tabbed Books](https://passyourvirginiacontractorexam.com/farm-improvement/highlighted-tabbed/) | the reference books already highlighted and permanently tabbed, ready for the exam room | $1,545
+[Live Virtual Training](https://passyourvirginiacontractorexam.com/farm-improvement/live-training/) | live virtual classes with an instructor plus self-study material | $595
+[Books and Courses Rental](https://passyourvirginiacontractorexam.com/farm-improvement/rental-package/) | the reference books on rental plus the online course, returned after your exam | $2,135
 [Ultimate Rental Package](https://passyourvirginiacontractorexam.com/farm-improvement/ultimate-rental/) | highlighted and tabbed rental books, the online course and live training | $2,560
 [The 1 Package (all-inclusive)](https://passyourvirginiacontractorexam.com/farm-improvement/the-1-package/) | everything: exam prep, books, licensing paperwork and business setup | $3,260
 
@@ -79,13 +97,13 @@ The Farm Improvement Contractor exam is the technical portion of the license for
 
 ### Which Farm Improvement Contractor option should I choose?
 
-The Online Exam Prep Course at $295 is the lightest way into the Farm Improvement Contractor exam: an online course with practice exams you can take on a phone or laptop. Highlighted and Tabbed Books at $1,545 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. The The 1 Package (all-inclusive) at $3,260 is the most complete option: everything: exam prep, books, licensing paperwork and business setup.
+The Online Exam Prep Course at $295 is the lightest way into the Farm Improvement Contractor exam: an online course with practice exams you can take on a phone or laptop. Highlighted and Tabbed Books at $1,545 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. Live Virtual Training at $595 suits people who learn better with an instructor and a fixed schedule. The The 1 Package (all-inclusive) at $3,260 is the most complete option: everything: exam prep, books, licensing paperwork and business setup.
 
 ## Farm Improvement Contractor exam questions
 
 ### How much does Farm Improvement Contractor exam prep cost?
 
-Farm Improvement Contractor exam prep runs from $295 to $3,260 across 4 options: Online Exam Prep Course $295; Highlighted and Tabbed Books $1,545; Ultimate Rental Package $2,560; The 1 Package (all-inclusive) $3,260.
+Farm Improvement Contractor exam prep runs from $295 to $3,260 across 6 options: Online Exam Prep Course $295; Highlighted and Tabbed Books $1,545; Live Virtual Training $595; Books and Courses Rental $2,135; Ultimate Rental Package $2,560; The 1 Package (all-inclusive) $3,260.
 
 ### Is the Farm Improvement Contractor exam open book?
 
@@ -143,7 +161,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [Code of Virginia, section 54.1-1100: license classes](https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/)
 - [PSI candidate bulletin for the Virginia contractor exams](https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/CIB_PSI_Contr_BusDE.pdf)
 
-Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 28, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

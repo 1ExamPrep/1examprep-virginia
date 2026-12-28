@@ -1,7 +1,7 @@
 ---
 title: Virginia Master Electrician Study Package with NEC Course
 url: https://passyourvirginiacontractorexam.com/master-electrician/nec-course-package-2026/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Virginia Contractor Exam
 description: Study Package with NEC Course for the Virginia Master Electrician exam: the study package plus an instructor-led NEC course. $499.95. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $499.95 (was $650) Save 23% [Buy now, go to checkout](https://1examprep.com/cart
 - Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Study Package with NEC Course include?
 
@@ -53,7 +53,7 @@ Because master electrician exams often include code lookup, calculations, and ap
 
 - **NEC 70, 2026** — The National Electrical Code reference used as the foundation for this Virginia Master Electrician exam prep study package.
 - **Tabs** — Code book tabs designed to help students organize the NEC and move more efficiently between major articles, tables, and sections during study.
-- **Flash Cards** — Review cards that support repetition of important electrical concepts, formulas, definitions, and exam-related information.
+- **Flash Cards + Cram Sheet** — Review cards that support repetition of important electrical concepts, formulas, definitions, and exam-related information.
 - **Master Study Guide** — Study material focused on master electrician exam preparation, code navigation, trade knowledge, and major electrical subject areas.
 - **Calculations Study Guide** — Calculation-focused study support for electrical math, load calculations, conductor sizing, overcurrent protection, motors, transformers, grounding, box fill, raceway fill, and related topics.
 - **Online Course** — Digital study support designed to guide students through NEC-based master electrician exam preparation.
@@ -150,7 +150,7 @@ Pass Your Virginia Contractor Exam does not guarantee a passing score, licensing
 
 ### What is included in the 2026 Virginia Master Electrician Exam Prep Study Package?
 
-This package includes NEC 70, 2026, tabs, flash cards, a master study guide, a calculations study guide, an online course, simulated practice exams, a NEC overview, and live and recorded videos.
+This package includes NEC 70, 2026, tabs, flash cards, Cram Sheet, a master study guide, a calculations study guide, an online course, simulated practice exams, a NEC overview, and live and recorded videos.
 
 ### Is this package based on the 2026 NEC?
 
@@ -230,7 +230,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DPOR Tradesmen program, Board for Contractors](https://www.dpor.virginia.gov/Boards/Tradesmen/)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 28, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

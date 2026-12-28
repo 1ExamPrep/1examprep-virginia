@@ -1,7 +1,7 @@
 ---
 title: Virginia Journeyman Electrician Exam Prep
 url: https://passyourvirginiacontractorexam.com/journeyman-electrician/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Virginia Contractor Exam
 description: Journeyman Electrician exam prep for Virginia: 33 options from $39.99 to $1,795, including book package, books and courses rental, complete package.
 ---
@@ -20,7 +20,7 @@ See the packages
 - Pre-license education is required, and renewals need 3 hours of continuing education for electrical, plumbing and HVAC and 1 hour for gas fitting.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## Journeyman Electrician options: online courses and practice
 
@@ -99,7 +99,7 @@ Book Package
 
 The reference books the exam is written to, new and unmarked.
 
-$399 (was $444) Save 10%
+$545 (was $645) Save 16%
 [Buy now](https://1examprep.com/cart/41290042933305:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/journeyman-electrician/book-package/)
 
 Book Package
@@ -144,14 +144,14 @@ $279.95 (was $315) Save 11%  to $399.95
 
 ## Journeyman Electrician options: study guides, books and tabs, part 1
 
-2 products of the 33 Journeyman Electrician options, from $499.
+2 products of the 33 Journeyman Electrician options, from $795.
 
 Highlighted and Tabbed Books
 [Virginia Journeyman Electrician Book Package - Highlighted and Tabbed](https://passyourvirginiacontractorexam.com/journeyman-electrician/highlighted-tabbed/)
 
 The reference books already highlighted and permanently tabbed, ready for the exam room.
 
-$499 (was $555) Save 10%
+$795 (was $995) Save 20%
 [Buy now](https://1examprep.com/cart/41290043260985:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/journeyman-electrician/highlighted-tabbed/)
 
 Highlighted and Tabbed Books
@@ -171,7 +171,7 @@ Super Combo
 
 Study guide, calculations guide, flash cards, the nec and tabs.
 
-$349.95 (was $395) Save 11%  to $399.95
+$359.95 (was $395) Save 9%  to $409.95
 [Buy now](https://1examprep.com/cart/46213496799289:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/journeyman-electrician/super-combo-2023/)
 
 Super Combo
@@ -179,7 +179,7 @@ Super Combo
 
 Study guide, calculations guide, flash cards, the nec and tabs.
 
-$349.95 (was $395) Save 11%  to $399.95
+$359.95 (was $395) Save 9%  to $409.95
 [Buy now](https://1examprep.com/cart/46213831557177:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/journeyman-electrician/super-combo-2026/)
 
 Ultimate Combo
@@ -187,7 +187,7 @@ Ultimate Combo
 
 The full study set plus the online test kit.
 
-$399.95 (was $495) Save 19%  to $499.95
+$419.95 (was $495) Save 15%  to $499.95
 [Buy now](https://1examprep.com/cart/46290874204217:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/journeyman-electrician/ultimate-combo-2023/)
 
 Ultimate Combo
@@ -195,7 +195,7 @@ Ultimate Combo
 
 The full study set plus the online test kit.
 
-$399.95 (was $495) Save 19%  to $499.95
+$419.95 (was $495) Save 15%  to $499.95
 [Buy now](https://1examprep.com/cart/46454116679737:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/journeyman-electrician/ultimate-combo-2026/)
 
 Study Package with NEC Course
@@ -321,17 +321,17 @@ Option | Price
 [Study Guide and Flash Cards](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-flash-cards-2026/) 2026 | $109.95
 [Study Guide](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-2023/) 2023 | $59.95
 [Study Guide](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-2026/) 2026 | $59.95
-[Book Package](https://passyourvirginiacontractorexam.com/journeyman-electrician/book-package/) | $399
+[Book Package](https://passyourvirginiacontractorexam.com/journeyman-electrician/book-package/) | $545
 [Book Package](https://passyourvirginiacontractorexam.com/journeyman-electrician/book-package-2/) | $795
 [Study Guide + NEC with Tabs](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-nec-tabs-2023/) 2023 | $249.95
 [Study Guide + NEC with Tabs](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-nec-tabs-2026/) 2026 | $249.95
 [Study Guide + Calculations + NEC](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-calculations-nec-2023/) 2023 | $279.95
 [Study Guide + Calculations + NEC](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-calculations-nec-2026/) 2026 | $279.95
-[Super Combo](https://passyourvirginiacontractorexam.com/journeyman-electrician/super-combo-2023/) 2023 | $349.95
-[Super Combo](https://passyourvirginiacontractorexam.com/journeyman-electrician/super-combo-2026/) 2026 | $349.95
-[Ultimate Combo](https://passyourvirginiacontractorexam.com/journeyman-electrician/ultimate-combo-2023/) 2023 | $399.95
-[Ultimate Combo](https://passyourvirginiacontractorexam.com/journeyman-electrician/ultimate-combo-2026/) 2026 | $399.95
-[Highlighted and Tabbed Books](https://passyourvirginiacontractorexam.com/journeyman-electrician/highlighted-tabbed/) | $499
+[Super Combo](https://passyourvirginiacontractorexam.com/journeyman-electrician/super-combo-2023/) 2023 | $359.95
+[Super Combo](https://passyourvirginiacontractorexam.com/journeyman-electrician/super-combo-2026/) 2026 | $359.95
+[Ultimate Combo](https://passyourvirginiacontractorexam.com/journeyman-electrician/ultimate-combo-2023/) 2023 | $419.95
+[Ultimate Combo](https://passyourvirginiacontractorexam.com/journeyman-electrician/ultimate-combo-2026/) 2026 | $419.95
+[Highlighted and Tabbed Books](https://passyourvirginiacontractorexam.com/journeyman-electrician/highlighted-tabbed/) | $795
 [Highlighted and Tabbed Books](https://passyourvirginiacontractorexam.com/journeyman-electrician/highlighted-tabbed-2/) | $1,145
 [Study Package with NEC Course](https://passyourvirginiacontractorexam.com/journeyman-electrician/nec-course-package-2023/) 2023 | $499.95
 [Study Package with NEC Course](https://passyourvirginiacontractorexam.com/journeyman-electrician/nec-course-package-2026/) 2026 | $499.95
@@ -423,7 +423,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [DPOR Tradesmen program, Board for Contractors](https://www.dpor.virginia.gov/Boards/Tradesmen/)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 28, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

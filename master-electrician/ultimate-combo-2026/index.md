@@ -1,9 +1,9 @@
 ---
 title: Virginia Master Electrician Ultimate Combo (2026)
 url: https://passyourvirginiacontractorexam.com/master-electrician/ultimate-combo-2026/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Virginia Contractor Exam
-description: Ultimate Combo for the Virginia Master Electrician exam: the full study set plus the online test kit. $399.95. One-click checkout.
+description: Ultimate Combo for the Virginia Master Electrician exam: the full study set plus the online test kit. $419.95. One-click checkout.
 ---
 
 [All licenses](https://passyourvirginiacontractorexam.com/) /[Tradesman licenses](https://passyourvirginiacontractorexam.com/#trades) /[Master Electrician](https://passyourvirginiacontractorexam.com/master-electrician/) /Ultimate Combo
@@ -12,9 +12,9 @@ Master Electrician · Ultimate Combo
 
 # 2026 Virginia Master Electrician Exam Prep Study Guides & Code Book Ultimate Combo
 
-The 2026 Virginia Master Electrician Exam Prep Study Guides & Code Book Ultimate Combo is the full study set plus the online test kit for the Master Electrician exam (Virginia), at $399.95, 19% off the $495 list price. Books ship from our fulfillment center; online parts arrive by email. Call (877) 775-9400 with questions first.
+The 2026 Virginia Master Electrician Exam Prep Study Guides & Code Book Ultimate Combo is the full study set plus the online test kit for the Master Electrician exam (Virginia), at $419.95, 15% off the $495 list price. Books ship from our fulfillment center; online parts arrive by email. Call (877) 775-9400 with questions first.
 
-$399.95 (was $495) Save 19% [Buy now, go to checkout](https://1examprep.com/cart/46454117728313:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com)
+$419.95 (was $495) Save 15% [Buy now, go to checkout](https://1examprep.com/cart/46454117728313:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online parts arrive by email
@@ -22,23 +22,23 @@ $399.95 (was $495) Save 19% [Buy now, go to checkout](https://1examprep.com/cart
 
 ## Key takeaways
 
-- Ultimate Combo: $399.95, down from $495.
+- Ultimate Combo: $419.95, down from $495.
 - For the Master Electrician exam; the full study set plus the online test kit.
 - Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Ultimate Combo include?
 
 - Ultimate Combo: the full study set plus the online test kit
 - Written for the Master Electrician exam
 - Books ship from our fulfillment center; online parts arrive by email
-- Options from $399.95 to $499.95, chosen above before checkout
+- Options from $419.95 to $499.95, chosen above before checkout
 
-The Ultimate Combo costs $399.95 to $499.95 with the options above and is written for the Master Electrician exam. Books ship from our fulfillment center; online parts arrive by email, and Buy now takes you straight to checkout.
+The Ultimate Combo costs $419.95 to $499.95 with the options above and is written for the Master Electrician exam. Books ship from our fulfillment center; online parts arrive by email, and Buy now takes you straight to checkout.
 
-**Options at checkout:** Ultimate Electrician Package; Ultimate Electrician Package + NEC Instructor Led Videos [+$100]. Pick one above and the price updates.
+**Options at checkout:** Ultimate Electrician Package; Ultimate Electrician Package + NEC Instructor Led Videos [+$80]. Pick one above and the price updates.
 
 ## About this Master Electrician package
 
@@ -54,7 +54,7 @@ Virginia candidates should be prepared to review services, feeders, branch circu
 
 ### What You Get
 
-- **Included Book(s):** 2026 Virginia Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, National Electrical Code 2026 Paperback with Tabs, 2026 Master Electrician Flash Cards, 2026 Master Electrician Exam Questions and Study Guide - Online Test Success Kit.
+- **Included Book(s):** 2026 Virginia Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, National Electrical Code 2026 Paperback with Tabs, 2026 Master Electrician Flash Cards + Cram Sheet, 2026 Master Electrician Exam Questions and Study Guide - Online Test Success Kit.
 - **Course Access:** 1 year of course access.
 
 ### Exam Details
@@ -93,7 +93,7 @@ The next step is exam preparation. This Ultimate Combo supports the technical pr
 
 After passing the required examination, the candidate completes the remaining licensing steps required by DPOR and the Board for Contractors. A Virginia Master Electrician license is an individual tradesman credential. Candidates who plan to contract for electrical work may also need to satisfy contractor business licensing requirements. Electrical work, advertising, bidding, contracting, permitting, and supervision must be handled under the correct licenses and registrations.
 
-It helps candidates stay organized while moving through application-related steps. Virginia’s licensing authority remains responsible for reviewing applications, determining eligibility, approving examinations, enforcing licensing rules, and issuing licenses.
+Virginia’s licensing authority remains responsible for reviewing applications, determining eligibility, approving examinations, enforcing licensing rules, and issuing licenses.
 
 ### State Requirements
 
@@ -117,7 +117,7 @@ A structured study guide designed to help Virginia master electrician candidates
 A focused calculations guide that helps candidates strengthen the math and code-application skills needed for electrical exam questions involving services, feeders, branch circuits, motors, conductors, and related topics.
 - **Included Book: National Electrical Code 2026 Paperback with Tabs**
 The 2026 NEC paperback provides the code foundation for this package, while tabs support faster navigation during study and reference practice.
-- **Included Book: 2026 Master Electrician Flash Cards**
+- **Included Book: 2026 Master Electrician Flash Cards + Cram Sheet**
 Flash cards support quick review, repetition, and recall of important electrical terms, formulas, code concepts, and exam-focused facts.
 - **Included Book: 2026 Master Electrician Exam Questions and Study Guide - Online Test Success Kit**
 An online preparation resource that supports practice-based study through exam-style questions and guided review based on the 2026 National Electrical Code.
@@ -146,7 +146,7 @@ For code-based testing, reference navigation and code familiarity are essential 
 
 Pass Your Virginia Contractor Exam also supports confidence-building through structure. Candidates can study by topic, practice calculations, review flash cards, answer online questions, and revisit weak areas. The goal is to create a repeatable preparation system that helps candidates study with focus and purpose instead of relying on last-minute cramming.
 
-It helps candidates stay organized while moving through application-related steps connected to their licensing goal. Virginia’s licensing authority remains responsible for setting requirements, reviewing applications, determining eligibility, approving examinations, and issuing licenses.
+Virginia’s licensing authority remains responsible for setting requirements, reviewing applications, determining eligibility, approving examinations, and issuing licenses.
 
 ### FAQ Section
 
@@ -217,7 +217,7 @@ Yes. Candidates should confirm the required license classification, eligibility 
 
 ### How much is the 2026 Virginia Master Electrician Exam Prep Study Guides & Code Book Ultimate Com?
 
-$399.95 to $499.95 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$419.95 to $499.95 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 
@@ -244,7 +244,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DPOR Tradesmen program, Board for Contractors](https://www.dpor.virginia.gov/Boards/Tradesmen/)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 28, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

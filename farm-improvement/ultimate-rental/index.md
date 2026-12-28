@@ -1,7 +1,7 @@
 ---
 title: Virginia Farm Improvement Contractor Ultimate Rental Package
 url: https://passyourvirginiacontractorexam.com/farm-improvement/ultimate-rental/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Virginia Contractor Exam
 description: Ultimate Rental Package for the Virginia Farm Improvement Contractor exam: highlighted and tabbed rental books, the online course and live training. $2,560.
 ---
@@ -27,7 +27,7 @@ $2,560 (was $2,960) Save 14% [Buy now, go to checkout](https://1examprep.com/car
 - Virginia issues contractor licenses in three classes. Class C covers single jobs of $1,000 to under $10,000 and under $150,000 a year; Class B covers single jobs of $10,000 to under $120,000 and under $750,000 a year; Class A has no upper limit.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Ultimate Rental Package include?
 
@@ -240,7 +240,7 @@ The Ultimate package combines highlighted and permanently tabbed rental referenc
 
 ## Other Farm Improvement Contractor options
 
-[**Online Exam Prep Course** Virginia Farm Improvement Contracting - Online Exam Prep $295](https://passyourvirginiacontractorexam.com/farm-improvement/online-course/) · [**Highlighted and Tabbed Books** Virginia Farm Improvement Contracting Exam Complete Pre-High… $1,545](https://passyourvirginiacontractorexam.com/farm-improvement/highlighted-tabbed/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Virginia Farm Improvement Contr… $3,260](https://passyourvirginiacontractorexam.com/farm-improvement/the-1-package/) [Compare every Farm Improvement Contractor package →](https://passyourvirginiacontractorexam.com/farm-improvement/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
+[**Online Exam Prep Course** Virginia Farm Improvement Contracting - Online Exam Prep $295](https://passyourvirginiacontractorexam.com/farm-improvement/online-course/) · [**Highlighted and Tabbed Books** Virginia Farm Improvement Contracting Exam Complete Pre-High… $1,545](https://passyourvirginiacontractorexam.com/farm-improvement/highlighted-tabbed/) · [**Live Virtual Training** Virginia Farm Improvement Contractor Exam Prep - Live Virtua… $595](https://passyourvirginiacontractorexam.com/farm-improvement/live-training/) · [**Books and Courses Rental** Virginia Farm Improvement Contracting - Books & Courses Rent… $2,135](https://passyourvirginiacontractorexam.com/farm-improvement/rental-package/) · [**The 1 Package (all-inclusive)** The 1 Package: All-Inclusive Virginia Farm Improvement Contr… $3,260](https://passyourvirginiacontractorexam.com/farm-improvement/the-1-package/) [Compare every Farm Improvement Contractor package →](https://passyourvirginiacontractorexam.com/farm-improvement/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
 
 ### More contractor license classes
 [NASCLA Commercial General Building Contractor](https://passyourvirginiacontractorexam.com/nascla-commercial-general-building/) · [Commercial Building Contractor (CBC)](https://passyourvirginiacontractorexam.com/commercial-building/) · [Commercial Improvement Contractor (CIC)](https://passyourvirginiacontractorexam.com/commercial-improvement/) · [Residential Building Contractor (RBC)](https://passyourvirginiacontractorexam.com/residential-building/) · [Home Improvement Contractor (HIC)](https://passyourvirginiacontractorexam.com/home-improvement/) · [Virginia exam FAQ](https://passyourvirginiacontractorexam.com/faq/) · [Study tips](https://passyourvirginiacontractorexam.com/blog/)
@@ -281,7 +281,7 @@ Yes. Rental books are returned after your exam, using the return instructions th
 - [Code of Virginia, section 54.1-1100: license classes](https://law.lis.virginia.gov/vacode/title54.1/chapter11/section54.1-1100/)
 - [PSI candidate bulletin for the Virginia contractor exams](https://www.dpor.virginia.gov/sites/default/files/boards/Contractors/CIB_PSI_Contr_BusDE.pdf)
 
-Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 28, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

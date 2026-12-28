@@ -1,7 +1,7 @@
 ---
 title: About Pass Your Virginia Contractor Exam
 url: https://passyourvirginiacontractorexam.com/about/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Virginia Contractor Exam
 description: Who runs Pass Your Virginia Contractor Exam, how the license facts are checked, who ships the orders and how to reach the team. A 1 Exam Prep website.
 ---

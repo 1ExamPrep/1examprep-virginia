@@ -1,9 +1,9 @@
 ---
 title: Virginia Master Electrician Super Combo (2023)
 url: https://passyourvirginiacontractorexam.com/master-electrician/super-combo-2023/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Virginia Contractor Exam
-description: Super Combo for the Virginia Master Electrician exam: study guide, calculations guide, flash cards, the NEC and tabs. $349.95. One-click checkout.
+description: Super Combo for the Virginia Master Electrician exam: study guide, calculations guide, flash cards, the NEC and tabs. $359.95. One-click checkout.
 ---
 
 [All licenses](https://passyourvirginiacontractorexam.com/) /[Tradesman licenses](https://passyourvirginiacontractorexam.com/#trades) /[Master Electrician](https://passyourvirginiacontractorexam.com/master-electrician/) /Super Combo
@@ -12,9 +12,9 @@ Master Electrician · Super Combo
 
 # 2023 Virginia Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code +Tabs Super Combo
 
-The 2023 Virginia Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code +Tabs Super Combo is study guide, calculations guide, flash cards, the NEC and tabs for the Master Electrician exam (Virginia), at $349.95, 11% off the $395 list price. Books ship from our fulfillment center, 1 Exam Prep.
+The 2023 Virginia Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code +Tabs Super Combo is study guide, calculations guide, flash cards, the NEC and tabs for the Master Electrician exam (Virginia), at $359.95, 9% off the $395 list price. Books ship from our fulfillment center, 1 Exam Prep.
 
-$349.95 (was $395) Save 11% [Buy now, go to checkout](https://1examprep.com/cart/46213496668217:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com)
+$359.95 (was $395) Save 9% [Buy now, go to checkout](https://1examprep.com/cart/46213496668217:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center, 1 Exam Prep
@@ -22,21 +22,21 @@ $349.95 (was $395) Save 11% [Buy now, go to checkout](https://1examprep.com/cart
 
 ## Key takeaways
 
-- Super Combo: $349.95, down from $395.
+- Super Combo: $359.95, down from $395.
 - For the Master Electrician exam; study guide, calculations guide, flash cards, the NEC and tabs.
 - Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Super Combo include?
 
 - Super Combo: study guide, calculations guide, flash cards, the NEC and tabs
 - Written for the Master Electrician exam
 - Books ship from our fulfillment center, 1 Exam Prep
-- Options from $349.95 to $399.95, chosen above before checkout
+- Options from $359.95 to $409.95, chosen above before checkout
 
-The Super Combo costs $349.95 to $399.95 with the options above and is written for the Master Electrician exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Super Combo costs $359.95 to $409.95 with the options above and is written for the Master Electrician exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
 **Options at checkout:** Electrician Study Package; Electrician Study Package + Online Course [+$50]. Pick one above and the price updates.
 
@@ -44,7 +44,7 @@ The Super Combo costs $349.95 to $399.95 with the options above and is written f
 
 When you’re working toward a Virginia Master Electrician license, your prep has to be practical. You’re not studying to “know facts”—you’re studying to make fast, accurate decisions the way you do on the job: find the right NEC rule, interpret it correctly, and handle the math without wasting time. This Super Combo is built for that exact kind of preparation.
 
-Inside one complete bundle, you get a Virginia Master Electrician Study Guide, an Electrician Calculations Study Guide, Master Electrician Flash Cards, and a 2023 National Electrical Code (NEC) paperback with tabs. It’s a focused study system for building code-navigation speed, tightening calculation accuracy, and reinforcing core concepts through consistent, repeatable practice.
+Inside one complete bundle, you get a Virginia Master Electrician Study Guide, an Electrician Calculations Study Guide, Master Electrician Flash Cards + Cram Sheet, and a 2023 National Electrical Code (NEC) paperback with tabs. It’s a focused study system for building code-navigation speed, tightening calculation accuracy, and reinforcing core concepts through consistent, repeatable practice.
 
 Virginia’s tradesmen licensing is regulated by the Virginia Department of Professional and Occupational Regulation (DPOR) Board for Contractors, and the tradesmen electrician exam is administered by PSI. Candidates must receive pre-approval from the Board before sitting for the exam, and the testing experience is open book—meaning your ability to use your references efficiently matters just as much as what you know.
 
@@ -221,7 +221,7 @@ Use them for short, consistent review—definitions, core concepts, and key elec
 
 ### How much is the 2023 Virginia Master Electrician + Electrician Calculations Study Guides + Flash?
 
-$349.95 to $399.95 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$359.95 to $409.95 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 
@@ -248,7 +248,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DPOR Tradesmen program, Board for Contractors](https://www.dpor.virginia.gov/Boards/Tradesmen/)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 28, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

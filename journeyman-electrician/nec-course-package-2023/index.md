@@ -1,7 +1,7 @@
 ---
 title: Journeyman Electrician Study Package with NEC Course (2023)
 url: https://passyourvirginiacontractorexam.com/journeyman-electrician/nec-course-package-2023/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Virginia Contractor Exam
 description: Study Package with NEC Course for the Virginia Journeyman Electrician exam: the study package plus an instructor-led NEC course. $499.95. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $499.95 (was $650) Save 23% [Buy now, go to checkout](https://1examprep.com/cart
 - Tradesman licenses are issued by the Board for Contractors through its Tradesmen program, for electrical, plumbing, HVAC and gas fitting.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Study Package with NEC Course include?
 
@@ -59,7 +59,7 @@ Flash cards provide active-recall practice for formulas, terminology, definition
 
 - **NFPA 70 National Electrical Code, 2023 Edition:** The primary electrical code book included with this package and used throughout the instructor-led NEC course.
 - **NEC Tabs:** Tabs designed to organize major electrical subjects and improve reference-navigation skills during study.
-- **Flash Cards:** Portable study tools for reviewing electrical formulas, terminology, definitions, and important concepts.
+- **Flash Cards + Cram Sheet:** Portable study tools for reviewing electrical formulas, terminology, definitions, and important concepts.
 - **Master Electrician Study Guide:** An advanced electrical study resource included for additional code, theory, calculations, and trade review.
 - **Calculations Study Guide:** Focused preparation for electrical mathematics, services, feeders, conductor sizing, motors, transformers, voltage drop, raceway fill, box fill, and load calculations.
 - **Online Instructor-Led NEC Course:** Guided electrical code instruction based on the 2023 National Electrical Code.
@@ -201,7 +201,7 @@ No exam-preparation package can guarantee a passing score or license approval. R
 
 ### What is included in the Virginia Journeyman Electrician Exam Prep Study Package?
 
-The package includes the NFPA 70 National Electrical Code, 2023 Edition, NEC tabs, flash cards, a Master Electrician Study Guide, a Calculations Study Guide, an online instructor-led NEC course, simulated practice exams, an NEC overview, and live and recorded videos.
+The package includes the NFPA 70 National Electrical Code, 2023 Edition, NEC tabs, flash cards, Cram Sheet, a Master Electrician Study Guide, a Calculations Study Guide, an online instructor-led NEC course, simulated practice exams, an NEC overview, and live and recorded videos.
 
 ### Does Virginia issue a statewide Journeyman Electrician license?
 
@@ -249,7 +249,7 @@ No. Licensure depends on satisfying the education, experience, application, exam
 
 ## Other Journeyman Electrician options
 
-[**Online Exam Prep Course** Virginia Journeyman Electrician - Online Exam Prep Course $250](https://passyourvirginiacontractorexam.com/journeyman-electrician/online-course/) · [**Online Exam Prep Course** Virginia NASCLA Journeyman Electrician - Online Exam Prep $295](https://passyourvirginiacontractorexam.com/journeyman-electrician/online-course-2/) · [**Pre-Printed Tabs** Virginia Journeyman Electrician Exam; Pre-Printed Tabs $39.99](https://passyourvirginiacontractorexam.com/journeyman-electrician/tabs/) · [**Study Guide and Flash Cards** 2026 Virginia Journeyman Electrician Exam Prep and Study Gui… $109.95](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-flash-cards-2026/) · [**Study Guide** Virginia 2023 Journeyman Electrician Exam Prep and Study Gui… $59.95](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-2023/) · [**Study Guide** Virginia 2026 Journeyman Electrician Exam Prep and Study Gui… $59.95](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-2026/) · [**Book Package** Virginia Journeyman Electrician Book Package $399](https://passyourvirginiacontractorexam.com/journeyman-electrician/book-package/) · [**Book Package** Virginia NASCLA Journeyman Electrician Exam Book Package $795](https://passyourvirginiacontractorexam.com/journeyman-electrician/book-package-2/) [Compare every Journeyman Electrician package →](https://passyourvirginiacontractorexam.com/journeyman-electrician/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
+[**Online Exam Prep Course** Virginia Journeyman Electrician - Online Exam Prep Course $250](https://passyourvirginiacontractorexam.com/journeyman-electrician/online-course/) · [**Online Exam Prep Course** Virginia NASCLA Journeyman Electrician - Online Exam Prep $295](https://passyourvirginiacontractorexam.com/journeyman-electrician/online-course-2/) · [**Pre-Printed Tabs** Virginia Journeyman Electrician Exam; Pre-Printed Tabs $39.99](https://passyourvirginiacontractorexam.com/journeyman-electrician/tabs/) · [**Study Guide and Flash Cards** 2026 Virginia Journeyman Electrician Exam Prep and Study Gui… $109.95](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-flash-cards-2026/) · [**Study Guide** Virginia 2023 Journeyman Electrician Exam Prep and Study Gui… $59.95](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-2023/) · [**Study Guide** Virginia 2026 Journeyman Electrician Exam Prep and Study Gui… $59.95](https://passyourvirginiacontractorexam.com/journeyman-electrician/study-guide-2026/) · [**Book Package** Virginia Journeyman Electrician Book Package $545](https://passyourvirginiacontractorexam.com/journeyman-electrician/book-package/) · [**Book Package** Virginia NASCLA Journeyman Electrician Exam Book Package $795](https://passyourvirginiacontractorexam.com/journeyman-electrician/book-package-2/) [Compare every Journeyman Electrician package →](https://passyourvirginiacontractorexam.com/journeyman-electrician/) [Choose a different license →](https://passyourvirginiacontractorexam.com/)
 
 ### More tradesman licenses
 [NASCLA Electrical Contractor](https://passyourvirginiacontractorexam.com/electrical-contractor-nascla/) · [Master Electrician](https://passyourvirginiacontractorexam.com/master-electrician/) · [Residential Plumber Tradesman](https://passyourvirginiacontractorexam.com/residential-plumber/) · [Journeyman Plumber](https://passyourvirginiacontractorexam.com/journeyman-plumber/) · [Master Plumber](https://passyourvirginiacontractorexam.com/master-plumber/) · [Virginia exam FAQ](https://passyourvirginiacontractorexam.com/faq/) · [Study tips](https://passyourvirginiacontractorexam.com/blog/)
@@ -285,7 +285,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [DPOR Tradesmen program, Board for Contractors](https://www.dpor.virginia.gov/Boards/Tradesmen/)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 28, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

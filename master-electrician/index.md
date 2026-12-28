@@ -1,7 +1,7 @@
 ---
 title: Virginia Master Electrician Exam Prep
 url: https://passyourvirginiacontractorexam.com/master-electrician/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Virginia Contractor Exam
 description: Master Electrician exam prep for Virginia: 24 options from $39.99 to $499.95, including book package, complete package, exam prep package. One-click checkout.
 ---
@@ -20,7 +20,7 @@ See the packages
 - Pre-license education is required, and renewals need 3 hours of continuing education for electrical, plumbing and HVAC and 1 hour for gas fitting.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## Master Electrician options: online courses and practice
 
@@ -135,7 +135,7 @@ Super Combo
 
 Study guide, calculations guide, flash cards, the nec and tabs.
 
-$349.95 (was $395) Save 11%  to $399.95
+$359.95 (was $395) Save 9%  to $409.95
 [Buy now](https://1examprep.com/cart/46213496668217:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/master-electrician/super-combo-2023/)
 
 Super Combo
@@ -143,7 +143,7 @@ Super Combo
 
 Study guide, calculations guide, flash cards, the nec and tabs.
 
-$349.95 (was $395) Save 11%  to $399.95
+$359.95 (was $395) Save 9%  to $409.95
 [Buy now](https://1examprep.com/cart/46213831786553:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/master-electrician/super-combo-2026/)
 
 Complete Package
@@ -159,7 +159,7 @@ Ultimate Combo
 
 The full study set plus the online test kit.
 
-$399.95 (was $495) Save 19%  to $499.95
+$419.95 (was $495) Save 15%  to $499.95
 [Buy now](https://1examprep.com/cart/46290874630201:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/master-electrician/ultimate-combo-2023/)
 
 Ultimate Combo
@@ -167,7 +167,7 @@ Ultimate Combo
 
 The full study set plus the online test kit.
 
-$399.95 (was $495) Save 19%  to $499.95
+$419.95 (was $495) Save 15%  to $499.95
 [Buy now](https://1examprep.com/cart/46454117728313:1?attributes%5BSite%5D=passyourvirginiacontractorexam.com&ref=passyourvirginiacontractorexam.com) · [Details](https://passyourvirginiacontractorexam.com/master-electrician/ultimate-combo-2026/)
 
 Study Package with NEC Course
@@ -245,11 +245,11 @@ Option | Price
 [Study Guide + NEC with Tabs](https://passyourvirginiacontractorexam.com/master-electrician/study-guide-nec-tabs-2026/) 2026 | $249.95
 [Study Guide + Calculations + NEC](https://passyourvirginiacontractorexam.com/master-electrician/study-guide-calculations-nec-2023/) 2023 | $279.95
 [Study Guide + Calculations + NEC](https://passyourvirginiacontractorexam.com/master-electrician/study-guide-calculations-nec-2026/) 2026 | $279.95
-[Super Combo](https://passyourvirginiacontractorexam.com/master-electrician/super-combo-2023/) 2023 | $349.95
-[Super Combo](https://passyourvirginiacontractorexam.com/master-electrician/super-combo-2026/) 2026 | $349.95
+[Super Combo](https://passyourvirginiacontractorexam.com/master-electrician/super-combo-2023/) 2023 | $359.95
+[Super Combo](https://passyourvirginiacontractorexam.com/master-electrician/super-combo-2026/) 2026 | $359.95
 [Complete Package](https://passyourvirginiacontractorexam.com/master-electrician/complete-package-2020/) 2020 | $350
-[Ultimate Combo](https://passyourvirginiacontractorexam.com/master-electrician/ultimate-combo-2023/) 2023 | $399.95
-[Ultimate Combo](https://passyourvirginiacontractorexam.com/master-electrician/ultimate-combo-2026/) 2026 | $399.95
+[Ultimate Combo](https://passyourvirginiacontractorexam.com/master-electrician/ultimate-combo-2023/) 2023 | $419.95
+[Ultimate Combo](https://passyourvirginiacontractorexam.com/master-electrician/ultimate-combo-2026/) 2026 | $419.95
 [Highlighted and Tabbed Books](https://passyourvirginiacontractorexam.com/master-electrician/highlighted-tabbed/) | $499
 [Study Package with NEC Course](https://passyourvirginiacontractorexam.com/master-electrician/nec-course-package-2023/) 2023 | $499.95
 [Study Package with NEC Course](https://passyourvirginiacontractorexam.com/master-electrician/nec-course-package-2026/) 2026 | $499.95
@@ -334,7 +334,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [DPOR Tradesmen program, Board for Contractors](https://www.dpor.virginia.gov/Boards/Tradesmen/)
 - [Virginia Board for Contractors (DPOR)](https://www.dpor.virginia.gov/Boards/Contractors)
 
-Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 28, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 
